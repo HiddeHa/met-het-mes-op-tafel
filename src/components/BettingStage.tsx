@@ -1,8 +1,7 @@
 import { useState, type Dispatch } from 'react';
 import {
   BET_SECONDS,
-  BET_STEP,
-  MAX_BET,
+  BLIND_BET_SECONDS,
   MIN_BET,
   formatMoney,
   getBidLimits,
@@ -21,6 +20,7 @@ export function BettingStage({
   online?: OnlineGameMeta;
 }) {
   const limits = getBidLimits(state);
+  const blind = state.phase === 'blindBetting';
   const [raise, setRaise] = useState(limits?.minRaise ?? MIN_BET);
 
   if (state.currentBidder === null || !limits) return null;
@@ -33,9 +33,13 @@ export function BettingStage({
   const topBettor = state.players.find(
     (player) => player.bet === state.highestBet && player.bet > 0,
   );
-  const activeBidders = state.players.filter((player) => !player.folded);
   const presets = Array.from(
-    new Set([limits.minRaise, limits.minRaise + 10, limits.minRaise + 20, limits.maxTotal]),
+    new Set([
+      limits.minRaise,
+      limits.minRaise + state.betStep,
+      limits.minRaise + state.betStep * 2,
+      limits.maxTotal,
+    ]),
   ).filter(
     (amount) =>
       amount >= limits.minRaise &&
@@ -44,10 +48,14 @@ export function BettingStage({
   );
 
   return (
-    <section className="stage stage--betting">
+    <section
+      className={`stage stage--betting ${blind ? 'stage--blind-betting' : ''}`}
+    >
       <header className="stage-head">
         <div>
-          <p className="eyebrow">Fase 3 · Inzetronde</p>
+          <p className="eyebrow">
+            {blind ? 'Fase 2 · Blinde inzet' : 'Fase 4 · Inzetronde'}
+          </p>
           <h2>
             {bidder.isBot
               ? `${bidder.name} weegt de inzet af`
@@ -56,7 +64,11 @@ export function BettingStage({
                 : `${bidder.name} is aan zet`}
           </h2>
         </div>
-        <TimerBar value={state.timeLeft} max={BET_SECONDS} label="Inzettijd" />
+        <TimerBar
+          value={state.timeLeft}
+          max={blind ? BLIND_BET_SECONDS : BET_SECONDS}
+          label={blind ? 'Inzettijd blinde inzet' : 'Inzettijd'}
+        />
       </header>
 
       <div className="bid-table" aria-label="Inzetten aan tafel">
@@ -73,7 +85,13 @@ export function BettingStage({
               </span>
               <span>
                 <strong>{player.name}</strong>
-                <small>{player.folded ? 'Past' : 'Antwoorden bekend'}</small>
+                <small>
+                  {player.folded
+                    ? 'Past'
+                    : blind
+                      ? 'Briefje dicht'
+                      : 'Antwoorden bekend'}
+                </small>
               </span>
             </span>
             <span className={`bid-amount ${player.bet === 0 ? 'is-zero' : ''}`}>
@@ -95,13 +113,6 @@ export function BettingStage({
         </span>
       </div>
 
-      {activeBidders.length === 1 && (
-        <p className="bid-warning bid-warning--gold">
-          Alle anderen hebben gepast. {bidder.name} kan de inzet nog verhogen of
-          alsnog passen.
-        </p>
-      )}
-
       {bidder.isBot || !isMyBid ? (
         <div className="thinking-panel" aria-live="polite">
           <span className="thinking-avatar" aria-hidden>
@@ -115,7 +126,9 @@ export function BettingStage({
             </strong>
             <p>
               {bidder.isBot
-                ? 'Ze kent haar eigen antwoorden — past ze of gaat ze mee?'
+                ? blind
+                  ? 'Nog niemand weet wat goed was — verhoogt ze of past ze?'
+                  : 'Ze kent haar eigen antwoorden — past ze of gaat ze mee?'
                 : `Wachten tot ${bidder.name} verhoogt, meegaat of past.`}
             </p>
           </div>
@@ -143,10 +156,21 @@ export function BettingStage({
           </div>
 
           <div className="bet-actions">
-            {!limits.canCall && limits.canRaise && (
+            {limits.canCheck && (
+              <button
+                type="button"
+                className="btn btn--ghost btn--bet"
+                onClick={() => dispatch({ type: 'checkBet' })}
+              >
+                Check
+                <small>niets bijleggen</small>
+              </button>
+            )}
+
+            {limits.canCheck && !limits.canCall && (
               <p className="bid-warning bid-warning--gold">
-                Je verplichte inzet staat al in de pot. Verhoog met minimaal{' '}
-                {formatMoney(MIN_BET)} of pas.
+                Je inzet staat al gelijk. Checken kost niets; verhoog met
+                minimaal {formatMoney(state.betStep)} of pas.
               </p>
             )}
 
@@ -174,7 +198,7 @@ export function BettingStage({
                   type="range"
                   min={limits.minRaise}
                   max={limits.maxTotal}
-                  step={BET_STEP}
+                  step={state.betStep}
                   value={raiseAmount}
                   onChange={(event) => setRaise(Number(event.target.value))}
                   aria-label="Inzetbedrag"
@@ -203,7 +227,7 @@ export function BettingStage({
               </div>
             )}
 
-            {!limits.canCall && !limits.canRaise && (
+            {!limits.canCall && !limits.canRaise && !limits.canCheck && (
               <p className="bid-warning">
                 Je hebt te weinig fiches om in te zetten. Je kunt alleen passen.
               </p>
@@ -221,13 +245,14 @@ export function BettingStage({
       )}
 
       <p className="bid-rules">
-        De antwoorden liggen op tafel, dus je weet hoe je zelf deed — de briefjes
-        van de anderen blijven dicht. De verplichte inzet van{' '}
-        {formatMoney(state.roundStake)} per speler staat al in de pot. Verhoog
-        met stappen van {formatMoney(MIN_BET)}; deze ronde kun je tot{' '}
-        {formatMoney(state.roundStake + MAX_BET)} gaan. De speler met de meeste
-        goede antwoorden claimt de pot. Passen betekent: je inzet blijft liggen,
-        maar je maakt geen aanspraak meer.
+        {blind
+          ? 'De briefjes zijn dicht: nog niemand weet wat goed was. De verplichte inzet van '
+          : 'De antwoorden zijn bekend, dus je weet hoe je zelf deed — de briefjes van de anderen blijven dicht. De verplichte inzet van '}
+        {formatMoney(state.roundStake)} per speler staat al in de pot. Check
+        als je inzet al gelijk staat, verhoog met stappen van{' '}
+        {formatMoney(state.betStep)} (tot {formatMoney(state.betCap)}) of pas.
+        De speler met de meeste goede antwoorden claimt de pot. Passen betekent:
+        je inzet blijft liggen, maar je maakt geen aanspraak meer.
       </p>
     </section>
   );

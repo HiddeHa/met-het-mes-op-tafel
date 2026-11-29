@@ -4,7 +4,7 @@ import { makeRng, pickOne } from './rng';
 import type { GameState, Player, Question } from './types';
 
 export interface BotBet {
-  kind: 'bet' | 'call' | 'fold';
+  kind: 'bet' | 'call' | 'check' | 'fold';
   amount?: number;
 }
 
@@ -93,9 +93,11 @@ function chooseRaise(
   highestBet: number,
   maxTotal: number,
   rng: () => number,
+  step: number,
 ): number | null {
   if (maxTotal <= highestBet) return null;
-  const steps = rng() < 0.6 ? [10, 20] : [10, 20, 30];
+  const steps =
+    rng() < 0.6 ? [step, step * 2] : [step, step * 2, step * 3];
   const amounts = steps
     .map((step) => Math.min(maxTotal, highestBet + step))
     .filter((amount) => amount > highestBet);
@@ -120,7 +122,20 @@ export function decideBotBet(state: GameState, index: number): BotBet {
   const maxTotal = Math.min(getBetCap(state), player.bet + player.bankroll);
   if (maxTotal <= player.bet) return { kind: 'fold' };
 
-  const count = botCorrectCount(state, player);
+  // In the blind round a bot may not peek at its own result; it bets on its
+  // confidence, just like a human who has not seen the answers yet.
+  const count =
+    state.phase === 'blindBetting'
+      ? Math.max(
+          0,
+          Math.min(
+            QUESTIONS_PER_ROUND,
+            Math.round(
+              player.skill * QUESTIONS_PER_ROUND + (rng() - 0.5) * 1.6,
+            ),
+          ),
+        )
+      : botCorrectCount(state, player);
   const strength = count / QUESTIONS_PER_ROUND;
   const canRaise = maxTotal > state.highestBet;
   const mustRaise = player.bet >= state.highestBet;
@@ -132,10 +147,16 @@ export function decideBotBet(state: GameState, index: number): BotBet {
     else if (count === 2) raiseChance = 0.45;
 
     if (canRaise && rng() < raiseChance) {
-      const amount = chooseRaise(state.highestBet, maxTotal, rng);
+      const amount = chooseRaise(
+        state.highestBet,
+        maxTotal,
+        rng,
+        state.betStep,
+      );
       if (amount !== null) return { kind: 'bet', amount };
     }
-    return { kind: 'fold' };
+    // Nothing to call: checking is free, so a bot never folds here.
+    return { kind: 'check' };
   }
 
   const callTarget = Math.min(state.highestBet, player.bet + player.bankroll);
@@ -144,7 +165,12 @@ export function decideBotBet(state: GameState, index: number): BotBet {
 
   if (strength >= 0.75) {
     if (canRaise && rng() < 0.28) {
-      const amount = chooseRaise(state.highestBet, maxTotal, rng);
+      const amount = chooseRaise(
+        state.highestBet,
+        maxTotal,
+        rng,
+        state.betStep,
+      );
       if (amount !== null) return { kind: 'bet', amount };
     }
     return rng() < 0.86 ? { kind: 'call' } : { kind: 'fold' };
@@ -152,7 +178,12 @@ export function decideBotBet(state: GameState, index: number): BotBet {
 
   if (count === 2) {
     if (canRaise && rng() < 0.12) {
-      const amount = chooseRaise(state.highestBet, maxTotal, rng);
+      const amount = chooseRaise(
+        state.highestBet,
+        maxTotal,
+        rng,
+        state.betStep,
+      );
       if (amount !== null) return { kind: 'bet', amount };
     }
     if (callCost <= 20 && rng() < 0.72) return { kind: 'call' };
@@ -161,7 +192,12 @@ export function decideBotBet(state: GameState, index: number): BotBet {
 
   if (callCost <= 10 && rng() < 0.4) return { kind: 'call' };
   if (canRaise && rng() < 0.08) {
-    const amount = chooseRaise(state.highestBet, maxTotal, rng);
+    const amount = chooseRaise(
+      state.highestBet,
+      maxTotal,
+      rng,
+      state.betStep,
+    );
     if (amount !== null) return { kind: 'bet', amount };
   }
   return { kind: 'fold' };
@@ -217,6 +253,7 @@ export function planBotBuzzes(state: GameState): BotBuzzPlan[] {
 
   for (const player of state.players) {
     if (!player.isBot) continue;
+    if (!shootout.contenders.includes(player.id)) continue;
     if (shootout.eliminated.includes(player.id)) continue;
     const rng = makeRng(
       seed,

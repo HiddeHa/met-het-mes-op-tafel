@@ -1,4 +1,4 @@
-import { useEffect, useState, type Dispatch } from 'react';
+import { useEffect, useRef, useState, type Dispatch } from 'react';
 import {
   ANSWER_SECONDS,
   PREVIEW_SECONDS,
@@ -41,7 +41,37 @@ export function AnsweringStage({
         : (state.players.find((player) => !player.isBot) ?? null))
     : active;
   const sheetOwner = simultaneous ? self : active;
+  const isMySheet = !online || (sheetOwner ? sheetOwner.id === online.youId : false);
+  const mySheetLocked = Boolean(sheetOwner?.locked);
+  const isOtherHuman = Boolean(
+    online && !simultaneous && sheetOwner && !sheetOwner.isBot && !isMySheet,
+  );
+  const showInputs =
+    Boolean(sheetOwner) &&
+    !sheetOwner?.isBot &&
+    (simultaneous
+      ? isMySheet && !mySheetLocked
+      : online
+        ? isMySheet
+        : state.curtainOpen);
   const lockedCount = state.players.filter((player) => player.locked).length;
+
+  const dispatchRef = useRef(dispatch);
+  dispatchRef.current = dispatch;
+
+  // Keep what is typed on the table as a draft: when the answer clock runs out
+  // the open sheet is locked with these answers instead of an empty one.
+  useEffect(() => {
+    if (!showInputs) return;
+    const timer = window.setTimeout(() => {
+      dispatchRef.current({
+        type: 'saveDraft',
+        answers,
+        playerId: online?.youId,
+      });
+    }, 250);
+    return () => window.clearTimeout(timer);
+  }, [answers, showInputs, online?.youId]);
   const filled = answers.filter((answer) => answer.trim()).length;
   const stillWriting = state.players.filter((player) => !player.locked);
 
@@ -108,14 +138,6 @@ export function AnsweringStage({
 
   if (!sheetOwner) return null;
 
-  const isMySheet = !online || sheetOwner.id === online.youId;
-  const mySheetLocked = Boolean(sheetOwner.locked);
-  const isOtherHuman = Boolean(
-    online && !simultaneous && !sheetOwner.isBot && !isMySheet,
-  );
-  const showInputs = simultaneous
-    ? isMySheet && !mySheetLocked && !sheetOwner.isBot
-    : !sheetOwner.isBot && (online ? isMySheet : state.curtainOpen);
   const waitingNames = stillWriting.map((player) => player.name);
 
   return (

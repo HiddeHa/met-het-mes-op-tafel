@@ -5,12 +5,11 @@ import type { GameState } from '../game/types';
 export function PotDisplay({ state }: { state: GameState }) {
   const event = state.lastEvent;
   const isShootout = state.phase === 'shootout' && Boolean(state.shootout);
-  const shootoutBonus = state.shootout?.bonus ?? 0;
   const revealPot = state.reveal
     ? state.reveal.potAwarded + state.reveal.carried
     : state.pot;
   const amount = isShootout
-    ? shootoutBonus + state.pot
+    ? state.pot
     : state.phase === 'reveal'
       ? revealPot
       : state.pot;
@@ -22,7 +21,9 @@ export function PotDisplay({ state }: { state: GameState }) {
   const showCarry =
     !isShootout &&
     state.carryIn > 0 &&
-    (state.phase === 'answering' || state.phase === 'betting');
+    (state.phase === 'answering' ||
+      state.phase === 'betting' ||
+      state.phase === 'blindBetting');
 
   return (
     <section
@@ -39,20 +40,18 @@ export function PotDisplay({ state }: { state: GameState }) {
             + {formatMoney(state.carryIn)} doorgeschoven
           </span>
         )}
-        {isShootout && state.pot > 0 && (
-          <span className="pot-carry">+ {formatMoney(state.pot)} uit de ronde</span>
-        )}
-        {state.phase === 'betting' && (
+        {(state.phase === 'betting' || state.phase === 'blindBetting') && (
           <span className="pot-live">
-            <span className="pulse-dot" aria-hidden /> Inzetronde
+            <span className="pulse-dot" aria-hidden />{' '}
+            {state.phase === 'blindBetting' ? 'Blinde inzet' : 'Inzetronde'}
           </span>
         )}
         {state.phase === 'answerReveal' && (
-          <span className="pot-carry">Antwoorden op tafel</span>
+          <span className="pot-carry">Eigen briefje op tafel</span>
         )}
         {isShootout && (
           <span className="pot-live">
-            <span className="pulse-dot" aria-hidden /> Finale
+            <span className="pulse-dot" aria-hidden /> Gelijke stand
           </span>
         )}
         {state.phase === 'reveal' && state.reveal && (
@@ -69,12 +68,10 @@ export function PotDisplay({ state }: { state: GameState }) {
       <div className="pot-meta">
         <span>
           {isShootout
-            ? state.pot > 0
-              ? `Bonus ${formatMoney(shootoutBonus)} + pot ${formatMoney(state.pot)}`
-              : 'Eerste bel, eerste antwoord — fout is eruit'
+            ? 'Eerste bel, eerste antwoord — fout is eruit'
             : state.phase === 'answering' || state.phase === 'answerReveal'
               ? `Verplichte inzet ${formatMoney(state.roundStake)} p.p.`
-              : state.phase === 'betting'
+              : state.phase === 'betting' || state.phase === 'blindBetting'
                 ? `Hoogste inzet ${formatMoney(state.highestBet)}`
                 : `Beste briefje ${state.reveal?.bestCount ?? 0} van 4`}
         </span>

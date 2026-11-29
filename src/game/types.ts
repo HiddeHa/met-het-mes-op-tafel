@@ -43,6 +43,7 @@ export interface GameConfig {
 export type Phase =
   | 'menu'
   | 'answering'
+  | 'blindBetting'
   | 'answerReveal'
   | 'betting'
   | 'reveal'
@@ -91,8 +92,13 @@ export interface ShootoutState {
   answer: string;
   correct: boolean | null;
   winnerId: string | null;
-  bonus: number;
   lastWrong: { playerId: string; answer: string } | null;
+  /** The tied top scorers competing for the round pot. */
+  contenders: string[];
+  /** Set when the question pool ran out and the pot is split instead. */
+  split: boolean;
+  /** The round pot at stake. */
+  pot: number;
 }
 
 export type GameEventKind =
@@ -120,6 +126,19 @@ export interface LogEntry {
   tone: 'neutral' | 'gold' | 'good' | 'bad';
 }
 
+export interface BetHistoryEntry {
+  round: 'blind' | 'final';
+  playerId: string;
+  playerName: string;
+  kind: 'check' | 'call' | 'raise' | 'fold';
+  /** Chips this move added to the pot (0 for check and fold). */
+  amount: number;
+  /** The player's total bet in this round after the move. */
+  total: number;
+  /** Pot after the move. */
+  pot: number;
+}
+
 export interface GameState {
   phase: Phase;
   config: GameConfig | null;
@@ -130,6 +149,10 @@ export interface GameState {
   dealer: number;
   questions: Question[];
   roundStake: number;
+  /** Highest total bet a player may reach in the current betting round. */
+  betCap: number;
+  /** Minimum raise of the current betting round. */
+  betStep: number;
   answerStage: 'preview' | 'turn';
   activeAnswerer: number | null;
   curtainOpen: boolean;
@@ -141,9 +164,9 @@ export interface GameState {
   results: PlayerRoundResult[];
   reveal: RevealSummary | null;
   shootout: ShootoutState | null;
-  shootoutsPlayed: number;
   lastEvent: GameEvent | null;
   eventSeq: number;
+  betHistory: BetHistoryEntry[];
   log: LogEntry[];
   logSeq: number;
 }
@@ -158,10 +181,13 @@ export type GameAction =
   | { type: 'beginAnswering' }
   | { type: 'openCurtain' }
   | { type: 'submitAnswers'; answers: string[]; playerId?: string }
+  /** Typed answers that are not handed in yet; kept for the timeout lock. */
+  | { type: 'saveDraft'; answers: string[]; playerId?: string }
   | { type: 'startBetting' }
   | { type: 'tick' }
   | { type: 'placeBet'; amount: number }
   | { type: 'callBet' }
+  | { type: 'checkBet' }
   | { type: 'foldBet' }
   | { type: 'nextRound' }
   | { type: 'buzz'; playerId: string }

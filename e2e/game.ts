@@ -83,7 +83,7 @@ async function lockEverySheet(page: Page, answers: string[]): Promise<void> {
   let filledOne = false;
 
   while (Date.now() < deadline) {
-    if (await page.locator('.stage--answer-reveal').isVisible()) {
+    if (await page.locator('.stage--blind-betting').isVisible()) {
       expect(filledOne, 'at least one sheet was filled in through the UI').toBe(true);
       return;
     }
@@ -120,14 +120,18 @@ async function lockEverySheet(page: Page, answers: string[]): Promise<void> {
  * Bids whenever it is a human's turn: call when possible, otherwise raise,
  * otherwise pass. Keeps the human(s) in the hand so the pot is contested.
  */
-async function betUntilReveal(page: Page): Promise<void> {
+async function betUntilReveal(
+  page: Page,
+  stopSelector = '.stage--reveal, .stage--shootout',
+): Promise<void> {
   const deadline = Date.now() + 90_000;
 
   while (Date.now() < deadline) {
-    if (await page.locator('.stage--reveal').isVisible()) return;
+    if (await page.locator(stopSelector).isVisible()) return;
 
     const controls = page.locator('.bid-controls');
     const call = controls.getByRole('button', { name: /^Meegaan ·/ }).first();
+    const check = controls.getByRole('button', { name: /^Check/ }).first();
     const raise = controls
       .getByRole('button', { name: /^(Open de inzet|Verhoog) ·/ })
       .first();
@@ -135,6 +139,10 @@ async function betUntilReveal(page: Page): Promise<void> {
 
     if (await call.isVisible()) {
       await call.click();
+      continue;
+    }
+    if (await check.isVisible()) {
+      await check.click();
       continue;
     }
     if (await raise.isVisible()) {
@@ -183,6 +191,9 @@ export async function playRound(
   await page.getByRole('button', { name: /deel de briefjes uit/ }).click();
   await lockEverySheet(page, answers);
 
+  await expect(page.locator('.stage--blind-betting')).toBeVisible();
+  await betUntilReveal(page, '.stage--answer-reveal');
+
   await expect(page.locator('.stage--answer-reveal')).toBeVisible();
   const shown = (
     await page
@@ -190,9 +201,20 @@ export async function playRound(
       .allTextContents()
   ).map((text) => text.trim());
   expect(shown).toEqual(answers);
+  await expect(page.locator('.stage--answer-reveal .reveal-a')).toHaveCount(4);
+  await expect(
+    page.locator('.stage--answer-reveal .bet-history'),
+  ).toBeVisible();
+  await expect(
+    page.locator('.stage--answer-reveal .bet-history-group'),
+  ).toHaveCount(1);
 
   await page.getByRole('button', { name: /Naar de inzetronde/ }).click();
   await betUntilReveal(page);
+
+  if (await page.locator('.stage--shootout').isVisible()) {
+    await playTieShootout(page, name);
+  }
 
   await expect(page.locator('.stage--reveal')).toBeVisible();
   await expect(page.locator('.stage--reveal h2')).toHaveText('Zo viel het briefje');
@@ -200,11 +222,12 @@ export async function playRound(
     '4 van 4 goed',
   );
   await expect(page.locator('.pot-summary')).toHaveClass(/is-won/);
+  await expect(page.locator('.bet-history')).toBeVisible();
   expect(await page.locator('.score-card.is-winner').count()).toBeGreaterThan(0);
 
   await page
     .getByRole('button', {
-      name: round === totalRounds ? /Door naar de shootout/ : /Volgende ronde/,
+      name: round === totalRounds ? /Naar de eindstand/ : /Volgende ronde/,
     })
     .click();
 
@@ -212,30 +235,44 @@ export async function playRound(
 }
 
 /**
- * Buzzes, answers correctly from the bank and leaves the shootout result.
- * Handles a bot that beat the human to the buzzer and repeated shootouts.
+ * Plays an in-round tie shootout: buzzes for the named player, answers the
+ * question on screen correctly and leaves the result for the round reveal.
+ * A bot may beat the human to the buzzer, so the current question is re-read
+ * on every attempt.
  */
-export async function playShootout(page: Page, name: string): Promise<void> {
+export async function playTieShootout(page: Page, name: string): Promise<void> {
   await expect(page.locator('.stage--shootout')).toBeVisible();
-  const questionText = (
-    (await page.locator('.stage--shootout .qcard-text').first().textContent()) ?? ''
-  ).trim();
-  const correct = answerFor(questionText);
-
   const deadline = Date.now() + 120_000;
+
   while (Date.now() < deadline) {
     if (await page.locator('.shootout-result').isVisible()) break;
 
     const input = page.locator('#shootout-input');
     if (await input.isVisible()) {
-      await input.fill(correct);
+      const text = (
+        (await page.locator('.stage--shootout .qcard-text').first().textContent()) ?? ''
+      ).trim();
+      await input.fill(answerFor(text));
       await page.getByRole('button', { name: 'Antwoord', exact: true }).click();
+      // Online the result arrives a beat later; wait for the input to disappear
+      // so the next loop does not try to fill an unmounting field.
+      await page
+        .waitForFunction(
+          () =>
+            !document.querySelector('#shootout-input') ||
+            Boolean(document.querySelector('.shootout-result')),
+          undefined,
+          { timeout: 5_000 },
+        )
+        .catch(() => {});
       continue;
     }
 
     const buzzer = page.locator('.buzzer').filter({ hasText: name }).first();
-    if (await buzzer.isEnabled()) {
-      await buzzer.click();
+    if (await buzzer.isVisible() && (await buzzer.isEnabled())) {
+      // A bot can take the buzz between the check and the click; the click
+      // then waits on a disabled button. Treat that as a lost race.
+      await clickWhenVisible(buzzer).catch(() => {});
       continue;
     }
 
@@ -243,16 +280,8 @@ export async function playShootout(page: Page, name: string): Promise<void> {
   }
 
   await expect(page.locator('.shootout-result')).toBeVisible();
-  await expect(page.locator('.shootout-result')).toContainText(correct);
-
   await page.getByRole('button', { name: /^Verder/ }).click();
-  await page.waitForFunction(
-    () =>
-      Boolean(document.querySelector('.end')) ||
-      Boolean(document.querySelector('.countdown')),
-    undefined,
-    { timeout: 15_000 },
-  );
+  await expect(page.locator('.stage--reveal')).toBeVisible();
 }
 
 export interface OnlineStartOptions {
@@ -339,11 +368,15 @@ async function clickWhenVisible(
 }
 
 /** Whichever tab holds the current bid acts; the other one waits. */
-async function betOnline(host: Page, guest: Page): Promise<void> {
+async function betOnline(
+  host: Page,
+  guest: Page,
+  stopSelector = '.stage--reveal, .stage--shootout',
+): Promise<void> {
   const deadline = Date.now() + 90_000;
 
   while (Date.now() < deadline) {
-    if (await host.locator('.stage--reveal').isVisible()) return;
+    if (await host.locator(stopSelector).isVisible()) return;
 
     let acted = false;
     for (const page of [host, guest]) {
@@ -352,6 +385,7 @@ async function betOnline(host: Page, guest: Page): Promise<void> {
 
       const buttons = [
         controls.getByRole('button', { name: /^Meegaan ·/ }).first(),
+        controls.getByRole('button', { name: /^Check/ }).first(),
         controls
           .getByRole('button', { name: /^(Open de inzet|Verhoog) ·/ })
           .first(),
@@ -402,10 +436,11 @@ export async function playOnlineRound(
   options: {
     round: number;
     totalRounds: number;
+    hostName: string;
     guestName: string;
   },
 ): Promise<{ texts: string[]; answers: string[] }> {
-  const { round, totalRounds, guestName } = options;
+  const { round, totalRounds, hostName, guestName } = options;
 
   await expect(host.locator('.round-pill')).toHaveText(
     `Ronde ${round} / ${totalRounds}`,
@@ -430,67 +465,44 @@ export async function playOnlineRound(
 
   await fillOnlineSheet(guest, answers);
 
+  await expect(host.locator('.stage--blind-betting')).toBeVisible();
+  await expect(guest.locator('.stage--blind-betting')).toBeVisible();
+  await betOnline(host, guest, '.stage--answer-reveal');
+
   await expect(host.locator('.stage--answer-reveal')).toBeVisible();
   await expect(guest.locator('.stage--answer-reveal')).toBeVisible();
   expect(await readRevealedAnswers(host)).toEqual(answers);
   expect(await readRevealedAnswers(guest)).toEqual(answers);
+  await expect(
+    host.locator('.stage--answer-reveal .bet-history'),
+  ).toBeVisible();
+  await expect(
+    host.locator('.stage--answer-reveal .bet-history-group'),
+  ).toHaveCount(1);
 
   await host.getByRole('button', { name: /Naar de inzetronde/ }).click();
   await betOnline(host, guest);
 
+  if (await host.locator('.stage--shootout').isVisible()) {
+    await playTieShootout(host, hostName);
+    await expect(guest.locator('.stage--reveal')).toBeVisible();
+  }
+
   await expect(host.locator('.stage--reveal')).toBeVisible();
   await expect(guest.locator('.stage--reveal')).toBeVisible();
   for (const page of [host, guest]) {
-    await expect(page.locator('.score-card.is-winner')).toHaveCount(2);
+    await expect(page.locator('.score-card.is-winner')).toHaveCount(1);
     await expect(page.locator('.pot-summary')).toHaveClass(/is-won/);
+    await expect(page.locator('.bet-history')).toBeVisible();
   }
 
   await host
     .getByRole('button', {
-      name: round === totalRounds ? /Door naar de shootout/ : /Volgende ronde/,
+      name: round === totalRounds ? /Naar de eindstand/ : /Volgende ronde/,
     })
     .click();
 
   return { texts, answers };
-}
-
-/** The host buzzes first, answers correctly, and both tabs reach the end screen. */
-export async function playOnlineShootout(
-  host: Page,
-  guest: Page,
-  hostName: string,
-): Promise<void> {
-  await expect(host.locator('.stage--shootout')).toBeVisible();
-  await expect(guest.locator('.stage--shootout')).toBeVisible();
-
-  const questionText = (
-    (await host.locator('.stage--shootout .qcard-text').first().textContent()) ?? ''
-  ).trim();
-  const correct = answerFor(questionText);
-  await expect(guest.locator('.stage--shootout .qcard-text').first()).toHaveText(
-    questionText,
-  );
-
-  const buzzer = host.locator('.buzzer').filter({ hasText: hostName }).first();
-  await expect(buzzer).toBeEnabled({ timeout: 20_000 });
-  await buzzer.click();
-  await expect(guest.locator('.thinking-panel')).toContainText(
-    `${hostName} heeft gebeld`,
-  );
-
-  const input = host.locator('#shootout-input');
-  await expect(input).toBeVisible();
-  await input.fill(correct);
-  await host.getByRole('button', { name: 'Antwoord', exact: true }).click();
-
-  await expect(host.locator('.shootout-result')).toBeVisible();
-  await expect(guest.locator('.shootout-result')).toBeVisible();
-  await expect(host.locator('.shootout-result')).toContainText(correct);
-  await expect(guest.locator('.shootout-result')).toContainText(correct);
-
-  await host.getByRole('button', { name: /^Verder/ }).click();
-  await expect(host.locator('.end')).toBeVisible();
-  await expect(guest.locator('.end')).toBeVisible();
 }
 
 export async function assertEndScreen(
@@ -514,11 +526,10 @@ export async function assertEndScreen(
     expect(values[index - 1]).toBeGreaterThanOrEqual(values[index]);
   }
 
-  // €750 start money per player, plus at most four €100 shootout bonuses.
+  // Betting only moves money between players, so the table total is fixed.
   const start = 750 * players;
   const total = values.reduce((sum, value) => sum + value, 0);
-  expect(total).toBeGreaterThanOrEqual(start);
-  expect(total).toBeLessThanOrEqual(start + 400);
+  expect(total).toBe(start);
 
   const winners = page.locator('.leaderboard-row.is-winner');
   expect(await winners.count()).toBeGreaterThanOrEqual(1);

@@ -216,14 +216,37 @@ describe('online rooms', () => {
       'Rijksmuseum',
     ]);
     expect(host.lastState?.players[1].answers).toEqual(['', '', '', '']);
-    expect(host.lastState?.phase).toBe('answerReveal');
+    expect(host.lastState?.phase).toBe('blindBetting');
     expect(
-      host.lastState?.questions.every((question) => question.answers.length > 0),
+      host.lastState?.questions.every((question) => question.answers.length === 0),
     ).toBe(true);
     expect(host.lastState?.config?.seed).toBe(0);
     expect(host.lastState?.pool).toEqual([]);
 
-    // The answers are on the table; the host opens the bidding round.
+    // The blind betting round opens before anyone sees what was correct.
+    await new Promise((resolve) => setTimeout(resolve, 150));
+    friend.send({ type: 'action', action: { type: 'placeBet', amount: 20 } });
+    await host.waitState(
+      (state) => state.phase === 'blindBetting' && state.currentBidder === 0,
+      12000,
+    );
+    await new Promise((resolve) => setTimeout(resolve, 150));
+    host.send({ type: 'action', action: { type: 'callBet' } });
+
+    const revealed = await host.waitState(
+      (state) => state.phase === 'answerReveal',
+      12000,
+    );
+    expect(revealed.players.every((player) => player.locked)).toBe(true);
+    expect(revealed.questions.every((question) => question.answers.length > 0)).toBe(
+      true,
+    );
+    // Each player sees only their own sheet at this point.
+    expect(revealed.players[0].correctAnswers).not.toBeNull();
+    expect(revealed.players[1].correctAnswers).toBeNull();
+    expect(revealed.results).toEqual([]);
+
+    // The own sheet is on the table; the host opens the final betting round.
     await new Promise((resolve) => setTimeout(resolve, 150));
     host.send({ type: 'action', action: { type: 'startBetting' } });
     const betting = await host.waitState(

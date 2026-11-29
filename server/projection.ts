@@ -55,6 +55,7 @@ export function projectStateFor(state: GameState, viewerId: string): GameState {
     shootout: state.shootout
       ? {
           ...state.shootout,
+          contenders: [...state.shootout.contenders],
           eliminated: [...state.shootout.eliminated],
           lastWrong: state.shootout.lastWrong
             ? { ...state.shootout.lastWrong }

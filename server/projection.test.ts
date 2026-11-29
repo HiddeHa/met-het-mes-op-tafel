@@ -30,11 +30,30 @@ function answerAll(state: GameState): GameState {
   return next;
 }
 
+function finishBlind(state: GameState): GameState {
+  let next = state;
+  let raised = false;
+  let guard = 0;
+  while (next.phase === 'blindBetting') {
+    if (guard++ > 10) throw new Error('blind betting did not resolve');
+    if (!raised) {
+      next = gameReducer(next, {
+        type: 'placeBet',
+        amount: next.highestBet + 10,
+      });
+      raised = true;
+    } else {
+      next = gameReducer(next, { type: 'callBet' });
+    }
+  }
+  return next;
+}
+
 function foldRound(state: GameState): GameState {
-  let next =
-    state.phase === 'answerReveal'
-      ? gameReducer(state, { type: 'startBetting' })
-      : state;
+  let next = state.phase === 'blindBetting' ? finishBlind(state) : state;
+  if (next.phase === 'answerReveal') {
+    next = gameReducer(next, { type: 'startBetting' });
+  }
   let guard = 0;
   while (next.phase === 'betting') {
     if (guard++ > 10) throw new Error('betting did not resolve');
@@ -73,14 +92,15 @@ describe('projectStateFor', () => {
     ]);
   });
 
-  it('shows the correct answers but no sheets during the answer reveal', () => {
-    const state = answerAll(start());
+  it('shows the correct answers and only your own sheet at the answer reveal', () => {
+    const state = finishBlind(answerAll(start()));
     expect(state.phase).toBe('answerReveal');
 
     const hostView = projectStateFor(state, 'p0');
     expect(hostView.questions.every((question) => question.answers.length > 0)).toBe(
       true,
     );
+    expect(hostView.players[0].correctAnswers).not.toBeNull();
     expect(hostView.players[1].answers).toEqual(['', '', '', '']);
     expect(hostView.players[1].correctAnswers).toBeNull();
     expect(hostView.results).toEqual([]);

@@ -28,8 +28,8 @@ Modes:
 
 The end screen shows the final leaderboard and the pot each player took home.
 
-**Question sets.** Before starting, pick which bank to play: **Klassiek** (49
-questions across the seven trivia categories) or **Memes** (30 internet-meme
+**Question sets.** Before starting, pick which bank to play: **Klassiek** (220
+questions across the eleven trivia categories) or **Memes** (30 internet-meme
 questions, English prompts). The meme set is smaller, so it caps the table at
 seven rounds instead of nine. Online, the host picks the set when creating the
 room and everyone else plays that set.
@@ -112,12 +112,15 @@ proxy follows.
    obligatory stake of the round; you can call, raise or fold. Every extra bet is paid from your bankroll straight into the
    pot. If all opponents fold, the last player may still raise or fold.
 4. **Onthullen** — all sheets open. The pot is claimed by the non-folded
-   player with the **most correct answers**; equal counts split it. If no
+   player with the **most correct answers**. If several players tie for the
+   top score, they play a shootout for the pot instead of splitting it. If no
    remaining player has a correct answer, the pot carries over and grows.
-5. **Shootout** — after the last round a hard question appears. Buzz first
-   (keys `1`–`3`, one per seat), answer correctly for a €100 bonus plus the
-   remaining pot. A wrong answer eliminates you and reopens the buzzer. Ties
-   trigger another shootout.
+5. **Shootout** — only the tied top scorers may buzz (keys `1`–`3`, one per
+   seat). A correct answer takes the whole pot. A wrong answer eliminates you:
+   with two players the other one wins at once, with three a fresh question
+   goes to the two survivors. If nobody buzzes in time, a new question follows;
+   when the bank runs out, the pot is split. The last round ends on the end
+   screen — there is no finale shootout.
 
 ## Stack
 
@@ -125,7 +128,7 @@ proxy follows.
 - Pure reducer state machine, no external state or UI libraries
 - Authoritative Node game server (`ws`) that owns rooms and redacts state
 - WebAudio-synthesised sound effects, no audio assets
-- JSON question bank split in two sets: 49 classic questions across 7
+- JSON question bank split in two sets: 220 classic questions across 11
   categories, and 30 English meme questions in their own category
 - Vitest for reducer, answer-matching, room/projection and full-game tests
 
@@ -139,7 +142,7 @@ src/
     engine.ts             constants, obligatory stakes, player creation, bidding helpers
     ai.ts                 bot answer, bid, buzz and shootout logic
     matching.ts           accent/punctuation-insensitive answer matching
-    data/questions.json   79 questions with accepted alternative answers
+    data/questions.json   220 classic and 30 meme questions with accepted alternatives
     machine.test.ts       rules and scoring tests
     simulation.test.ts    20 complete solo games driven by the AI
   hooks/
@@ -181,11 +184,12 @@ skips a phase. The tests are aimed at exactly that.
 
 ### Unit and integration — `npm test`
 
-44 Vitest tests over five files, no browser needed, under two seconds:
+57 Vitest tests over six files, no browser needed, under two seconds:
 
 | File | Tests | What it pins down |
 |---|---|---|
-| `machine.test.ts` | 32 | the reducer: turns, bid steps, folding, pot division, shootout, carry-over |
+| `machine.test.ts` | 41 | the reducer: turns, bid steps, folding, tie shootout, carry-over |
+| `questions.test.ts` | 4 | question bank: unique ids and prompts, category sizes, non-empty answers |
 | `matching.test.ts` | 5 | answer matching: case, accents, articles, typos, alternative spellings |
 | `projection.test.ts` | 3 | what each player receives over the socket — another player's sheet stays closed |
 | `online.test.ts` | 3 | rooms: create, join, start, and no secret sheets in the protocol |
@@ -200,14 +204,14 @@ fails there even if the screens look right.
 This builds the app, serves it on port `8899` in a temporary Node process (so a
 live table on `8787` is left alone) and plays four complete games in Chromium:
 
-- a solo classic game of five rounds, through the shootout and the end screen;
+- a solo classic game of five rounds, through the tie shootouts and the end screen;
 - a solo meme game of five rounds;
 - a three-player local game with the pass-the-screen curtain;
 - a two-player online game in two browser contexts, joined with a room code.
 
 Each round the scripts read the four questions from the screen, answer them
 from `src/game/data/questions.json`, check the answer reveal, bid, check the
-pot and score, and finish the shootout. They read the question bank instead of
+pot and score, and finish any tie shootout. They read the question bank instead of
 hard-coding answers, so the suite keeps working when questions change — and
 fails loudly if the screen shows a question that is not in the bank.
 

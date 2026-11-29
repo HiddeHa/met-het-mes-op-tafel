@@ -201,7 +201,7 @@ export async function createOnlineServer(
       const now = Date.now();
       if (
         room.state &&
-        ['answering', 'answerReveal', 'betting', 'shootout'].includes(
+        ['answering', 'blindBetting', 'answerReveal', 'betting', 'shootout'].includes(
           room.state.phase,
         ) &&
         now - room.lastTickAt >= 1000
@@ -305,10 +305,30 @@ export async function createOnlineServer(
         if (state.players[state.activeAnswerer]?.id !== gameId) return null;
         return { type: 'submitAnswers', answers };
       }
+      case 'saveDraft': {
+        if (state.phase !== 'answering' || state.answerStage !== 'turn') return null;
+        if (!Array.isArray(action.answers)) return null;
+        if (current.locked) return null;
+        const answers = Array.from({ length: 4 }, (_, index) => {
+          const value = action.answers[index];
+          return typeof value === 'string' ? value.slice(0, 140) : '';
+        });
+        if (state.config?.simultaneous) {
+          return { type: 'saveDraft', answers, playerId: gameId };
+        }
+        if (state.activeAnswerer === null) return null;
+        if (state.players[state.activeAnswerer]?.id !== gameId) return null;
+        return { type: 'saveDraft', answers };
+      }
       case 'startBetting':
         return state.phase === 'answerReveal' ? { type: 'startBetting' } : null;
       case 'placeBet': {
-        if (state.phase !== 'betting' || state.currentBidder === null) return null;
+        if (
+          (state.phase !== 'betting' && state.phase !== 'blindBetting') ||
+          state.currentBidder === null
+        ) {
+          return null;
+        }
         if (state.players[state.currentBidder]?.id !== gameId) return null;
         if (typeof action.amount !== 'number' || !Number.isFinite(action.amount)) {
           return null;
@@ -316,11 +336,33 @@ export async function createOnlineServer(
         return { type: 'placeBet', amount: Math.floor(action.amount) };
       }
       case 'callBet':
-        if (state.phase !== 'betting' || state.currentBidder === null) return null;
+        if (
+          (state.phase !== 'betting' && state.phase !== 'blindBetting') ||
+          state.currentBidder === null
+        ) {
+          return null;
+        }
         if (state.players[state.currentBidder]?.id !== gameId) return null;
         return { type: 'callBet' };
+      case 'checkBet': {
+        if (
+          (state.phase !== 'betting' && state.phase !== 'blindBetting') ||
+          state.currentBidder === null
+        ) {
+          return null;
+        }
+        const bidder = state.players[state.currentBidder];
+        if (!bidder || bidder.id !== gameId) return null;
+        if (bidder.bet < state.highestBet) return null;
+        return { type: 'checkBet' };
+      }
       case 'foldBet':
-        if (state.phase !== 'betting' || state.currentBidder === null) return null;
+        if (
+          (state.phase !== 'betting' && state.phase !== 'blindBetting') ||
+          state.currentBidder === null
+        ) {
+          return null;
+        }
         if (state.players[state.currentBidder]?.id !== gameId) return null;
         return { type: 'foldBet' };
       case 'beginAnswering':
@@ -582,9 +624,6 @@ export async function createOnlineServer(
         if (!player || !player.connected || player.socket !== session.socket) {
           return;
         }
-        const now = Date.now();
-        if (now - session.lastActionAt < 80) return;
-        session.lastActionAt = now;
         if (
           !message.action ||
           typeof message.action !== 'object' ||
@@ -592,6 +631,14 @@ export async function createOnlineServer(
         ) {
           return;
         }
+        // Drafts stream in while someone types; only those are rate limited.
+        // Real moves (locking a sheet, betting) must never be dropped just
+        // because a debounced draft landed a moment earlier.
+        const now = Date.now();
+        if (message.action.type === 'saveDraft' && now - session.lastActionAt < 80) {
+          return;
+        }
+        session.lastActionAt = now;
         const action = validateAction(room.state, player, message.action);
         if (!action) return;
         applyAction(room, action);

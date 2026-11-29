@@ -18,7 +18,7 @@ function statusFor(state: GameState, player: Player, index: number): string {
     return player.locked ? 'Briefje op slot' : 'Wacht';
   }
 
-  if (state.phase === 'betting') {
+  if (state.phase === 'betting' || state.phase === 'blindBetting') {
     if (player.folded) return 'Past';
     if (state.currentBidder === index) return 'Aan zet';
     if (player.bet > 0) return `€ ${player.bet} ingezet`;
@@ -32,6 +32,7 @@ function statusFor(state: GameState, player: Player, index: number): string {
   }
 
   if (state.phase === 'shootout' && state.shootout) {
+    if (!state.shootout.contenders.includes(player.id)) return 'Kijkt toe';
     if (state.shootout.eliminated.includes(player.id)) return 'Uitgeschakeld';
     if (state.shootout.buzzedBy === player.id) return 'Aan het antwoorden';
     if (state.shootout.winnerId === player.id) return 'Shootout-winnaar';
@@ -56,7 +57,9 @@ export function Seat({
     (state.config?.simultaneous
       ? !player.locked
       : state.activeAnswerer === index);
-  const isBidding = state.phase === 'betting' && state.currentBidder === index;
+  const isBidding =
+    (state.phase === 'betting' || state.phase === 'blindBetting') &&
+    state.currentBidder === index;
   const isBuzzing =
     state.phase === 'shootout' && state.shootout?.buzzedBy === player.id;
   const isWinner =
@@ -65,7 +68,10 @@ export function Seat({
     state.phase === 'shootout' &&
     Boolean(state.shootout?.eliminated.includes(player.id));
   const isFolded =
-    (state.phase === 'betting' || state.phase === 'reveal') && player.folded;
+    (state.phase === 'betting' ||
+      state.phase === 'blindBetting' ||
+      state.phase === 'reveal') &&
+    player.folded;
   const isCorrect =
     state.phase === 'reveal' && (player.correctCount ?? 0) > 0 && !player.folded;
   const isWrong =
@@ -104,9 +110,11 @@ export function Seat({
           <span>Bankroll</span>
           <strong>{formatMoney(player.bankroll)}</strong>
         </span>
-        {state.phase === 'betting' && !player.folded && player.bet > 0 && (
-          <span className="seat-wager">€ {player.bet}</span>
-        )}
+        {(state.phase === 'betting' || state.phase === 'blindBetting') &&
+          !player.folded &&
+          player.bet > 0 && (
+            <span className="seat-wager">€ {player.bet}</span>
+          )}
         {isEliminated && <span className="seat-out-tag">ERUIT</span>}
       </div>
     </article>

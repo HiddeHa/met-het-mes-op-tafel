@@ -28,6 +28,7 @@ export function useGame(paused = false): GameController {
     if (paused) return;
     if (
       state.phase !== 'answering' &&
+      state.phase !== 'blindBetting' &&
       state.phase !== 'answerReveal' &&
       state.phase !== 'betting' &&
       state.phase !== 'shootout'
@@ -68,7 +69,12 @@ export function useGame(paused = false): GameController {
   // Bots place bets on their turn.
   useEffect(() => {
     if (paused) return;
-    if (state.phase !== 'betting' || state.currentBidder === null) return;
+    if (
+      (state.phase !== 'betting' && state.phase !== 'blindBetting') ||
+      state.currentBidder === null
+    ) {
+      return;
+    }
     const player = state.players[state.currentBidder];
     if (!player?.isBot) return;
     const bidder = state.currentBidder;
@@ -79,6 +85,8 @@ export function useGame(paused = false): GameController {
         dispatch({ type: 'placeBet', amount: decision.amount ?? 10 });
       } else if (decision.kind === 'call') {
         dispatch({ type: 'callBet' });
+      } else if (decision.kind === 'check') {
+        dispatch({ type: 'checkBet' });
       } else {
         dispatch({ type: 'foldBet' });
       }

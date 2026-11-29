@@ -34,6 +34,7 @@ export function ShootoutStage({
       if (!Number.isInteger(seat) || seat < 0) return;
       const player = state.players[seat];
       if (!player || player.isBot) return;
+      if (!shootout.contenders.includes(player.id)) return;
       if (online && player.id !== online.youId) return;
       if (shootout.eliminated.includes(player.id)) return;
       event.preventDefault();
@@ -45,13 +46,19 @@ export function ShootoutStage({
 
   if (!shootout) return null;
 
+  const contenders = state.players.filter((player) =>
+    shootout.contenders.includes(player.id),
+  );
+  const spectators = state.players.filter(
+    (player) => !shootout.contenders.includes(player.id),
+  );
   const buzzedPlayer = shootout.buzzedBy
     ? state.players.find((player) => player.id === shootout.buzzedBy)
     : null;
   const winner = shootout.winnerId
     ? state.players.find((player) => player.id === shootout.winnerId)
     : null;
-  const eliminatedPlayers = state.players.filter((player) =>
+  const eliminatedPlayers = contenders.filter((player) =>
     shootout.eliminated.includes(player.id),
   );
   const lastWrongPlayer = shootout.lastWrong
@@ -67,13 +74,12 @@ export function ShootoutStage({
     <section className="stage stage--shootout">
       <div className="shootout-banner">
         <div>
-          <p className="eyebrow">De finale</p>
+          <p className="eyebrow">Gelijke stand</p>
           <h2>Shootout</h2>
         </div>
         <p>
-          Eerste bel, eerste antwoord. Goed ={' '}
-          <strong>{formatMoney(shootout.bonus)}</strong> en de resterende pot.
-          Fout = eruit.
+          <strong>{formatMoney(shootout.pot)}</strong> staat op het spel. Goed
+          antwoord wint de pot; fout antwoord en je ligt eruit.
         </p>
       </div>
 
@@ -98,32 +104,34 @@ export function ShootoutStage({
         />
       )}
 
-      {shootout.lastWrong && shootout.stage === 'open' && lastWrongPlayer && (
+      {shootout.lastWrong && shootout.stage !== 'result' && lastWrongPlayer && (
         <div className="wrong-flash" role="status">
           <strong>Fout!</strong> {lastWrongPlayer.name} antwoordde{' '}
           {shootout.lastWrong.answer ? `"${shootout.lastWrong.answer}"` : 'niets'} en
-          ligt eruit. De bel is weer open.
+          ligt eruit.
+          {shootout.stage === 'countdown' ? ' Nieuwe vraag.' : ' De bel is weer open.'}
         </div>
       )}
 
       <div className="buzzers" aria-label="Buzzers">
-        {state.players.map((player, index) => {
-          if (player.isBot) return null;
+        {contenders.map((player) => {
+          const seat = state.players.findIndex((entry) => entry.id === player.id);
           const eliminated = shootout.eliminated.includes(player.id);
           const isBuzzed = shootout.buzzedBy === player.id;
           const mine = !online || player.id === online.youId;
+          const active = canBuzz && !eliminated && mine;
           return (
             <button
               key={player.id}
               type="button"
-              className={`buzzer ${eliminated ? 'is-out' : ''} ${isBuzzed ? 'is-buzzed' : ''} ${
-                mine ? '' : 'is-remote'
-              }`}
-              disabled={!canBuzz || eliminated || !mine}
+              className={`buzzer buzzer--big ${eliminated ? 'is-out' : ''} ${
+                isBuzzed ? 'is-buzzed' : ''
+              } ${mine ? '' : 'is-remote'}`}
+              disabled={!active}
               onClick={() => dispatch({ type: 'buzz', playerId: player.id })}
             >
               <span className="buzzer-key" aria-hidden>
-                {index + 1}
+                {seat + 1}
               </span>
               <span className="buzzer-avatar" aria-hidden>
                 {player.avatar}
@@ -131,22 +139,25 @@ export function ShootoutStage({
               <span className="buzzer-name">{player.name}</span>
               <span className="buzzer-action">
                 {eliminated
-                  ? 'Uitgeschakeld'
+                  ? 'Ligt eruit'
                   : isBuzzed
                     ? 'Aan het antwoorden'
                     : !mine
                       ? 'Alleen je eigen bel'
                       : canBuzz
-                        ? 'BUZZ'
+                        ? 'BEL!'
                         : 'Wacht op de bel'}
               </span>
+              {active && (
+                <span className="buzzer-sub">Druk om te antwoorden</span>
+              )}
             </button>
           );
         })}
 
-        {state.players.some((player) => player.isBot) && (
+        {contenders.some((player) => player.isBot) && (
           <div className="bot-buzzers">
-            {state.players
+            {contenders
               .filter((player) => player.isBot)
               .map((player) => {
                 const eliminated = shootout.eliminated.includes(player.id);
@@ -227,13 +238,24 @@ export function ShootoutStage({
         </div>
       )}
 
-      {shootout.stage === 'open' && !shootout.lastWrong && (
+      {shootout.stage === 'open' && (
         <p className="buzz-hint">
           <span aria-hidden>⌨️</span>{' '}
           {online
-            ? 'Druk op je eigen cijfer of klik op je buzzer zodra je het weet.'
-            : 'Druk op je cijfer (1, 2 of 3) of klik op je buzzer zodra je het weet.'}
+            ? 'Druk op je eigen cijfer of op je BEL-knop zodra je het weet.'
+            : 'Druk op je cijfer (1, 2 of 3) of op je BEL-knop zodra je het weet.'}
         </p>
+      )}
+
+      {spectators.length > 0 && shootout.stage !== 'result' && (
+        <div className="eliminated-row">
+          <span>Kijkt toe:</span>
+          {spectators.map((player) => (
+            <span key={player.id} className="eliminated-chip">
+              {player.avatar} {player.name}
+            </span>
+          ))}
+        </div>
       )}
 
       {eliminatedPlayers.length > 0 && shootout.stage !== 'result' && (
@@ -248,24 +270,31 @@ export function ShootoutStage({
       )}
 
       {shootout.stage === 'result' && (
-        <div className={`shootout-result ${winner ? 'is-winner' : ''}`}>
+        <div className={`shootout-result ${winner || shootout.split ? 'is-winner' : ''}`}>
           <div>
             <span className="eyebrow">
-              {winner ? 'De shootout is beslist' : 'Geen winnaar'}
+              {shootout.split
+                ? 'De vragen zijn op'
+                : winner
+                  ? 'De shootout is beslist'
+                  : 'Geen winnaar'}
             </span>
             <h3>
               {winner
-                ? `${winner.avatar} ${winner.name} wint ${formatMoney(shootout.bonus + state.pot)}!`
-                : 'Niemand durfde of kon het goed beantwoorden.'}
+                ? `${winner.avatar} ${winner.name} wint ${formatMoney(shootout.pot)}!`
+                : shootout.split
+                  ? 'De pot wordt gedeeld'
+                  : 'Niemand durfde of kon het goed beantwoorden.'}
             </h3>
             <p>
-              {winner && state.pot > 0 && (
+              {shootout.split ? (
                 <>
-                  {formatMoney(shootout.bonus)} shootoutbonus +{' '}
-                  {formatMoney(state.pot)} uit de pot. Het juiste antwoord was{' '}
+                  De pot van {formatMoney(shootout.pot)} wordt verdeeld. Het
+                  juiste antwoord was{' '}
                 </>
+              ) : (
+                <>Het juiste antwoord was </>
               )}
-              {!(winner && state.pot > 0) && <>Het juiste antwoord was </>}
               <strong>{shootout.question.answers[0]}</strong>.
             </p>
           </div>

@@ -32,14 +32,15 @@ export const MIN_BET = 10;
 /** Maximale verhoging bovenop de verplichte inzet van de ronde. */
 export const MAX_BET = 50;
 export const BET_STEP = 10;
-export const SHOOTOUT_BONUS = 100;
-export const MAX_SHOOTOUTS = 4;
+/** De blinde inzetronde gaat met kleinere stappen dan de laatste ronde. */
+export const BLIND_BET_STEP = 5;
 export const MAX_ROUNDS = 9;
 
 export const PREVIEW_SECONDS = 20;
 export const ANSWER_SECONDS = 90;
 export const ANSWER_REVEAL_SECONDS = 20;
 export const BET_SECONDS = 25;
+export const BLIND_BET_SECONDS = 15;
 export const SHOOTOUT_OPEN_SECONDS = 10;
 export const SHOOTOUT_REOPEN_SECONDS = 6;
 export const SHOOTOUT_ANSWER_SECONDS = 8;
@@ -165,7 +166,7 @@ export function deckQuestions(deck: QuestionDeck = 'classic'): Question[] {
 
 /**
  * The meme bank is smaller, so a nine-round game would run dry. Seven rounds
- * plus the shootout still fit inside its thirty questions.
+ * leave two questions for a tie shootout inside its thirty questions.
  */
 export function maxRoundsForDeck(deck: QuestionDeck = 'classic'): number {
   return deck === 'memes' ? 7 : MAX_ROUNDS;
@@ -217,12 +218,13 @@ export interface BidLimits {
   callCost: number;
   canCall: boolean;
   canRaise: boolean;
+  canCheck: boolean;
   minRaise: number;
   allIn: boolean;
 }
 
-export function getBetCap(state: Pick<GameState, 'roundStake'>): number {
-  return state.roundStake + MAX_BET;
+export function getBetCap(state: Pick<GameState, 'betCap'>): number {
+  return state.betCap;
 }
 
 export function getBidLimits(state: GameState): BidLimits | null {
@@ -233,7 +235,8 @@ export function getBidLimits(state: GameState): BidLimits | null {
   const maxTotal = Math.min(getBetCap(state), player.bet + player.bankroll);
   const callTarget = Math.min(state.highestBet, maxTotal);
   const callCost = Math.max(0, callTarget - player.bet);
-  const legalMin = state.highestBet === 0 ? MIN_BET : state.highestBet + BET_STEP;
+  const legalMin =
+    state.highestBet === 0 ? MIN_BET : state.highestBet + state.betStep;
   const minRaise = Math.min(legalMin, maxTotal);
   const canRaise = maxTotal > state.highestBet;
 
@@ -243,6 +246,7 @@ export function getBidLimits(state: GameState): BidLimits | null {
     callCost,
     canCall: state.highestBet > player.bet && callCost > 0,
     canRaise,
+    canCheck: player.bet >= state.highestBet,
     minRaise,
     allIn: maxTotal < legalMin,
   };

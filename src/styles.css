@@ -1984,6 +1984,84 @@ p {
   color: var(--muted);
 }
 
+.bet-history {
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.bet-history-title {
+  margin: 0;
+  font-size: 0.54rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+}
+
+.bet-history-group {
+  padding: 9px 11px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.bet-history-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 0.62rem;
+  color: var(--muted);
+}
+
+.bet-history-head strong {
+  color: var(--gold);
+  font-size: 0.62rem;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.bet-history-list {
+  display: grid;
+  gap: 2px;
+  margin: 7px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bet-history-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto 3.4rem;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 0.7rem;
+}
+
+.bet-history-who {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--text, #f2ebdd);
+}
+
+.bet-history-move {
+  color: var(--muted);
+}
+
+.bet-history-move--raise {
+  color: var(--gold-bright);
+}
+
+.bet-history-move--fold {
+  color: var(--muted-2);
+}
+
+.bet-history-pot {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted-2);
+}
+
 .reveal-footer {
   display: flex;
   align-items: center;
@@ -2153,6 +2231,36 @@ p {
 
 .buzzer.is-buzzed .buzzer-action {
   color: var(--gold);
+}
+
+.buzzer--big {
+  gap: 6px;
+  padding: 26px 16px 22px;
+  border-width: 2px;
+}
+
+.buzzer--big .buzzer-avatar {
+  font-size: 2.4rem;
+}
+
+.buzzer--big .buzzer-name {
+  font-size: 1rem;
+}
+
+.buzzer--big .buzzer-action {
+  font-size: 1.15rem;
+  letter-spacing: 0.12em;
+}
+
+.buzzer--big:disabled {
+  cursor: default;
+}
+
+.buzzer-sub {
+  font-size: 0.58rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.62);
 }
 
 .bot-buzzers {
@@ -3347,6 +3455,33 @@ kbd {
   .stage-head .timer {
     width: 100%;
     margin-top: 0;
+    gap: 11px;
+    padding: 8px 12px;
+    border-radius: 12px;
+    border: 1px solid rgba(232, 196, 120, 0.3);
+    background: rgba(10, 8, 16, 0.82);
+  }
+
+  .timer-track {
+    height: 10px;
+    background: rgba(255, 255, 255, 0.12);
+  }
+
+  .timer-value {
+    min-width: 3.4ch;
+    font-size: 1.1rem;
+    font-weight: 800;
+    line-height: 1;
+    color: var(--gold-bright);
+  }
+
+  .timer--danger {
+    border-color: rgba(240, 82, 94, 0.6);
+    background: rgba(122, 21, 29, 0.32);
+  }
+
+  .timer--danger .timer-value {
+    color: #ffb3ba;
   }
 
   .qcard {

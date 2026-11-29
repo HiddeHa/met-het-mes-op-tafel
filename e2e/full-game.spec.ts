@@ -2,9 +2,7 @@ import { expect, test } from '@playwright/test';
 import {
   assertEndScreen,
   playOnlineRound,
-  playOnlineShootout,
   playRound,
-  playShootout,
   startGame,
   startOnlineGame,
 } from './game';
@@ -24,10 +22,6 @@ test.describe('met het mes op tafel', () => {
     }
     expect(seen.size).toBe(20);
 
-    await playShootout(page, 'Hidde');
-    while (!(await page.locator('.end').isVisible())) {
-      await playShootout(page, 'Hidde');
-    }
     await assertEndScreen(page);
 
     await page.getByRole('button', { name: /Nog een potje/ }).click();
@@ -50,10 +44,6 @@ test.describe('met het mes op tafel', () => {
       await playRound(page, { round, totalRounds: 5, name: 'Hidde' });
     }
 
-    await playShootout(page, 'Hidde');
-    while (!(await page.locator('.end').isVisible())) {
-      await playShootout(page, 'Hidde');
-    }
     await assertEndScreen(page);
   });
 
@@ -70,10 +60,6 @@ test.describe('met het mes op tafel', () => {
       await playRound(page, { round, totalRounds: 5, name: 'Anna' });
     }
 
-    await playShootout(page, 'Anna');
-    while (!(await page.locator('.end').isVisible())) {
-      await playShootout(page, 'Anna');
-    }
     await assertEndScreen(page);
     await expect(page.locator('.end-title')).toHaveText('Anna wint');
 
@@ -101,15 +87,15 @@ test.describe('met het mes op tafel', () => {
         await playOnlineRound(host, guest, {
           round,
           totalRounds: 5,
+          hostName: 'Hidde',
           guestName: 'Gast',
         });
       }
 
-      await playOnlineShootout(host, guest, 'Hidde');
       await assertEndScreen(host, { players: 2 });
       await assertEndScreen(guest, { players: 2 });
-      await expect(host.locator('.end-title')).toHaveText('Hidde wint');
-      await expect(guest.locator('.end-title')).toHaveText('Hidde wint');
+      await expect(host.locator('.end-title')).toBeVisible();
+      await expect(guest.locator('.end-title')).toBeVisible();
     } finally {
       await hostContext.close();
       await guestContext.close();

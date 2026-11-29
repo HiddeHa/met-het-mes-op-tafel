@@ -176,7 +176,7 @@ export function Lobby({
             <span>🌐 Online met tafelcode</span>
             <span>📝 Vier vragen per ronde</span>
             <span>👀 Antwoorden eerst, dan inzetten</span>
-            <span>⚡ Shootout-finale</span>
+            <span>⚡ Shootout bij gelijke stand</span>
           </div>
         </section>
 

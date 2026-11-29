@@ -46,8 +46,8 @@ export function GameScreen({
       ? `answering-${state.questions.map((question) => question.id).join('-')}-${state.answerStage}-${state.activeAnswerer ?? 'none'}`
       : phase === 'answerReveal'
         ? `answer-reveal-${state.round}`
-        : phase === 'betting'
-        ? `betting-${state.round}-${state.currentBidder}-${state.highestBet}`
+        : phase === 'betting' || phase === 'blindBetting'
+        ? `${phase}-${state.round}-${state.currentBidder}-${state.highestBet}`
         : phase === 'reveal'
           ? `reveal-${state.round}`
           : `shootout-${shootout?.question.id}-${shootout?.stage}-${shootout?.buzzedBy ?? 'none'}`;
@@ -140,9 +140,9 @@ export function GameScreen({
               <AnsweringStage state={state} dispatch={dispatch} online={online} />
             )}
             {phase === 'answerReveal' && (
-              <AnswerRevealStage state={state} dispatch={dispatch} />
+              <AnswerRevealStage state={state} dispatch={dispatch} online={online} />
             )}
-            {phase === 'betting' && (
+            {(phase === 'betting' || phase === 'blindBetting') && (
               <BettingStage state={state} dispatch={dispatch} online={online} />
             )}
             {phase === 'reveal' && (

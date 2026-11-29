@@ -5,6 +5,7 @@ import {
   joinNames,
 } from '../game/engine';
 import type { GameAction, GameState, Player } from '../game/types';
+import { BetHistory } from './BetHistory';
 
 export function RevealStage({
   state,
@@ -119,6 +120,8 @@ export function RevealStage({
         })}
       </div>
 
+      <BetHistory entries={state.betHistory} />
+
       <div className={`pot-summary ${winners.length ? 'is-won' : 'is-carried'}`}>
         {winners.length > 0 ? (
           <>
@@ -151,7 +154,7 @@ export function RevealStage({
           className="btn btn--gold btn--wide"
           onClick={() => dispatch({ type: 'nextRound' })}
         >
-          {lastRound ? 'Door naar de shootout' : 'Volgende ronde'}
+          {lastRound ? 'Naar de eindstand' : 'Volgende ronde'}
           <span aria-hidden>→</span>
         </button>
       </div>

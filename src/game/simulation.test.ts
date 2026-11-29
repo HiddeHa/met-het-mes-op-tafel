@@ -51,6 +51,7 @@ function playGame(seed: number): GameState {
         state = gameReducer(state, { type: 'startBetting' });
         break;
 
+      case 'blindBetting':
       case 'betting': {
         if (state.currentBidder === null) throw new Error('no bidder');
         const signature = betSignature(state);
@@ -63,6 +64,8 @@ function playGame(seed: number): GameState {
           });
         } else if (decision.kind === 'call') {
           state = gameReducer(state, { type: 'callBet' });
+        } else if (decision.kind === 'check') {
+          state = gameReducer(state, { type: 'checkBet' });
         } else {
           state = gameReducer(state, { type: 'foldBet' });
         }
@@ -84,7 +87,9 @@ function playGame(seed: number): GameState {
           state = gameReducer(state, { type: 'tick' });
         } else if (shootout.stage === 'open') {
           const available = state.players.filter(
-            (player) => !shootout.eliminated.includes(player.id),
+            (player) =>
+              shootout.contenders.includes(player.id) &&
+              !shootout.eliminated.includes(player.id),
           );
           if (!available.length) throw new Error('open shootout without players');
           const chosen = available[(seed + steps) % available.length];

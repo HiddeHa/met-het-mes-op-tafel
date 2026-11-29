@@ -1633,5 +1633,1879 @@
       "Marianne",
       "Vos"
     ]
+  },
+  {
+    "id": "ges-8",
+    "category": "Geschiedenis",
+    "difficulty": 1,
+    "question": "Wie was de eerste keizer van het Romeinse Rijk?",
+    "answers": [
+      "Augustus",
+      "Octavianus",
+      "Imperator Caesar Augustus"
+    ],
+    "choices": [
+      "Augustus",
+      "Julius Caesar",
+      "Nero",
+      "Trajanus"
+    ],
+    "hint": "Hij regeerde vanaf 27 voor Christus."
+  },
+  {
+    "id": "ges-9",
+    "category": "Geschiedenis",
+    "difficulty": 1,
+    "question": "In welk jaar begon de Franse Revolutie?",
+    "answers": [
+      "1789"
+    ],
+    "choices": [
+      "1776",
+      "1789",
+      "1799",
+      "1815"
+    ],
+    "hint": "Het jaar van de bestorming van de Bastille."
+  },
+  {
+    "id": "ges-10",
+    "category": "Geschiedenis",
+    "difficulty": 2,
+    "question": "Welke Egyptische koningin was de laatste farao van het Ptolemeïsche rijk?",
+    "answers": [
+      "Cleopatra",
+      "Cleopatra VII"
+    ],
+    "choices": [
+      "Nefertiti",
+      "Cleopatra",
+      "Hatshepsut",
+      "Arsinoë IV"
+    ],
+    "hint": "Zij sloot een verbond met Julius Caesar en Marcus Antonius."
+  },
+  {
+    "id": "ges-11",
+    "category": "Geschiedenis",
+    "difficulty": 2,
+    "question": "Wie werd in 1994 de eerste zwarte president van Zuid-Afrika?",
+    "answers": [
+      "Nelson Mandela",
+      "Mandela"
+    ],
+    "choices": [
+      "Desmond Tutu",
+      "Nelson Mandela",
+      "Thabo Mbeki",
+      "Jacob Zuma"
+    ],
+    "hint": "Hij zat 27 jaar gevangen op Robbeneiland."
+  },
+  {
+    "id": "ges-12",
+    "category": "Geschiedenis",
+    "difficulty": 2,
+    "question": "Met welk schip bereikten de Pilgrims in 1620 Noord-Amerika?",
+    "answers": [
+      "Mayflower"
+    ],
+    "choices": [
+      "Santa Maria",
+      "Mayflower",
+      "Beagle",
+      "Endeavour"
+    ],
+    "hint": "De naam verwijst naar de meibloem."
+  },
+  {
+    "id": "ges-13",
+    "category": "Geschiedenis",
+    "difficulty": 3,
+    "question": "Welke Byzantijnse keizer liet de Hagia Sophia in Constantinopel bouwen?",
+    "answers": [
+      "Justinianus",
+      "Justinianus I",
+      "Justiniaan"
+    ],
+    "choices": [
+      "Constantijn de Grote",
+      "Justinianus",
+      "Theodosius II",
+      "Basilius II"
+    ],
+    "hint": "Zijn wetboek draagt ook zijn naam."
+  },
+  {
+    "id": "ges-14",
+    "category": "Geschiedenis",
+    "difficulty": 3,
+    "question": "Wie leidde de Sovjet-Unie tijdens de Cubacrisis in 1962?",
+    "answers": [
+      "Nikita Chroesjtsjov",
+      "Chroesjtsjov"
+    ],
+    "choices": [
+      "Jozef Stalin",
+      "Nikita Chroesjtsjov",
+      "Leonid Brezjnev",
+      "Michail Gorbatsjov"
+    ],
+    "hint": "Hij bonsde met zijn schoen op de tafel bij de Verenigde Naties."
+  },
+  {
+    "id": "muz-8",
+    "category": "Muziek",
+    "difficulty": 1,
+    "question": "Welke band wordt gevormd door Mick Jagger en Keith Richards?",
+    "answers": [
+      "The Rolling Stones",
+      "Rolling Stones"
+    ],
+    "choices": [
+      "The Beatles",
+      "The Rolling Stones",
+      "The Who",
+      "Queen"
+    ],
+    "hint": "Zij brachten Paint It Black uit."
+  },
+  {
+    "id": "muz-9",
+    "category": "Muziek",
+    "difficulty": 1,
+    "question": "Wie zong de hit Rolling in the Deep uit 2010?",
+    "answers": [
+      "Adele"
+    ],
+    "choices": [
+      "Beyoncé",
+      "Adele",
+      "Rihanna",
+      "Amy Winehouse"
+    ],
+    "hint": "Zij won met Skyfall een Oscar voor het beste liedje."
+  },
+  {
+    "id": "muz-10",
+    "category": "Muziek",
+    "difficulty": 2,
+    "question": "Van welke Nederlandse band is het nummer Radar Love uit 1973 afkomstig?",
+    "answers": [
+      "Golden Earring"
+    ],
+    "choices": [
+      "Golden Earring",
+      "Focus",
+      "Shocking Blue",
+      "Doe Maar"
+    ],
+    "hint": "De band komt uit Den Haag."
+  },
+  {
+    "id": "muz-11",
+    "category": "Muziek",
+    "difficulty": 2,
+    "question": "Wie componeerde de symfonie Uit de Nieuwe Wereld?",
+    "answers": [
+      "Dvořák",
+      "Antonín Dvořák",
+      "Dvorak"
+    ],
+    "choices": [
+      "Brahms",
+      "Tsjaikovski",
+      "Dvořák",
+      "Mahler"
+    ],
+    "hint": "De componist kwam uit Bohemen."
+  },
+  {
+    "id": "muz-12",
+    "category": "Muziek",
+    "difficulty": 2,
+    "question": "Welke artiest schuilt achter de artiestennaam Lady Gaga?",
+    "answers": [
+      "Stefani Germanotta",
+      "Stefani Joanne Angelina Germanotta"
+    ],
+    "choices": [
+      "Katy Perry",
+      "Stefani Germanotta",
+      "Taylor Swift",
+      "Pink"
+    ],
+    "hint": "Haar echte voornaam is Stefani."
+  },
+  {
+    "id": "muz-13",
+    "category": "Muziek",
+    "difficulty": 3,
+    "question": "Wie componeerde de opera De Toverfluit?",
+    "answers": [
+      "Mozart",
+      "Wolfgang Amadeus Mozart"
+    ],
+    "choices": [
+      "Verdi",
+      "Wagner",
+      "Mozart",
+      "Puccini"
+    ],
+    "hint": "Hij schreef ook Don Giovanni."
+  },
+  {
+    "id": "muz-14",
+    "category": "Muziek",
+    "difficulty": 3,
+    "question": "Welke Amerikaanse jazzzangeres maakte Strange Fruit beroemd?",
+    "answers": [
+      "Billie Holiday",
+      "Holiday"
+    ],
+    "choices": [
+      "Ella Fitzgerald",
+      "Billie Holiday",
+      "Nina Simone",
+      "Sarah Vaughan"
+    ],
+    "hint": "Zij zong ook Summertime."
+  },
+  {
+    "id": "geo-8",
+    "category": "Geografie",
+    "difficulty": 1,
+    "question": "Wat is de hoofdstad van Spanje?",
+    "answers": [
+      "Madrid"
+    ],
+    "choices": [
+      "Barcelona",
+      "Madrid",
+      "Sevilla",
+      "Valencia"
+    ],
+    "hint": "De stad ligt in het centrum van het land."
+  },
+  {
+    "id": "geo-9",
+    "category": "Geografie",
+    "difficulty": 1,
+    "question": "Welk land heeft de langste kustlijn ter wereld?",
+    "answers": [
+      "Canada"
+    ],
+    "choices": [
+      "Rusland",
+      "Canada",
+      "Australië",
+      "Indonesië"
+    ],
+    "hint": "Het land grenst aan drie oceanen."
+  },
+  {
+    "id": "geo-10",
+    "category": "Geografie",
+    "difficulty": 2,
+    "question": "Welke rivier stroomt door Boedapest?",
+    "answers": [
+      "Donau",
+      "Danube"
+    ],
+    "choices": [
+      "Donau",
+      "Rijn",
+      "Elbe",
+      "Wisła"
+    ],
+    "hint": "Zij ontspringt in het Zwarte Woud."
+  },
+  {
+    "id": "geo-11",
+    "category": "Geografie",
+    "difficulty": 2,
+    "question": "Wat is het kleinste land ter wereld qua oppervlakte?",
+    "answers": [
+      "Vaticaanstad",
+      "Vaticaan"
+    ],
+    "choices": [
+      "Monaco",
+      "San Marino",
+      "Vaticaanstad",
+      "Liechtenstein"
+    ],
+    "hint": "Het ligt binnen de stad Rome."
+  },
+  {
+    "id": "geo-12",
+    "category": "Geografie",
+    "difficulty": 2,
+    "question": "Welk gebergte vormt de grens tussen Spanje en Frankrijk?",
+    "answers": [
+      "Pyreneeën",
+      "Pirineos"
+    ],
+    "choices": [
+      "Alpen",
+      "Pyreneeën",
+      "Apennijnen",
+      "Kaukasus"
+    ],
+    "hint": "Andorra ligt in dit gebergte."
+  },
+  {
+    "id": "geo-13",
+    "category": "Geografie",
+    "difficulty": 3,
+    "question": "Welk land telt de meeste tijdzones ter wereld?",
+    "answers": [
+      "Frankrijk"
+    ],
+    "choices": [
+      "Rusland",
+      "Verenigde Staten",
+      "Frankrijk",
+      "China"
+    ],
+    "hint": "Het land heeft veel overzeese gebieden."
+  },
+  {
+    "id": "geo-14",
+    "category": "Geografie",
+    "difficulty": 3,
+    "question": "Wat is de hoofdstad van Nieuw-Zeeland?",
+    "answers": [
+      "Wellington"
+    ],
+    "choices": [
+      "Auckland",
+      "Christchurch",
+      "Wellington",
+      "Dunedin"
+    ],
+    "hint": "Het is niet de grootste stad van het land."
+  },
+  {
+    "id": "kun-8",
+    "category": "Kunst",
+    "difficulty": 1,
+    "question": "Wie beeldhouwde het standbeeld van David in Florence?",
+    "answers": [
+      "Michelangelo"
+    ],
+    "choices": [
+      "Donatello",
+      "Michelangelo",
+      "Bernini",
+      "Rodin"
+    ],
+    "hint": "Hij schilderde ook het plafond van de Sixtijnse Kapel."
+  },
+  {
+    "id": "kun-9",
+    "category": "Kunst",
+    "difficulty": 1,
+    "question": "Welke Nederlandse schilder is beroemd om zijn schilderijen van zonnebloemen?",
+    "answers": [
+      "Vincent van Gogh",
+      "Van Gogh"
+    ],
+    "choices": [
+      "Rembrandt",
+      "Vermeer",
+      "Vincent van Gogh",
+      "Mondriaan"
+    ],
+    "hint": "Hij sneed een stuk van zijn oor af."
+  },
+  {
+    "id": "kun-10",
+    "category": "Kunst",
+    "difficulty": 2,
+    "question": "Bij welke kunststroming hoort Piet Mondriaan?",
+    "answers": [
+      "De Stijl"
+    ],
+    "choices": [
+      "De Stijl",
+      "Kubisme",
+      "Surrealisme",
+      "Impressionisme"
+    ],
+    "hint": "Denk aan rood, geel, blauw en zwarte lijnen."
+  },
+  {
+    "id": "kun-11",
+    "category": "Kunst",
+    "difficulty": 2,
+    "question": "Wie schilderde De Kus?",
+    "answers": [
+      "Gustav Klimt",
+      "Klimt"
+    ],
+    "choices": [
+      "Egon Schiele",
+      "Gustav Klimt",
+      "Edvard Munch",
+      "Henri Matisse"
+    ],
+    "hint": "Het werk hangt in het Belvedere in Wenen."
+  },
+  {
+    "id": "kun-12",
+    "category": "Kunst",
+    "difficulty": 2,
+    "question": "In welke stad staat het Louvre?",
+    "answers": [
+      "Parijs",
+      "Paris"
+    ],
+    "choices": [
+      "Londen",
+      "Parijs",
+      "Rome",
+      "Berlijn"
+    ],
+    "hint": "Het museum ligt aan de Seine."
+  },
+  {
+    "id": "kun-13",
+    "category": "Kunst",
+    "difficulty": 3,
+    "question": "Wie ontwierp het Bauhaus-gebouw in Dessau?",
+    "answers": [
+      "Walter Gropius",
+      "Gropius"
+    ],
+    "choices": [
+      "Le Corbusier",
+      "Walter Gropius",
+      "Mies van der Rohe",
+      "Frank Lloyd Wright"
+    ],
+    "hint": "Hij was de oprichter van de Bauhaus-school."
+  },
+  {
+    "id": "kun-14",
+    "category": "Kunst",
+    "difficulty": 3,
+    "question": "Welke kunstenaar maakte in 1917 het urinoir-kunstwerk Fountain?",
+    "answers": [
+      "Marcel Duchamp",
+      "Duchamp"
+    ],
+    "choices": [
+      "Man Ray",
+      "Marcel Duchamp",
+      "Pablo Picasso",
+      "Salvador Dalí"
+    ],
+    "hint": "Hij was een van de grondleggers van de readymades."
+  },
+  {
+    "id": "act-8",
+    "category": "Actualiteit",
+    "difficulty": 1,
+    "question": "In welke Italiaanse stad vonden in 2026 de Olympische Winterspelen plaats?",
+    "answers": [
+      "Milaan",
+      "Milaan-Cortina",
+      "Milano"
+    ],
+    "choices": [
+      "Turijn",
+      "Milaan",
+      "Rome",
+      "Napels"
+    ],
+    "hint": "De Spelen werden samen met Cortina d'Ampezzo georganiseerd."
+  },
+  {
+    "id": "act-9",
+    "category": "Actualiteit",
+    "difficulty": 1,
+    "question": "Wie werd in januari 2025 beëdigd als president van de Verenigde Staten?",
+    "answers": [
+      "Donald Trump",
+      "Trump"
+    ],
+    "choices": [
+      "Joe Biden",
+      "Donald Trump",
+      "Kamala Harris",
+      "Ron DeSantis"
+    ],
+    "hint": "Hij was ook al president van 2017 tot 2021."
+  },
+  {
+    "id": "act-10",
+    "category": "Actualiteit",
+    "difficulty": 2,
+    "question": "Welk land won het Eurovisiesongfestival van 2025?",
+    "answers": [
+      "Oostenrijk",
+      "Austria"
+    ],
+    "choices": [
+      "Zweden",
+      "Oostenrijk",
+      "Zwitserland",
+      "Israël"
+    ],
+    "hint": "Het winnende nummer heette Wasted Love."
+  },
+  {
+    "id": "act-11",
+    "category": "Actualiteit",
+    "difficulty": 2,
+    "question": "Welke organisatie won de Nobelprijs voor de Vrede 2024?",
+    "answers": [
+      "Nihon Hidankyo",
+      "Nihon Hidankyō"
+    ],
+    "choices": [
+      "Nihon Hidankyo",
+      "De Verenigde Naties",
+      "Het Rode Kruis",
+      "UNICEF"
+    ],
+    "hint": "Het is een Japanse organisatie van atoombomoverlevenden."
+  },
+  {
+    "id": "act-12",
+    "category": "Actualiteit",
+    "difficulty": 2,
+    "question": "In welk land vond de G20-top van 2024 plaats?",
+    "answers": [
+      "Brazilië",
+      "Rio de Janeiro"
+    ],
+    "choices": [
+      "India",
+      "Brazilië",
+      "Zuid-Afrika",
+      "Italië"
+    ],
+    "hint": "De top was in Rio de Janeiro."
+  },
+  {
+    "id": "act-13",
+    "category": "Actualiteit",
+    "difficulty": 3,
+    "question": "Wie won in 2024 de Nobelprijs voor de Literatuur?",
+    "answers": [
+      "Han Kang",
+      "Kang"
+    ],
+    "choices": [
+      "Sally Rooney",
+      "Han Kang",
+      "Haruki Murakami",
+      "Salman Rushdie"
+    ],
+    "hint": "Zij schreef De Vegetariër."
+  },
+  {
+    "id": "act-14",
+    "category": "Actualiteit",
+    "difficulty": 3,
+    "question": "Welk land organiseerde in 2025 het WK voetbal voor clubteams?",
+    "answers": [
+      "Verenigde Staten",
+      "Verenigde Staten van Amerika",
+      "VS",
+      "USA"
+    ],
+    "choices": [
+      "Qatar",
+      "Verenigde Staten",
+      "Brazilië",
+      "Marokko"
+    ],
+    "hint": "Het toernooi werd in de zomer van 2025 gespeeld."
+  },
+  {
+    "id": "wet-8",
+    "category": "Wetenschap",
+    "difficulty": 1,
+    "question": "Welk gas nemen planten op voor fotosynthese?",
+    "answers": [
+      "Koolstofdioxide",
+      "CO2",
+      "Koolzuurgas"
+    ],
+    "choices": [
+      "Zuurstof",
+      "Stikstof",
+      "Koolstofdioxide",
+      "Waterstof"
+    ],
+    "hint": "Mensen ademen het uit."
+  },
+  {
+    "id": "wet-9",
+    "category": "Wetenschap",
+    "difficulty": 1,
+    "question": "Hoeveel botten heeft een volwassen menselijk lichaam?",
+    "answers": [
+      "206"
+    ],
+    "choices": [
+      "186",
+      "196",
+      "206",
+      "216"
+    ],
+    "hint": "Een baby heeft er meer."
+  },
+  {
+    "id": "wet-10",
+    "category": "Wetenschap",
+    "difficulty": 2,
+    "question": "Wat is de eenheid van kracht?",
+    "answers": [
+      "Newton"
+    ],
+    "choices": [
+      "Joule",
+      "Watt",
+      "Newton",
+      "Pascal"
+    ],
+    "hint": "De eenheid is vernoemd naar een Engelse natuurkundige."
+  },
+  {
+    "id": "wet-11",
+    "category": "Wetenschap",
+    "difficulty": 2,
+    "question": "Welke planeet heeft de meest opvallende ringen?",
+    "answers": [
+      "Saturnus",
+      "Saturn"
+    ],
+    "choices": [
+      "Jupiter",
+      "Saturnus",
+      "Uranus",
+      "Neptunus"
+    ],
+    "hint": "De ringen bestaan vooral uit ijs en steen."
+  },
+  {
+    "id": "wet-12",
+    "category": "Wetenschap",
+    "difficulty": 2,
+    "question": "Wie ontwikkelde de relativiteitstheorie?",
+    "answers": [
+      "Albert Einstein",
+      "Einstein"
+    ],
+    "choices": [
+      "Isaac Newton",
+      "Albert Einstein",
+      "Niels Bohr",
+      "Galileo Galilei"
+    ],
+    "hint": "Hij won de Nobelprijs voor zijn werk aan het foto-elektrisch effect."
+  },
+  {
+    "id": "wet-13",
+    "category": "Wetenschap",
+    "difficulty": 3,
+    "question": "Wat is de chemische formule van keukenzout?",
+    "answers": [
+      "NaCl"
+    ],
+    "choices": [
+      "KCl",
+      "NaCl",
+      "Na2CO3",
+      "CaCO3"
+    ],
+    "hint": "Het bestaat uit natrium en chloor."
+  },
+  {
+    "id": "wet-14",
+    "category": "Wetenschap",
+    "difficulty": 3,
+    "question": "Welk onderdeel van de cel bevat het erfelijk materiaal?",
+    "answers": [
+      "Cekern",
+      "Kern",
+      "Nucleus"
+    ],
+    "choices": [
+      "Celmembraan",
+      "Mitochondrium",
+      "Cekern",
+      "Ribosoom"
+    ],
+    "hint": "Het is het centrale deel van de cel."
+  },
+  {
+    "id": "spo-8",
+    "category": "Sport",
+    "difficulty": 1,
+    "question": "Met hoeveel spelers staat een volleybalteam op het veld?",
+    "answers": [
+      "6",
+      "zes"
+    ],
+    "choices": [
+      "5",
+      "6",
+      "7",
+      "11"
+    ],
+    "hint": "Het is één minder dan bij basketbal."
+  },
+  {
+    "id": "spo-9",
+    "category": "Sport",
+    "difficulty": 1,
+    "question": "Bij welke sport hoort een puck?",
+    "answers": [
+      "IJshockey",
+      "Ice hockey"
+    ],
+    "choices": [
+      "Veldhockey",
+      "IJshockey",
+      "Lacrosse",
+      "Bandy"
+    ],
+    "hint": "De puck is een platte rubberen schijf."
+  },
+  {
+    "id": "spo-10",
+    "category": "Sport",
+    "difficulty": 2,
+    "question": "Welk land won in 2023 het WK voetbal voor vrouwen?",
+    "answers": [
+      "Spanje",
+      "Spain"
+    ],
+    "choices": [
+      "Nederland",
+      "Engeland",
+      "Spanje",
+      "Verenigde Staten"
+    ],
+    "hint": "Het land won de finale van Engeland met 1-0."
+  },
+  {
+    "id": "spo-11",
+    "category": "Sport",
+    "difficulty": 2,
+    "question": "Welke Nederlandse zwemmer won in 2000 drie olympische gouden medailles?",
+    "answers": [
+      "Pieter van den Hoogenband",
+      "Van den Hoogenband"
+    ],
+    "choices": [
+      "Inge de Bruijn",
+      "Pieter van den Hoogenband",
+      "Maarten van der Weijden",
+      "Ranomi Kromowidjojo"
+    ],
+    "hint": "Hij won onder meer de 100 en 200 meter vrije slag."
+  },
+  {
+    "id": "spo-12",
+    "category": "Sport",
+    "difficulty": 2,
+    "question": "Hoeveel sets moet een mannelijke tennisser winnen om een grandslamfinale te winnen?",
+    "answers": [
+      "3",
+      "drie"
+    ],
+    "choices": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "hint": "Een grandslamfinale bij de mannen gaat over maximaal vijf sets."
+  },
+  {
+    "id": "spo-13",
+    "category": "Sport",
+    "difficulty": 3,
+    "question": "Welke wielrenner won zeven keer de Tour de France, maar raakte al zijn zeges kwijt door doping?",
+    "answers": [
+      "Lance Armstrong",
+      "Armstrong"
+    ],
+    "choices": [
+      "Eddy Merckx",
+      "Lance Armstrong",
+      "Miguel Indurain",
+      "Bernard Hinault"
+    ],
+    "hint": "Hij kwam uit de Verenigde Staten."
+  },
+  {
+    "id": "spo-14",
+    "category": "Sport",
+    "difficulty": 3,
+    "question": "In welke sport is Suzanne Schulting meervoudig wereldkampioen?",
+    "answers": [
+      "Shorttrack",
+      "Shorttracken"
+    ],
+    "choices": [
+      "Langebaanschaatsen",
+      "Shorttrack",
+      "Kunstschaatsen",
+      "Skeleton"
+    ],
+    "hint": "Zij won olympisch goud op de 1000 meter."
+  },
+  {
+    "id": "tv-6",
+    "category": "TV & Reality Drama",
+    "difficulty": 1,
+    "question": "Welke presentator was jarenlang de quizmaster van De Slimste Mens?",
+    "answers": [
+      "Philip Freriks",
+      "Freriks"
+    ]
+  },
+  {
+    "id": "tv-7",
+    "category": "TV & Reality Drama",
+    "difficulty": 1,
+    "question": "In welk programma zingen bekende Nederlanders verkleed in een kostuum terwijl de jury raadt wie eronder zit?",
+    "answers": [
+      "The Masked Singer",
+      "Masked Singer"
+    ]
+  },
+  {
+    "id": "tv-8",
+    "category": "TV & Reality Drama",
+    "difficulty": 2,
+    "question": "Wie presenteerde van 2005 tot 2020 het dagelijkse programma De Wereld Draait Door?",
+    "answers": [
+      "Matthijs van Nieuwkerk",
+      "Van Nieuwkerk",
+      "Matthijs"
+    ]
+  },
+  {
+    "id": "tv-9",
+    "category": "TV & Reality Drama",
+    "difficulty": 2,
+    "question": "In welk RTL-programma verblijven stellen op een tropisch eiland waar verleidingen op de loer liggen?",
+    "answers": [
+      "Temptation Island",
+      "Temptation Island VIPS"
+    ]
+  },
+  {
+    "id": "tv-10",
+    "category": "TV & Reality Drama",
+    "difficulty": 2,
+    "question": "Wie presenteert sinds 2019 het programma Wie is de Mol?",
+    "answers": [
+      "Rik van de Westelaken",
+      "Rik",
+      "Van de Westelaken"
+    ]
+  },
+  {
+    "id": "tv-11",
+    "category": "TV & Reality Drama",
+    "difficulty": 2,
+    "question": "Welke acteur speelde inspecteur De Cock in de televisieserie Baantjer?",
+    "answers": [
+      "Piet Römer",
+      "Römer"
+    ]
+  },
+  {
+    "id": "tv-12",
+    "category": "TV & Reality Drama",
+    "difficulty": 3,
+    "question": "Wie is het bekendste gezicht van het programma Keuringsdienst van Waarde?",
+    "answers": [
+      "Teun van de Keuken",
+      "Teun",
+      "Van de Keuken"
+    ]
+  },
+  {
+    "id": "tv-13",
+    "category": "TV & Reality Drama",
+    "difficulty": 3,
+    "question": "Hoe heet de Nederlandse realityserie uit 1999 waarin bewoners dag en nacht werden gevolgd in een huis?",
+    "answers": [
+      "Big Brother",
+      "BigBrother"
+    ]
+  },
+  {
+    "id": "pop-6",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 1,
+    "question": "Welke Nederlandse dj en producer scoorde wereldhits met Animals en Scared to Be Lonely?",
+    "answers": [
+      "Martin Garrix",
+      "Garrix"
+    ]
+  },
+  {
+    "id": "pop-7",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 1,
+    "question": "Wie zong de wereldhit Blinding Lights?",
+    "answers": [
+      "The Weeknd",
+      "Weeknd",
+      "Abel Tesfaye"
+    ]
+  },
+  {
+    "id": "pop-8",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 2,
+    "question": "Met welk nummer won Duncan Laurence in 2019 het Eurovisiesongfestival?",
+    "answers": [
+      "Arcade"
+    ]
+  },
+  {
+    "id": "pop-9",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 2,
+    "question": "Welke Britse zangeres bracht in 2011 het album 21 uit?",
+    "answers": [
+      "Adele"
+    ]
+  },
+  {
+    "id": "pop-10",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 2,
+    "question": "Welke Zuid-Koreaanse groep met zeven leden scoorde de hit Dynamite?",
+    "answers": [
+      "BTS",
+      "Bangtan Sonyeondan"
+    ]
+  },
+  {
+    "id": "pop-11",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 2,
+    "question": "Welke Amerikaanse zangeres wordt de Queen of Pop genoemd?",
+    "answers": [
+      "Madonna"
+    ]
+  },
+  {
+    "id": "pop-12",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 3,
+    "question": "Uit welke Ierse band komen Bono, The Edge, Adam Clayton en Larry Mullen jr.?",
+    "answers": [
+      "U2"
+    ]
+  },
+  {
+    "id": "pop-13",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 3,
+    "question": "Welke Amerikaanse zangeres brak door met hits als Bad Guy en Therefore I Am?",
+    "answers": [
+      "Billie Eilish",
+      "Eilish"
+    ]
+  },
+  {
+    "id": "int-6",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 1,
+    "question": "Welk sociaal platform met korte video's is eigendom van het Chinese bedrijf ByteDance?",
+    "answers": [
+      "TikTok",
+      "Tik Tok"
+    ]
+  },
+  {
+    "id": "int-7",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 1,
+    "question": "Op welke Nederlandse website worden grappige filmpjes en opvallende straatvideo's gedeeld?",
+    "answers": [
+      "Dumpert",
+      "Dumpert.nl"
+    ]
+  },
+  {
+    "id": "int-8",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 2,
+    "question": "Welke AI-chatbot lanceerde OpenAI in november 2022?",
+    "answers": [
+      "ChatGPT",
+      "Chat GPT"
+    ]
+  },
+  {
+    "id": "int-9",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 2,
+    "question": "Welk socialmediaplatform werd in 2022 door Elon Musk overgenomen en later omgedoopt tot X?",
+    "answers": [
+      "Twitter"
+    ]
+  },
+  {
+    "id": "int-10",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 2,
+    "question": "Welke online encyclopedie wordt sinds 2001 door vrijwilligers geschreven?",
+    "answers": [
+      "Wikipedia"
+    ]
+  },
+  {
+    "id": "int-11",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 2,
+    "question": "Welke digitale munt werd in 2009 geïntroduceerd door Satoshi Nakamoto?",
+    "answers": [
+      "Bitcoin",
+      "BTC"
+    ]
+  },
+  {
+    "id": "int-12",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 3,
+    "question": "Welke app lanceerde Meta in 2023 als concurrent van X?",
+    "answers": [
+      "Threads"
+    ]
+  },
+  {
+    "id": "int-13",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 3,
+    "question": "Welke programmeertaal werd in 1991 uitgebracht door Guido van Rossum?",
+    "answers": [
+      "Python"
+    ]
+  },
+  {
+    "id": "bnl-6",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 1,
+    "question": "Welke Nederlandse programmamaker werd bekend met het satirische nieuwsprogramma Zondag met Lubach?",
+    "answers": [
+      "Arjen Lubach",
+      "Lubach"
+    ]
+  },
+  {
+    "id": "bnl-7",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 1,
+    "question": "Welke Nederlandse koningin deed in 2013 troonsafstand?",
+    "answers": [
+      "Beatrix",
+      "Koningin Beatrix"
+    ]
+  },
+  {
+    "id": "bnl-8",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 2,
+    "question": "Welke Nederlandse schrijver schreef de roman De Aanslag?",
+    "answers": [
+      "Harry Mulisch",
+      "Mulisch"
+    ]
+  },
+  {
+    "id": "bnl-9",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 2,
+    "question": "Welke Nederlandse zanger en cabaretier maakte Het Dorp beroemd?",
+    "answers": [
+      "Wim Sonneveld",
+      "Sonneveld"
+    ]
+  },
+  {
+    "id": "bnl-10",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 2,
+    "question": "Welke presentatrice presenteerde samen met Martijn Krabbé The Voice of Holland?",
+    "answers": [
+      "Wendy van Dijk",
+      "Wendy",
+      "Van Dijk"
+    ]
+  },
+  {
+    "id": "bnl-11",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 2,
+    "question": "Wie was van 2010 tot 2024 minister-president van Nederland?",
+    "answers": [
+      "Mark Rutte",
+      "Rutte"
+    ]
+  },
+  {
+    "id": "bnl-12",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 3,
+    "question": "Welke Nederlandse acteur speelde de hoofdrol in de film Soldaat van Oranje uit 1977?",
+    "answers": [
+      "Rutger Hauer",
+      "Hauer"
+    ]
+  },
+  {
+    "id": "bnl-13",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 3,
+    "question": "Welke Nederlandse dichter schreef het gedicht De Moeder de Vrouw?",
+    "answers": [
+      "Martinus Nijhoff",
+      "Nijhoff"
+    ]
+  },
+  {
+    "id": "ges-15",
+    "category": "Geschiedenis",
+    "difficulty": 1,
+    "question": "In welk jaar zette de eerste mens voet op de maan?",
+    "answers": [
+      "1969",
+      "20 juli 1969"
+    ]
+  },
+  {
+    "id": "ges-16",
+    "category": "Geschiedenis",
+    "difficulty": 1,
+    "question": "Van welk land was Napoleon Bonaparte keizer?",
+    "answers": [
+      "Frankrijk",
+      "France"
+    ]
+  },
+  {
+    "id": "ges-17",
+    "category": "Geschiedenis",
+    "difficulty": 2,
+    "question": "Wie werd in 1979 de eerste vrouwelijke premier van het Verenigd Koninkrijk?",
+    "answers": [
+      "Margaret Thatcher",
+      "Thatcher"
+    ]
+  },
+  {
+    "id": "ges-18",
+    "category": "Geschiedenis",
+    "difficulty": 2,
+    "question": "Welke Amerikaanse president werd in 1865 doodgeschoten in Ford's Theatre?",
+    "answers": [
+      "Abraham Lincoln",
+      "Lincoln"
+    ]
+  },
+  {
+    "id": "ges-19",
+    "category": "Geschiedenis",
+    "difficulty": 3,
+    "question": "Welke Ottomaanse sultan veroverde in 1453 Constantinopel?",
+    "answers": [
+      "Mehmet II",
+      "Mehmed II",
+      "Mehmet",
+      "Mehmet de Veroveraar",
+      "Fatih Sultan Mehmet"
+    ]
+  },
+  {
+    "id": "ges-20",
+    "category": "Geschiedenis",
+    "difficulty": 3,
+    "question": "Met welk verdrag richtten zes landen in 1957 de Europese Economische Gemeenschap op?",
+    "answers": [
+      "Verdrag van Rome",
+      "Verdrag van Rome 1957",
+      "Rome"
+    ]
+  },
+  {
+    "id": "muz-15",
+    "category": "Muziek",
+    "difficulty": 1,
+    "question": "Hoeveel snaren heeft een standaard akoestische gitaar?",
+    "answers": [
+      "6",
+      "zes",
+      "6 snaren",
+      "zes snaren"
+    ]
+  },
+  {
+    "id": "muz-16",
+    "category": "Muziek",
+    "difficulty": 1,
+    "question": "Wie is de zanger van de Britse band Coldplay?",
+    "answers": [
+      "Chris Martin",
+      "Martin"
+    ]
+  },
+  {
+    "id": "muz-17",
+    "category": "Muziek",
+    "difficulty": 2,
+    "question": "Wie componeerde de Brandenburgse Concerten?",
+    "answers": [
+      "Johann Sebastian Bach",
+      "Bach"
+    ]
+  },
+  {
+    "id": "muz-18",
+    "category": "Muziek",
+    "difficulty": 2,
+    "question": "Wie componeerde de opera Carmen?",
+    "answers": [
+      "Georges Bizet",
+      "Bizet"
+    ]
+  },
+  {
+    "id": "muz-19",
+    "category": "Muziek",
+    "difficulty": 3,
+    "question": "Welke componist liet zijn symfonie 'De Onvoltooide' achter?",
+    "answers": [
+      "Franz Schubert",
+      "Schubert"
+    ]
+  },
+  {
+    "id": "muz-20",
+    "category": "Muziek",
+    "difficulty": 3,
+    "question": "Wie componeerde het ballet De Notenkraker?",
+    "answers": [
+      "Tsjaikovski",
+      "Pjotr Iljitsj Tsjaikovski",
+      "Tchaikovsky"
+    ]
+  },
+  {
+    "id": "geo-15",
+    "category": "Geografie",
+    "difficulty": 1,
+    "question": "Wat is het grootste eiland ter wereld?",
+    "answers": [
+      "Groenland",
+      "Greenland"
+    ]
+  },
+  {
+    "id": "geo-16",
+    "category": "Geografie",
+    "difficulty": 1,
+    "question": "Welke zee scheidt Europa van Afrika?",
+    "answers": [
+      "Middellandse Zee",
+      "Middellandse"
+    ]
+  },
+  {
+    "id": "geo-17",
+    "category": "Geografie",
+    "difficulty": 2,
+    "question": "Wat is de hoogste berg van Afrika?",
+    "answers": [
+      "Kilimanjaro",
+      "Mount Kilimanjaro"
+    ]
+  },
+  {
+    "id": "geo-18",
+    "category": "Geografie",
+    "difficulty": 2,
+    "question": "In welk land ligt de kurkdroge Atacamawoestijn?",
+    "answers": [
+      "Chili",
+      "Chile"
+    ]
+  },
+  {
+    "id": "geo-19",
+    "category": "Geografie",
+    "difficulty": 3,
+    "question": "Wat is de hoofdstad van Kazachstan?",
+    "answers": [
+      "Astana"
+    ]
+  },
+  {
+    "id": "geo-20",
+    "category": "Geografie",
+    "difficulty": 3,
+    "question": "Welke zeestraat scheidt Azië van Noord-Amerika?",
+    "answers": [
+      "Beringstraat",
+      "Bering",
+      "Straat Bering",
+      "Bering Strait"
+    ]
+  },
+  {
+    "id": "kun-15",
+    "category": "Kunst",
+    "difficulty": 1,
+    "question": "Wie schilderde 'De Schreeuw'?",
+    "answers": [
+      "Edvard Munch",
+      "Munch"
+    ]
+  },
+  {
+    "id": "kun-16",
+    "category": "Kunst",
+    "difficulty": 2,
+    "question": "Wie beeldhouwde 'De Denker'?",
+    "answers": [
+      "Auguste Rodin",
+      "Rodin"
+    ]
+  },
+  {
+    "id": "kun-17",
+    "category": "Kunst",
+    "difficulty": 2,
+    "question": "Wiens bedrijf bouwde de Eiffeltoren voor de Wereldtentoonstelling van 1889?",
+    "answers": [
+      "Gustave Eiffel",
+      "Eiffel"
+    ]
+  },
+  {
+    "id": "kun-18",
+    "category": "Kunst",
+    "difficulty": 2,
+    "question": "Bij welke kunststroming hoort de schilder Claude Monet?",
+    "answers": [
+      "Impressionisme",
+      "Impressionistisch"
+    ]
+  },
+  {
+    "id": "kun-19",
+    "category": "Kunst",
+    "difficulty": 3,
+    "question": "Welke Nederlandse graficus is beroemd om zijn onmogelijke trappen en watervallen?",
+    "answers": [
+      "M.C. Escher",
+      "Escher",
+      "Maurits Cornelis Escher"
+    ]
+  },
+  {
+    "id": "kun-20",
+    "category": "Kunst",
+    "difficulty": 3,
+    "question": "Wie ontwierp de Sagrada Família in Barcelona?",
+    "answers": [
+      "Antoni Gaudí",
+      "Gaudí",
+      "Gaudi"
+    ]
+  },
+  {
+    "id": "act-15",
+    "category": "Actualiteit",
+    "difficulty": 1,
+    "question": "Wie is sinds 2017 president van Frankrijk?",
+    "answers": [
+      "Emmanuel Macron",
+      "Macron"
+    ]
+  },
+  {
+    "id": "act-16",
+    "category": "Actualiteit",
+    "difficulty": 1,
+    "question": "Welk land verliet op 31 januari 2020 de Europese Unie?",
+    "answers": [
+      "Verenigd Koninkrijk",
+      "Groot-Brittannië",
+      "UK",
+      "Britain"
+    ]
+  },
+  {
+    "id": "act-17",
+    "category": "Actualiteit",
+    "difficulty": 2,
+    "question": "Wie is sinds 2019 voorzitter van de Europese Commissie?",
+    "answers": [
+      "Ursula von der Leyen",
+      "Von der Leyen"
+    ]
+  },
+  {
+    "id": "act-18",
+    "category": "Actualiteit",
+    "difficulty": 2,
+    "question": "Wie werd in juli 2024 de nieuwe premier van het Verenigd Koninkrijk?",
+    "answers": [
+      "Keir Starmer",
+      "Starmer"
+    ]
+  },
+  {
+    "id": "act-19",
+    "category": "Actualiteit",
+    "difficulty": 3,
+    "question": "Welk land werd in maart 2024 het 32ste lid van de NAVO?",
+    "answers": [
+      "Zweden",
+      "Sweden"
+    ]
+  },
+  {
+    "id": "act-20",
+    "category": "Actualiteit",
+    "difficulty": 3,
+    "question": "Welke Europese wet dwong Apple in 2024 om zijn App Store open te stellen voor andere winkels?",
+    "answers": [
+      "Digital Markets Act",
+      "DMA",
+      "Wet digitale markten"
+    ]
+  },
+  {
+    "id": "wet-15",
+    "category": "Wetenschap",
+    "difficulty": 1,
+    "question": "Bij hoeveel graden Celsius kookt water op zeeniveau?",
+    "answers": [
+      "100",
+      "100 graden",
+      "100 °C"
+    ]
+  },
+  {
+    "id": "wet-16",
+    "category": "Wetenschap",
+    "difficulty": 1,
+    "question": "Wat is het grootste dier dat op aarde leeft?",
+    "answers": [
+      "Blauwe vinvis",
+      "Vinvis",
+      "Blauwe walvis",
+      "Blue whale"
+    ]
+  },
+  {
+    "id": "wet-17",
+    "category": "Wetenschap",
+    "difficulty": 2,
+    "question": "Welk metaal is bij kamertemperatuur vloeibaar?",
+    "answers": [
+      "Kwik",
+      "Kwikzilver",
+      "Mercury"
+    ]
+  },
+  {
+    "id": "wet-18",
+    "category": "Wetenschap",
+    "difficulty": 2,
+    "question": "Wie ontdekte in 1928 de penicilline?",
+    "answers": [
+      "Alexander Fleming",
+      "Fleming"
+    ]
+  },
+  {
+    "id": "wet-19",
+    "category": "Wetenschap",
+    "difficulty": 3,
+    "question": "Welke bloedgroep geldt als de universele donor?",
+    "answers": [
+      "O-negatief",
+      "O negatief",
+      "0-negatief",
+      "O-"
+    ]
+  },
+  {
+    "id": "wet-20",
+    "category": "Wetenschap",
+    "difficulty": 3,
+    "question": "Hoe heet het proces waarbij een vaste stof direct overgaat in gas?",
+    "answers": [
+      "Sublimatie",
+      "Sublimeren"
+    ]
+  },
+  {
+    "id": "spo-15",
+    "category": "Sport",
+    "difficulty": 2,
+    "question": "In welke sport gebruikt men een bat en een wicket?",
+    "answers": [
+      "Cricket"
+    ]
+  },
+  {
+    "id": "spo-16",
+    "category": "Sport",
+    "difficulty": 1,
+    "question": "Welke Amsterdamse club speelt zijn thuiswedstrijden in de Johan Cruijff ArenA?",
+    "answers": [
+      "Ajax",
+      "AFC Ajax"
+    ]
+  },
+  {
+    "id": "spo-17",
+    "category": "Sport",
+    "difficulty": 1,
+    "question": "Hoeveel ringen staan er op de olympische vlag?",
+    "answers": [
+      "5",
+      "vijf",
+      "5 ringen",
+      "vijf ringen"
+    ]
+  },
+  {
+    "id": "spo-18",
+    "category": "Sport",
+    "difficulty": 2,
+    "question": "In welke sport wordt gestreden om de Ryder Cup?",
+    "answers": [
+      "Golf",
+      "Golfsport"
+    ]
+  },
+  {
+    "id": "spo-19",
+    "category": "Sport",
+    "difficulty": 3,
+    "question": "Welk land won in 2014 het WK voetbal in Brazilië?",
+    "answers": [
+      "Duitsland",
+      "Germany"
+    ]
+  },
+  {
+    "id": "spo-20",
+    "category": "Sport",
+    "difficulty": 3,
+    "question": "Welke zwemmer won in 2008 acht gouden medailles op één Olympische Spelen?",
+    "answers": [
+      "Michael Phelps",
+      "Phelps"
+    ]
+  },
+  {
+    "id": "tv-14",
+    "category": "TV & Reality Drama",
+    "difficulty": 1,
+    "question": "Welke presentatrice is al jaren het gezicht van Boer Zoekt Vrouw?",
+    "answers": [
+      "Yvon Jaspers",
+      "Jaspers",
+      "Yvon"
+    ]
+  },
+  {
+    "id": "tv-15",
+    "category": "TV & Reality Drama",
+    "difficulty": 1,
+    "question": "Hoe heet de Nederlandse soapserie die sinds 1990 op RTL 4 draait?",
+    "answers": [
+      "Goede Tijden, Slechte Tijden",
+      "GTST"
+    ]
+  },
+  {
+    "id": "tv-16",
+    "category": "TV & Reality Drama",
+    "difficulty": 1,
+    "question": "Welke presentator reisde dertig jaar lang voor het programma Spoorloos de wereld over?",
+    "answers": [
+      "Derk Bolt",
+      "Bolt"
+    ]
+  },
+  {
+    "id": "tv-17",
+    "category": "TV & Reality Drama",
+    "difficulty": 2,
+    "question": "Welke Nederlandse presentator maakte de Soundmixshow groot?",
+    "answers": [
+      "Henny Huisman",
+      "Huisman"
+    ]
+  },
+  {
+    "id": "tv-18",
+    "category": "TV & Reality Drama",
+    "difficulty": 2,
+    "question": "Welke presentatrice is het vaste gezicht van het consumentenprogramma Radar?",
+    "answers": [
+      "Antoinette Hertsenberg",
+      "Hertsenberg"
+    ]
+  },
+  {
+    "id": "tv-19",
+    "category": "TV & Reality Drama",
+    "difficulty": 3,
+    "question": "Welk presentatieduo maakte jarenlang het late praatprogramma Barend & Van Dorp?",
+    "answers": [
+      "Frits Barend en Henk van Dorp",
+      "Barend en Van Dorp",
+      "Frits Barend",
+      "Barend",
+      "Van Dorp"
+    ]
+  },
+  {
+    "id": "tv-20",
+    "category": "TV & Reality Drama",
+    "difficulty": 3,
+    "question": "Welke presentatrice vormde jarenlang met Quinty Trustfull het duo van het ochtendprogramma Koffietijd?",
+    "answers": [
+      "Loretta Schrijver",
+      "Schrijver"
+    ]
+  },
+  {
+    "id": "pop-14",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 1,
+    "question": "Wie zong de wereldhit Shape of You uit 2017?",
+    "answers": [
+      "Ed Sheeran",
+      "Sheeran"
+    ]
+  },
+  {
+    "id": "pop-15",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 1,
+    "question": "Welke Jamaicaanse zanger maakte reggae wereldberoemd?",
+    "answers": [
+      "Bob Marley",
+      "Marley"
+    ]
+  },
+  {
+    "id": "pop-16",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 2,
+    "question": "Welke Zweedse dj en producer maakte de hit Wake Me Up?",
+    "answers": [
+      "Avicii",
+      "Tim Bergling"
+    ]
+  },
+  {
+    "id": "pop-17",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 2,
+    "question": "Welke Zweedse groep won in 1974 het Eurovisiesongfestival met Waterloo?",
+    "answers": [
+      "ABBA",
+      "Abba"
+    ]
+  },
+  {
+    "id": "pop-18",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 2,
+    "question": "Van welke band was Kurt Cobain de zanger en gitarist?",
+    "answers": [
+      "Nirvana"
+    ]
+  },
+  {
+    "id": "pop-19",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 3,
+    "question": "Welke Britse zangeres scoorde in 2006 een wereldhit met Rehab?",
+    "answers": [
+      "Amy Winehouse",
+      "Winehouse"
+    ]
+  },
+  {
+    "id": "pop-20",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 3,
+    "question": "Welke Britse band bracht in 1995 het nummer Wonderwall uit?",
+    "answers": [
+      "Oasis"
+    ]
+  },
+  {
+    "id": "int-14",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 1,
+    "question": "Welk videoplatform werd in 2005 gelanceerd en is sinds 2006 eigendom van Google?",
+    "answers": [
+      "YouTube",
+      "Youtube",
+      "You Tube"
+    ]
+  },
+  {
+    "id": "int-15",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 1,
+    "question": "Welke berichtenapp met een groen logo is eigendom van Meta?",
+    "answers": [
+      "WhatsApp",
+      "Whatsapp"
+    ]
+  },
+  {
+    "id": "int-16",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 2,
+    "question": "Op welk Nederlands platform vind je vooral tweedehands spullen van particulieren?",
+    "answers": [
+      "Marktplaats",
+      "Marktplaats.nl"
+    ]
+  },
+  {
+    "id": "int-17",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 2,
+    "question": "Hoe heet de zoekmachine van Microsoft?",
+    "answers": [
+      "Bing"
+    ]
+  },
+  {
+    "id": "int-18",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 2,
+    "question": "Met welke inlogvoorziening log je in bij Nederlandse overheidsdiensten?",
+    "answers": [
+      "DigiD",
+      "Digid"
+    ]
+  },
+  {
+    "id": "int-19",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 3,
+    "question": "Hoe heet de Europese privacyverordening die in 2018 van kracht werd?",
+    "answers": [
+      "AVG",
+      "GDPR",
+      "Algemene verordening gegevensbescherming"
+    ]
+  },
+  {
+    "id": "int-20",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 3,
+    "question": "Welke programmeertaal ontwikkelde Brendan Eich in 1995 voor gebruik in de browser?",
+    "answers": [
+      "JavaScript",
+      "Javascript",
+      "JS"
+    ]
+  },
+  {
+    "id": "bnl-14",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 1,
+    "question": "Welke Nederlandse werd een van de bekendste modellen van Victoria's Secret?",
+    "answers": [
+      "Doutzen Kroes",
+      "Doutzen",
+      "Kroes"
+    ]
+  },
+  {
+    "id": "bnl-15",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 1,
+    "question": "Welke Nederlandse zangeres en cabaretière schreef het lied Mag ik dan bij jou?",
+    "answers": [
+      "Claudia de Breij",
+      "Claudia",
+      "De Breij"
+    ]
+  },
+  {
+    "id": "bnl-16",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 2,
+    "question": "Welke Nederlandse regisseur maakte de films Zwartboek en RoboCop?",
+    "answers": [
+      "Paul Verhoeven",
+      "Verhoeven"
+    ]
+  },
+  {
+    "id": "bnl-17",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 2,
+    "question": "Wie is de zanger van de Zeeuwse band BLØF?",
+    "answers": [
+      "Paskal Jakobsen",
+      "Jakobsen",
+      "Paskal"
+    ]
+  },
+  {
+    "id": "bnl-18",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 2,
+    "question": "Welke Nederlandse topkok leidde jarenlang het driesterrenrestaurant De Librije in Zwolle?",
+    "answers": [
+      "Jonnie Boer",
+      "Jonnie",
+      "Boer"
+    ]
+  },
+  {
+    "id": "bnl-19",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 3,
+    "question": "Welke Nederlandse dirigent was tot 1988 chef-dirigent van het Concertgebouworkest?",
+    "answers": [
+      "Bernard Haitink",
+      "Haitink"
+    ]
+  },
+  {
+    "id": "bnl-20",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 3,
+    "question": "Welke Nederlandse actrice speelde de priesteres Melisandre in Game of Thrones?",
+    "answers": [
+      "Carice van Houten",
+      "Carice",
+      "Van Houten"
+    ]
   }
 ]

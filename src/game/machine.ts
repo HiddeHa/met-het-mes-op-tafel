@@ -1,8 +1,10 @@
 import {
   BET_SECONDS,
   BET_STEP,
+  BLIND_BET_SECONDS,
+  BLIND_BET_STEP,
+  MAX_BET,
   MAX_ROUNDS,
-  MAX_SHOOTOUTS,
   MIN_BET,
   PREVIEW_SECONDS,
   ANSWER_SECONDS,
@@ -10,14 +12,11 @@ import {
   QUESTIONS_PER_ROUND,
   SHOOTOUT_ANSWER_SECONDS,
   SHOOTOUT_COUNTDOWN,
-  SHOOTOUT_BONUS,
   SHOOTOUT_OPEN_SECONDS,
-  SHOOTOUT_REOPEN_SECONDS,
   createPlayers,
   emptyAnswers,
   getBetCap,
   getRoundStake,
-  isShootoutQuestionAvailable,
   joinNames,
   nextSeat,
   pickRoundQuestions,
@@ -31,6 +30,7 @@ import type {
   LogEntry,
   Player,
   PlayerRoundResult,
+  Question,
 } from './types';
 
 export function createInitialState(): GameState {
@@ -44,6 +44,8 @@ export function createInitialState(): GameState {
     dealer: 0,
     questions: [],
     roundStake: 0,
+    betCap: 0,
+    betStep: BET_STEP,
     answerStage: 'preview',
     activeAnswerer: null,
     curtainOpen: false,
@@ -55,9 +57,9 @@ export function createInitialState(): GameState {
     results: [],
     reveal: null,
     shootout: null,
-    shootoutsPlayed: 0,
     lastEvent: null,
     eventSeq: 0,
+    betHistory: [],
     log: [],
     logSeq: 0,
   };
@@ -78,10 +80,12 @@ function clone(state: GameState): GameState {
     })),
     usedQuestionIds: [...state.usedQuestionIds],
     questions: [...state.questions],
+    betHistory: state.betHistory.map((entry) => ({ ...entry })),
     log: [...state.log],
     shootout: state.shootout
       ? {
           ...state.shootout,
+          contenders: [...state.shootout.contenders],
           eliminated: [...state.shootout.eliminated],
           lastWrong: state.shootout.lastWrong
             ? { ...state.shootout.lastWrong }
@@ -150,6 +154,7 @@ function setupRound(state: GameState, round: number): void {
 
   state.round = round;
   state.dealer = (round - 1) % state.players.length;
+  state.betHistory = [];
   state.questions = questions;
   state.usedQuestionIds = [
     ...state.usedQuestionIds,
@@ -157,6 +162,8 @@ function setupRound(state: GameState, round: number): void {
   ];
   state.carryIn = previousPot;
   state.roundStake = stake;
+  state.betCap = stake + MAX_BET;
+  state.betStep = BLIND_BET_STEP;
   state.answerStage = 'preview';
   state.activeAnswerer = null;
   state.curtainOpen = false;
@@ -222,7 +229,7 @@ function beginAnswering(state: GameState): void {
 
 function advanceAnswerer(state: GameState): void {
   if (state.activeAnswerer === null) {
-    startAnswerReveal(state);
+    startBlindBetting(state);
     return;
   }
   const next = nextSeat(
@@ -231,7 +238,7 @@ function advanceAnswerer(state: GameState): void {
     (index) => !state.players[index].locked,
   );
   if (next === null) {
-    startAnswerReveal(state);
+    startBlindBetting(state);
     return;
   }
   state.activeAnswerer = next;
@@ -250,6 +257,27 @@ function currentAnswerer(state: GameState, playerId?: string): Player | null {
   }
   if (state.activeAnswerer === null) return null;
   return state.players[state.activeAnswerer] ?? null;
+}
+
+function sanitizeDraft(rawAnswers: string[]): string[] {
+  return Array.from({ length: QUESTIONS_PER_ROUND }, (_, index) =>
+    (rawAnswers[index] ?? '').slice(0, 140),
+  );
+}
+
+/**
+ * Keeps what the player has typed so far without locking the sheet. When the
+ * answer clock runs out the draft is what goes on the table.
+ */
+function saveDraftAnswers(
+  state: GameState,
+  rawAnswers: string[],
+  playerId?: string,
+): boolean {
+  const player = currentAnswerer(state, playerId);
+  if (!player || player.locked) return false;
+  player.answers = sanitizeDraft(rawAnswers);
+  return true;
 }
 
 function lockAnswers(
@@ -283,7 +311,7 @@ function lockCurrentAnswers(
 
   if (isSimultaneous(state)) {
     if (state.players.every((candidate) => candidate.locked)) {
-      startAnswerReveal(state);
+      startBlindBetting(state);
     }
     return;
   }
@@ -291,47 +319,8 @@ function lockCurrentAnswers(
   advanceAnswerer(state);
 }
 
-/**
- * The table sees the correct answers before anyone bids, so the betting round
- * is informed: you know how you did, the other sheets stay hidden.
- */
-function startAnswerReveal(state: GameState): void {
-  state.phase = 'answerReveal';
-  state.activeAnswerer = null;
-  state.curtainOpen = false;
-  state.currentBidder = null;
-  state.timeLeft = ANSWER_REVEAL_SECONDS;
-  addLog(
-    state,
-    'Alle vier de briefjes staan op slot. De antwoorden liggen op tafel.',
-    'gold',
-  );
-  addLog(state, 'Bekijk wat goed was. Daarna opent de inzetronde.', 'neutral');
-}
-
-function startBetting(state: GameState): void {
-  state.phase = 'betting';
-  state.answerStage = 'turn';
-  state.activeAnswerer = null;
-  state.curtainOpen = false;
-  state.currentBidder = (state.dealer + 1) % state.players.length;
-  state.timeLeft = BET_SECONDS;
-  addLog(
-    state,
-    'De inzetronde opent. De verplichte inzet staat al in de pot.',
-    'gold',
-  );
-  addLog(
-    state,
-    'Verhoog met stappen van € 10 of pas. De meeste goede antwoorden claimen de pot.',
-    'neutral',
-  );
-}
-
-function resolveReveal(state: GameState): void {
-  if (!state.questions.length) return;
-
-  const results: PlayerRoundResult[] = state.players.map((player) => {
+function scoreSheets(state: GameState): PlayerRoundResult[] {
+  return state.players.map((player) => {
     const correct = state.questions.map((question, index) => {
       const answer = player.answers[index] ?? '';
       return answer.length > 0 && isCorrectAnswer(question, answer);
@@ -350,16 +339,94 @@ function resolveReveal(state: GameState): void {
       folded: player.folded,
     };
   });
+}
 
-  const contenders = state.players.filter((player) => !player.folded);
-  const bestCount = contenders.length
-    ? Math.max(...contenders.map((player) => player.correctCount ?? 0))
-    : 0;
-  const winners =
-    bestCount > 0
-      ? contenders.filter((player) => (player.correctCount ?? 0) === bestCount)
-      : [];
+/**
+ * The first betting round is blind: the sheets are locked but nobody knows yet
+ * what was correct, so the table bets on confidence alone.
+ */
+function startBlindBetting(state: GameState): void {
+  state.phase = 'blindBetting';
+  state.answerStage = 'turn';
+  state.activeAnswerer = null;
+  state.curtainOpen = false;
+  state.currentBidder = (state.dealer + 1) % state.players.length;
+  state.timeLeft = BLIND_BET_SECONDS;
+  state.betStep = BLIND_BET_STEP;
+  addLog(
+    state,
+    'Alle briefjes staan op slot. De blinde inzetronde opent: nog niemand weet wat goed was.',
+    'gold',
+  );
+  addLog(
+    state,
+    'Verhoog met stappen van € 5 of pas. Daarna komt je eigen briefje op tafel.',
+    'neutral',
+  );
+}
 
+/**
+ * Each player sees their own sheet with the correct answers, without the other
+ * sheets. The second, informed betting round follows.
+ */
+function startAnswerReveal(state: GameState): void {
+  state.phase = 'answerReveal';
+  state.activeAnswerer = null;
+  state.curtainOpen = false;
+  state.currentBidder = null;
+  state.timeLeft = ANSWER_REVEAL_SECONDS;
+  state.results = [];
+  scoreSheets(state);
+  addLog(
+    state,
+    'De blinde inzetronde is voorbij. Je eigen briefje en de goede antwoorden liggen op tafel.',
+    'gold',
+  );
+  addLog(state, 'Bekijk je briefje. Daarna opent de laatste inzetronde.', 'neutral');
+}
+
+function startBetting(state: GameState): void {
+  state.phase = 'betting';
+  // The final round gets its own headroom above the blind round, otherwise a
+  // table that already reached the cap could only pass.
+  state.betCap = state.highestBet + MAX_BET;
+  state.betStep = BET_STEP;
+  state.answerStage = 'turn';
+  state.activeAnswerer = null;
+  state.curtainOpen = false;
+  for (const player of state.players) player.hasActed = false;
+
+  // With only one player left there is nothing to bid against.
+  if (state.players.filter((player) => !player.folded).length <= 1) {
+    resolveReveal(state);
+    return;
+  }
+
+  const next = nextSeat(
+    state.dealer,
+    state.players.length,
+    (index) => !state.players[index].folded,
+  );
+  if (next === null) {
+    resolveReveal(state);
+    return;
+  }
+
+  state.currentBidder = next;
+  state.timeLeft = BET_SECONDS;
+  addLog(
+    state,
+    'De antwoorden zijn bekend. De laatste inzetronde opent met de inzetten die al op tafel liggen.',
+    'gold',
+  );
+  addLog(
+    state,
+    'Verhoog met stappen van € 10 of pas. De meeste goede antwoorden claimen de pot.',
+    'neutral',
+  );
+}
+
+function awardPot(state: GameState, winners: Player[], bestCount: number): void {
   let potAwarded = 0;
   if (winners.length > 0) {
     potAwarded = state.pot;
@@ -369,13 +436,12 @@ function resolveReveal(state: GameState): void {
       const amount = share + (remainder > 0 ? 1 : 0);
       if (remainder > 0) remainder -= 1;
       winner.bankroll += amount;
-      const result = results.find((entry) => entry.playerId === winner.id);
+      const result = state.results.find((entry) => entry.playerId === winner.id);
       if (result) result.potShare = amount;
     }
     state.pot = 0;
   }
 
-  state.results = results;
   state.reveal = {
     potWinners: winners.map((winner) => winner.id),
     potAwarded,
@@ -390,7 +456,7 @@ function resolveReveal(state: GameState): void {
   if (bestCount === 0) {
     addLog(
       state,
-      contenders.length
+      state.players.some((player) => !player.folded)
         ? 'Geen van de overgebleven spelers had een goed antwoord.'
         : 'Iedereen paste. Geen aanspraak op de pot.',
       'bad',
@@ -424,6 +490,96 @@ function resolveReveal(state: GameState): void {
   }
 }
 
+/** Draws the next unused question, preferring the hardest ones. */
+function pickShootoutQuestion(state: GameState): Question | null {
+  const used = new Set(state.usedQuestionIds);
+  const available = state.pool.filter((question) => !used.has(question.id));
+  if (!available.length) return null;
+  const question =
+    available.find((candidate) => candidate.difficulty === 3) ?? available[0];
+  state.usedQuestionIds = [...state.usedQuestionIds, question.id];
+  return question;
+}
+
+/**
+ * A tie for the highest score no longer splits the pot: the tied players buzz
+ * for it. Their scores are already on the table, so the question only decides
+ * who takes the money.
+ */
+function startTieShootout(
+  state: GameState,
+  winners: Player[],
+  bestCount: number,
+): void {
+  const question = pickShootoutQuestion(state);
+  if (!question) {
+    addLog(
+      state,
+      'Gelijke stand, maar er is geen ongebruikte vraag meer. De pot wordt verdeeld.',
+      'bad',
+    );
+    awardPot(state, winners, bestCount);
+    return;
+  }
+
+  state.phase = 'shootout';
+  state.reveal = null;
+  state.timeLeft = 0;
+  state.currentBidder = null;
+  state.activeAnswerer = null;
+  state.shootout = {
+    question,
+    stage: 'countdown',
+    countdown: SHOOTOUT_COUNTDOWN,
+    timeLeft: 0,
+    buzzedBy: null,
+    eliminated: [],
+    answer: '',
+    correct: null,
+    winnerId: null,
+    lastWrong: null,
+    contenders: winners.map((winner) => winner.id),
+    split: false,
+    pot: state.pot,
+  };
+  addLog(
+    state,
+    `Gelijke stand: ${joinNames(winners.map((winner) => winner.name))} met ${bestCount} van ${QUESTIONS_PER_ROUND} goed. Shootout om de pot van € ${state.pot}.`,
+    'gold',
+  );
+  addLog(
+    state,
+    'Alleen de spelers met de hoogste score mogen bellen. Een fout antwoord zet je aan de kant.',
+    'neutral',
+  );
+}
+
+function resolveReveal(state: GameState): void {
+  if (!state.questions.length) return;
+
+  state.results = scoreSheets(state);
+
+  const contenders = state.players.filter((player) => !player.folded);
+  const bestCount = contenders.length
+    ? Math.max(...contenders.map((player) => player.correctCount ?? 0))
+    : 0;
+  const winners =
+    bestCount > 0
+      ? contenders.filter((player) => (player.correctCount ?? 0) === bestCount)
+      : [];
+
+  state.currentBidder = null;
+  state.activeAnswerer = null;
+  state.timeLeft = 0;
+
+  if (winners.length > 1) {
+    startTieShootout(state, winners, bestCount);
+    return;
+  }
+
+  awardPot(state, winners, bestCount);
+}
+
 function advanceBidder(state: GameState): void {
   for (const player of state.players) {
     if (
@@ -434,8 +590,16 @@ function advanceBidder(state: GameState): void {
     ) {
       player.folded = true;
       player.hasActed = true;
+      recordBet(state, player, 'fold', 0);
       addLog(state, `${player.name} kan niet meer meegaan en moet passen.`, 'bad');
     }
+  }
+
+  // Nobody left to bid against: close the round right away.
+  if (state.players.filter((player) => !player.folded).length <= 1) {
+    if (state.phase === 'blindBetting') startAnswerReveal(state);
+    else resolveReveal(state);
+    return;
   }
 
   const start = state.currentBidder ?? state.dealer;
@@ -445,15 +609,39 @@ function advanceBidder(state: GameState): void {
     (index) => !state.players[index].folded && !state.players[index].hasActed,
   );
   if (next === null) {
-    resolveReveal(state);
+    if (state.phase === 'blindBetting') startAnswerReveal(state);
+    else resolveReveal(state);
     return;
   }
   state.currentBidder = next;
-  state.timeLeft = BET_SECONDS;
+  state.timeLeft =
+    state.phase === 'blindBetting' ? BLIND_BET_SECONDS : BET_SECONDS;
+}
+
+function recordBet(
+  state: GameState,
+  player: Player,
+  kind: 'check' | 'call' | 'raise' | 'fold',
+  amount: number,
+): void {
+  state.betHistory.push({
+    round: state.phase === 'blindBetting' ? 'blind' : 'final',
+    playerId: player.id,
+    playerName: player.name,
+    kind,
+    amount,
+    total: player.bet,
+    pot: state.pot,
+  });
 }
 
 function placeBet(state: GameState, rawAmount: number): void {
-  if (state.phase !== 'betting' || state.currentBidder === null) return;
+  if (
+    (state.phase !== 'betting' && state.phase !== 'blindBetting') ||
+    state.currentBidder === null
+  ) {
+    return;
+  }
   const player = state.players[state.currentBidder];
   if (!player || player.folded) return;
 
@@ -462,7 +650,7 @@ function placeBet(state: GameState, rawAmount: number): void {
   if (amount <= state.highestBet || amount > maxTotal) return;
 
   const legalMin =
-    state.highestBet === 0 ? MIN_BET : state.highestBet + BET_STEP;
+    state.highestBet === 0 ? MIN_BET : state.highestBet + state.betStep;
   const allIn = amount === maxTotal && amount > 0;
   if (amount < legalMin && !allIn) return;
 
@@ -473,6 +661,7 @@ function placeBet(state: GameState, rawAmount: number): void {
   player.bet = amount;
   state.pot += delta;
   state.highestBet = Math.max(state.highestBet, amount);
+  recordBet(state, player, 'raise', delta);
 
   for (const other of state.players) {
     if (other.id !== player.id && !other.folded) other.hasActed = false;
@@ -489,7 +678,12 @@ function placeBet(state: GameState, rawAmount: number): void {
 }
 
 function callBet(state: GameState): void {
-  if (state.phase !== 'betting' || state.currentBidder === null) return;
+  if (
+    (state.phase !== 'betting' && state.phase !== 'blindBetting') ||
+    state.currentBidder === null
+  ) {
+    return;
+  }
   const player = state.players[state.currentBidder];
   if (!player || player.folded) return;
 
@@ -501,6 +695,7 @@ function callBet(state: GameState): void {
   player.bet = target;
   state.pot += delta;
   player.hasActed = true;
+  recordBet(state, player, 'call', delta);
 
   emit(state, 'bet', player.id, delta);
   addLog(
@@ -511,53 +706,79 @@ function callBet(state: GameState): void {
   advanceBidder(state);
 }
 
+function checkBet(state: GameState): boolean {
+  if (
+    (state.phase !== 'betting' && state.phase !== 'blindBetting') ||
+    state.currentBidder === null
+  ) {
+    return false;
+  }
+  const player = state.players[state.currentBidder];
+  if (!player || player.folded || player.bet < state.highestBet) return false;
+
+  player.hasActed = true;
+  recordBet(state, player, 'check', 0);
+  addLog(state, `${player.name} checkt.`, 'neutral');
+  advanceBidder(state);
+  return true;
+}
+
 function foldBet(state: GameState): void {
-  if (state.phase !== 'betting' || state.currentBidder === null) return;
+  if (
+    (state.phase !== 'betting' && state.phase !== 'blindBetting') ||
+    state.currentBidder === null
+  ) {
+    return;
+  }
   const player = state.players[state.currentBidder];
   if (!player || player.folded) return;
 
   player.folded = true;
   player.hasActed = true;
+  recordBet(state, player, 'fold', 0);
   emit(state, 'fold', player.id);
   addLog(state, `${player.name} past.`, 'neutral');
   advanceBidder(state);
 }
 
-function startShootout(state: GameState): void {
-  if (!isShootoutQuestionAvailable(state)) {
-    state.phase = 'gameOver';
-    state.shootout = null;
-    return;
+function liveShootoutPlayers(state: GameState): Player[] {
+  const shootout = state.shootout;
+  if (!shootout) return [];
+  return state.players.filter(
+    (player) =>
+      shootout.contenders.includes(player.id) &&
+      !shootout.eliminated.includes(player.id),
+  );
+}
+
+function nextShootoutQuestion(
+  state: GameState,
+  text: string,
+  exhaustedText = 'De vragen zijn op. De pot wordt verdeeld.',
+): boolean {
+  const shootout = state.shootout;
+  if (!shootout) return false;
+
+  const question = pickShootoutQuestion(state);
+  if (!question) {
+    shootout.split = true;
+    shootout.stage = 'result';
+    shootout.winnerId = null;
+    shootout.timeLeft = 0;
+    shootout.lastWrong = null;
+    addLog(state, exhaustedText, 'bad');
+    return false;
   }
 
-  const used = new Set(state.usedQuestionIds);
-  const available = state.pool.filter((question) => !used.has(question.id));
-  const question =
-    available.find((candidate) => candidate.difficulty === 3) ?? available[0];
-
-  state.usedQuestionIds = [...state.usedQuestionIds, question.id];
-  state.phase = 'shootout';
-  state.timeLeft = 0;
-  state.currentBidder = null;
-  state.activeAnswerer = null;
-  state.shootout = {
-    question,
-    stage: 'countdown',
-    countdown: SHOOTOUT_COUNTDOWN,
-    timeLeft: 0,
-    buzzedBy: null,
-    eliminated: [],
-    answer: '',
-    correct: null,
-    winnerId: null,
-    bonus: SHOOTOUT_BONUS,
-    lastWrong: null,
-  };
-  addLog(
-    state,
-    'SHOOTOUT! Eerste bel, eerste antwoord. Goed is +100, fout is eruit.',
-    'gold',
-  );
+  shootout.question = question;
+  shootout.stage = 'countdown';
+  shootout.countdown = SHOOTOUT_COUNTDOWN;
+  shootout.timeLeft = 0;
+  shootout.buzzedBy = null;
+  shootout.answer = '';
+  shootout.correct = null;
+  addLog(state, text, 'neutral');
+  return true;
 }
 
 function shootoutWrong(state: GameState, text: string): void {
@@ -584,15 +805,29 @@ function shootoutWrong(state: GameState, text: string): void {
     'bad',
   );
 
-  if (shootout.eliminated.length >= state.players.length) {
+  const remaining = liveShootoutPlayers(state);
+
+  // With one player left the pot is decided without another answer: the
+  // opponent of the wrong buzzer takes it.
+  if (remaining.length <= 1) {
+    const winner = remaining[0] ?? null;
+    shootout.winnerId = winner?.id ?? null;
     shootout.stage = 'result';
-    shootout.winnerId = null;
     shootout.timeLeft = 0;
-  } else {
-    shootout.stage = 'open';
-    shootout.timeLeft = SHOOTOUT_REOPEN_SECONDS;
-    shootout.answer = '';
+    if (winner) {
+      addLog(
+        state,
+        `${winner.name} houdt als laatste de zenuwen in bedwang en wint de pot van € ${shootout.pot}!`,
+        'gold',
+      );
+    }
+    return;
   }
+
+  nextShootoutQuestion(
+    state,
+    `Nieuwe vraag voor ${joinNames(remaining.map((entry) => entry.name))}.`,
+  );
 }
 
 function shootoutAnswer(state: GameState, text: string): void {
@@ -615,7 +850,7 @@ function shootoutAnswer(state: GameState, text: string): void {
     emit(state, 'correct', player?.id);
     addLog(
       state,
-      `${player?.name ?? 'Speler'} heeft het goed: ${shootout.question.answers[0]}. +€ ${shootout.bonus}!`,
+      `${player?.name ?? 'Speler'} heeft het goed: ${shootout.question.answers[0]}. De pot van € ${shootout.pot} is van ${player?.name ?? 'de speler'}!`,
       'good',
     );
   } else {
@@ -641,9 +876,11 @@ function tickShootout(state: GameState): void {
     shootout.timeLeft -= 1;
     if (shootout.timeLeft <= 0) {
       shootout.timeLeft = 0;
-      shootout.stage = 'result';
-      shootout.winnerId = null;
-      addLog(state, 'Niemand belde op tijd. Geen bonus deze keer.', 'bad');
+      nextShootoutQuestion(
+        state,
+        'Niemand belde op tijd. Nieuwe vraag voor dezelfde spelers.',
+        'Niemand belde en de vragen zijn op. De pot wordt verdeeld.',
+      );
     }
     return;
   }
@@ -659,47 +896,101 @@ function tickShootout(state: GameState): void {
 
 function finishShootout(state: GameState): void {
   if (state.phase !== 'shootout' || !state.shootout) return;
-  if (state.shootout.stage !== 'result') return;
+  const shootout = state.shootout;
+  if (shootout.stage !== 'result') return;
 
-  const winner = state.shootout.winnerId
-    ? state.players.find((player) => player.id === state.shootout?.winnerId)
+  const contenders = shootout.contenders
+    .map((id) => state.players.find((player) => player.id === id))
+    .filter((player): player is Player => Boolean(player));
+  const counts = contenders.map((player) => player.correctCount ?? 0);
+  const bestCount = counts.length ? Math.max(...counts) : 0;
+  const winner = shootout.winnerId
+    ? state.players.find((player) => player.id === shootout.winnerId)
     : undefined;
-  const sweptPot = winner ? state.pot : 0;
-  if (winner) {
-    winner.bankroll += state.shootout.bonus + sweptPot;
+  const amount = state.pot;
+
+  if (winner && !shootout.split) {
+    winner.bankroll += amount;
     state.pot = 0;
-    emit(state, 'bonus', winner.id, state.shootout.bonus + sweptPot);
+    const result = state.results.find((entry) => entry.playerId === winner.id);
+    if (result) result.potShare = amount;
+    state.reveal = {
+      potWinners: [winner.id],
+      potAwarded: amount,
+      carried: 0,
+      bestCount,
+    };
+    emit(state, 'potwin', winner.id, amount);
     addLog(
       state,
-      sweptPot > 0
-        ? `${winner.name} wint de shootout: € ${state.shootout.bonus} bonus en de resterende pot van € ${sweptPot}!`
-        : `${winner.name} wint de shootout en ontvangt € ${state.shootout.bonus}!`,
+      `${winner.name} wint de shootout en pakt de pot van € ${amount}.`,
       'gold',
     );
-  }
-
-  state.shootoutsPlayed += 1;
-  const top = Math.max(...state.players.map((player) => player.bankroll));
-  const tiedLeaders = state.players.filter((player) => player.bankroll === top);
-
-  if (
-    tiedLeaders.length > 1 &&
-    state.shootoutsPlayed < MAX_SHOOTOUTS &&
-    isShootoutQuestionAvailable(state)
-  ) {
+  } else {
+    const winners = contenders.length
+      ? contenders
+      : state.players.filter((player) => !player.folded);
+    if (winners.length > 0 && amount > 0) {
+      const share = Math.floor(amount / winners.length);
+      let remainder = amount - share * winners.length;
+      for (const entry of winners) {
+        const part = share + (remainder > 0 ? 1 : 0);
+        if (remainder > 0) remainder -= 1;
+        entry.bankroll += part;
+        const result = state.results.find((row) => row.playerId === entry.id);
+        if (result) result.potShare = part;
+      }
+    }
+    state.pot = 0;
+    state.reveal = {
+      potWinners: winners.map((entry) => entry.id),
+      potAwarded: amount,
+      carried: 0,
+      bestCount,
+    };
+    emit(state, 'potwin', winners[0]?.id, amount);
     addLog(
       state,
-      `Gelijke stand aan de top (€ ${top}). Nog een shootout voor de beslissing!`,
-      'gold',
+      `De shootout is onbeslist: de pot van € ${amount} wordt verdeeld.`,
+      'bad',
     );
-    state.shootout = null;
-    startShootout(state);
-    return;
   }
 
   state.shootout = null;
+  state.phase = 'reveal';
+  state.timeLeft = 0;
+  state.currentBidder = null;
+  state.activeAnswerer = null;
+}
+
+/** The last round has no finale shootout: settle any unclaimed pot and stop. */
+function finishGame(state: GameState): void {
+  if (state.pot > 0) {
+    const top = Math.max(...state.players.map((player) => player.bankroll));
+    const leaders = state.players.filter((player) => player.bankroll === top);
+    const amount = state.pot;
+    const share = Math.floor(amount / leaders.length);
+    let remainder = amount - share * leaders.length;
+    for (const leader of leaders) {
+      const part = share + (remainder > 0 ? 1 : 0);
+      if (remainder > 0) remainder -= 1;
+      leader.bankroll += part;
+    }
+    state.pot = 0;
+    emit(state, 'potwin', leaders[0]?.id, amount);
+    addLog(
+      state,
+      `De ongebruikte pot van € ${amount} gaat naar ${joinNames(
+        leaders.map((leader) => leader.name),
+      )}.`,
+      'gold',
+    );
+  }
+
   state.phase = 'gameOver';
   state.timeLeft = 0;
+  state.currentBidder = null;
+  state.activeAnswerer = null;
   addLog(state, 'Het mes is gevallen. Het spel is afgelopen!', 'gold');
 }
 
@@ -759,6 +1050,15 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
       return next;
     }
 
+    case 'saveDraft': {
+      if (state.phase !== 'answering' || state.answerStage !== 'turn') {
+        return state;
+      }
+      const next = clone(state);
+      if (!saveDraftAnswers(next, action.answers, action.playerId)) return state;
+      return next;
+    }
+
     case 'startBetting': {
       if (state.phase !== 'answerReveal') return state;
       const next = clone(state);
@@ -775,11 +1075,12 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
             beginAnswering(next);
           } else if (isSimultaneous(next)) {
             for (const player of next.players) {
-              if (!player.locked) lockAnswers(next, player, []);
+              if (!player.locked) lockAnswers(next, player, player.answers);
             }
-            startAnswerReveal(next);
+            startBlindBetting(next);
           } else if (next.activeAnswerer !== null) {
-            lockCurrentAnswers(next, []);
+            const active = next.players[next.activeAnswerer];
+            lockCurrentAnswers(next, active?.answers ?? []);
           }
         }
         return next;
@@ -797,7 +1098,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         return next;
       }
 
-      if (state.phase === 'betting') {
+      if (state.phase === 'betting' || state.phase === 'blindBetting') {
         if (state.timeLeft > 1) {
           const next = clone(state);
           next.timeLeft -= 1;
@@ -819,21 +1120,28 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
     }
 
     case 'placeBet': {
-      if (state.phase !== 'betting') return state;
+      if (state.phase !== 'betting' && state.phase !== 'blindBetting') return state;
       const next = clone(state);
       placeBet(next, action.amount);
       return next;
     }
 
     case 'callBet': {
-      if (state.phase !== 'betting') return state;
+      if (state.phase !== 'betting' && state.phase !== 'blindBetting') return state;
       const next = clone(state);
       callBet(next);
       return next;
     }
 
+    case 'checkBet': {
+      if (state.phase !== 'betting' && state.phase !== 'blindBetting') return state;
+      const next = clone(state);
+      if (!checkBet(next)) return state;
+      return next;
+    }
+
     case 'foldBet': {
-      if (state.phase !== 'betting') return state;
+      if (state.phase !== 'betting' && state.phase !== 'blindBetting') return state;
       const next = clone(state);
       foldBet(next);
       return next;
@@ -846,7 +1154,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
       if (next.round < next.config.rounds) {
         setupRound(next, next.round + 1);
       } else {
-        startShootout(next);
+        finishGame(next);
       }
       return next;
     }
@@ -858,6 +1166,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         (candidate) => candidate.id === action.playerId,
       );
       if (!player || shootout.stage !== 'open') return state;
+      if (!shootout.contenders.includes(player.id)) return state;
       if (shootout.eliminated.includes(player.id)) return state;
 
       const next = clone(state);

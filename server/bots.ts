@@ -57,7 +57,10 @@ function disconnectedAction(state: GameState, playerId: string | null): GameActi
   if (state.phase === 'answering' && state.activeAnswerer !== null) {
     return { type: 'submitAnswers', answers: ['', '', '', ''] };
   }
-  if (state.phase === 'betting' && state.currentBidder !== null) {
+  if (
+    (state.phase === 'betting' || state.phase === 'blindBetting') &&
+    state.currentBidder !== null
+  ) {
     return { type: 'foldBet' };
   }
   if (state.phase === 'shootout' && state.shootout?.stage === 'answering') {
@@ -108,7 +111,10 @@ export function buildBotPlans(room: Room, now: number): BotPlan[] {
     }
   }
 
-  if (state.phase === 'betting' && state.currentBidder !== null) {
+  if (
+    (state.phase === 'betting' || state.phase === 'blindBetting') &&
+    state.currentBidder !== null
+  ) {
     const player = state.players[state.currentBidder];
     if (player?.isBot) {
       const decision = decideBotBet(state, state.currentBidder);
@@ -119,6 +125,8 @@ export function buildBotPlans(room: Room, now: number): BotPlan[] {
         });
       } else if (decision.kind === 'call') {
         add(botBetDelay(state, player), { type: 'callBet' });
+      } else if (decision.kind === 'check') {
+        add(botBetDelay(state, player), { type: 'checkBet' });
       } else {
         add(botBetDelay(state, player), { type: 'foldBet' });
       }

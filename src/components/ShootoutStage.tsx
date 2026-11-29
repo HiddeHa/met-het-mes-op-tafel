@@ -72,44 +72,59 @@ export function ShootoutStage({
 
   return (
     <section className="stage stage--shootout">
-      <div className="shootout-banner">
-        <div>
-          <p className="eyebrow">Gelijke stand</p>
-          <h2>Shootout</h2>
-        </div>
-        <p>
-          <strong>{formatMoney(shootout.pot)}</strong> staat op het spel. Goed
-          antwoord wint de pot; fout antwoord en je ligt eruit.
-        </p>
-      </div>
-
-      <QuestionCard question={shootout.question} compact={shootout.stage === 'answering'} />
-
       {shootout.stage === 'countdown' ? (
-        <div className="countdown" aria-live="assertive">
+        <div className="shootout-prep" aria-live="assertive">
+          <p className="eyebrow">Gelijke stand</p>
+          <h2>Maak je klaar voor de shootout</h2>
           <span key={shootout.countdown} className="countdown-number">
             {Math.max(1, shootout.countdown)}
           </span>
-          <p>Lees de vraag. Vingers op de bel…</p>
+          <p>
+            De vraag en de bel verschijnen over{' '}
+            {Math.max(1, shootout.countdown)} seconden.
+          </p>
         </div>
       ) : (
-        <TimerBar
-          value={shootout.timeLeft}
-          max={
-            shootout.stage === 'open'
-              ? SHOOTOUT_OPEN_SECONDS
-              : SHOOTOUT_ANSWER_SECONDS
-          }
-          label={shootout.stage === 'open' ? 'Tijd om te bellen' : 'Antwoordtijd'}
-        />
+        <>
+          <div className="shootout-banner">
+            <div>
+              <p className="eyebrow">Gelijke stand</p>
+              <h2>Shootout</h2>
+            </div>
+            <p>
+              <strong>{formatMoney(shootout.pot)}</strong> staat op het spel.
+              Goed antwoord wint de pot; fout antwoord en je ligt eruit.
+            </p>
+          </div>
+
+          <QuestionCard
+            question={shootout.question}
+            compact={shootout.stage === 'answering'}
+          />
+
+          <TimerBar
+            value={shootout.timeLeft}
+            max={
+              shootout.stage === 'open'
+                ? SHOOTOUT_OPEN_SECONDS
+                : SHOOTOUT_ANSWER_SECONDS
+            }
+            label={
+              shootout.stage === 'open' ? 'Tijd om te bellen' : 'Antwoordtijd'
+            }
+          />
+        </>
       )}
+
+      {shootout.stage !== 'countdown' && (
+        <>
 
       {shootout.lastWrong && shootout.stage !== 'result' && lastWrongPlayer && (
         <div className="wrong-flash" role="status">
           <strong>Fout!</strong> {lastWrongPlayer.name} antwoordde{' '}
           {shootout.lastWrong.answer ? `"${shootout.lastWrong.answer}"` : 'niets'} en
           ligt eruit.
-          {shootout.stage === 'countdown' ? ' Nieuwe vraag.' : ' De bel is weer open.'}
+          {' De bel is weer open.'}
         </div>
       )}
 
@@ -307,6 +322,8 @@ export function ShootoutStage({
             <span aria-hidden>→</span>
           </button>
         </div>
+      )}
+        </>
       )}
     </section>
   );

@@ -1227,6 +1227,27 @@ p {
   min-height: 270px;
 }
 
+/* Long answer sheets and bet controls scroll; keep the clock in view. */
+.stage--answering,
+.stage--blind-betting,
+.stage--betting,
+.stage--answer-reveal {
+  overflow: visible;
+}
+
+.stage--answering .stage-head,
+.stage--blind-betting .stage-head,
+.stage--betting .stage-head,
+.stage--answer-reveal .stage-head {
+  position: sticky;
+  top: 0;
+  z-index: 6;
+  margin-top: -8px;
+  padding: 8px 0 10px;
+  background: rgba(20, 15, 31, 0.94);
+  backdrop-filter: blur(10px);
+}
+
 .stage::before {
   content: "";
   position: absolute;
@@ -2084,6 +2105,38 @@ p {
     rgba(38, 16, 24, 0.92),
     rgba(12, 8, 16, 0.98)
   );
+}
+
+.shootout-prep {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: clamp(280px, 46vh, 420px);
+  padding: 28px 18px;
+  text-align: center;
+}
+
+.shootout-prep h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 4.4vw, 2.9rem);
+  line-height: 1;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  text-shadow: 0 0 30px rgba(240, 82, 94, 0.35);
+}
+
+.shootout-prep .countdown-number {
+  margin: 12px 0 2px;
+}
+
+.shootout-prep > p:last-child {
+  margin: 0;
+  font-size: 0.76rem;
+  line-height: 1.5;
+  color: var(--muted);
 }
 
 .shootout-banner {

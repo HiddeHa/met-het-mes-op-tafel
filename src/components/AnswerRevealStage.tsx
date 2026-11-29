@@ -1,5 +1,5 @@
 import { useState, type Dispatch } from 'react';
-import { ANSWER_REVEAL_SECONDS, QUESTIONS_PER_ROUND } from '../game/engine';
+import { ANSWER_REVEAL_SECONDS } from '../game/engine';
 import type { GameAction, GameState } from '../game/types';
 import type { OnlineGameMeta } from '../net/protocol';
 import { BetHistory } from './BetHistory';
@@ -56,9 +56,6 @@ export function AnswerRevealStage({
             >
               <span aria-hidden>{player.avatar}</span>
               {player.name}
-              <small>
-                {player.correctCount ?? 0}/{QUESTIONS_PER_ROUND}
-              </small>
             </button>
           ))}
           <span className="answer-count">Kijk alleen naar je eigen briefje</span>

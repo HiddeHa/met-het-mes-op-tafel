@@ -44,7 +44,8 @@ export const BLIND_BET_SECONDS = 15;
 export const SHOOTOUT_OPEN_SECONDS = 10;
 export const SHOOTOUT_REOPEN_SECONDS = 6;
 export const SHOOTOUT_ANSWER_SECONDS = 8;
-export const SHOOTOUT_COUNTDOWN = 3;
+/** Seconds to get ready before the shootout buzzer opens. */
+export const SHOOTOUT_COUNTDOWN = 7;
 
 export const AVATARS = ['🦊', '🦉', '🐺'] as const;
 export const BOT_NAMES = ['Sanne', 'Daan', 'Noor'] as const;

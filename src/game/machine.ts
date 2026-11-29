@@ -289,14 +289,11 @@ function lockAnswers(
     (rawAnswers[index] ?? '').trim().slice(0, 140),
   );
   player.locked = true;
-  const filled = player.answers.filter(Boolean).length;
 
   emit(state, 'lock', player.id);
-  addLog(
-    state,
-    `${player.name} legt het briefje op slot (${filled} van ${QUESTIONS_PER_ROUND} ingevuld).`,
-    filled > 0 ? 'neutral' : 'bad',
-  );
+  // Never log how many fields were filled: that hints at confidence before
+  // the blind bet and the later bluffing round.
+  addLog(state, `${player.name} legt het briefje op slot.`, 'neutral');
 }
 
 function lockCurrentAnswers(

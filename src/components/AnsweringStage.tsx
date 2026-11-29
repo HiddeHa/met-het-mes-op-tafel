@@ -181,11 +181,6 @@ export function AnsweringStage({
             >
               <span aria-hidden>{player.locked ? '🔒' : player.avatar}</span>
               {player.name}
-              {player.locked && (!online || player.id === online.youId) && (
-                <small>
-                  {player.correctCount ?? player.answers.filter(Boolean).length}/4
-                </small>
-              )}
             </span>
           );
         })}

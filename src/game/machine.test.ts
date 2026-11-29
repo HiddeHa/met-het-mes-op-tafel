@@ -7,6 +7,7 @@ import {
   BLIND_BET_SECONDS,
   BLIND_BET_STEP,
   PREVIEW_SECONDS,
+  SHOOTOUT_COUNTDOWN,
   SHOOTOUT_OPEN_SECONDS,
   START_BANKROLL,
   getRoundStake,
@@ -439,7 +440,7 @@ describe('answering phase', () => {
       } else if (state.phase === 'shootout' && state.shootout) {
         const shot = state.shootout;
         if (shot.stage === 'countdown') {
-          state = tick(state, 3);
+          state = tick(state, SHOOTOUT_COUNTDOWN);
         } else if (shot.stage === 'open') {
           const live = state.players.find(
             (player) =>
@@ -659,7 +660,7 @@ describe('shootout', () => {
     expect(state.phase).toBe('shootout');
     expect(state.reveal).toBeNull();
     expect(state.shootout?.stage).toBe('countdown');
-    expect(state.shootout?.countdown).toBe(3);
+    expect(state.shootout?.countdown).toBe(SHOOTOUT_COUNTDOWN);
     expect(state.shootout?.contenders).toEqual(['p0', 'p1', 'p2']);
     expect(state.pot).toBe(90);
     expect(state.shootout?.pot).toBe(90);
@@ -667,7 +668,7 @@ describe('shootout', () => {
 
   it('gives a correct first buzzer the whole pot', () => {
     let state = tiedRound();
-    state = tick(state, 3);
+    state = tick(state, SHOOTOUT_COUNTDOWN);
     expect(state.shootout?.stage).toBe('open');
     state = gameReducer(state, { type: 'buzz', playerId: 'p0' });
     expect(state.shootout?.stage).toBe('answering');
@@ -686,7 +687,7 @@ describe('shootout', () => {
   });
 
   it('eliminates a wrong buzzer and deals a fresh question to the other two', () => {
-    let state = tick(tiedRound(), 3);
+    let state = tick(tiedRound(), SHOOTOUT_COUNTDOWN);
     const firstQuestion = state.shootout?.question.id;
     state = gameReducer(state, { type: 'buzz', playerId: 'p0' });
     state = gameReducer(state, { type: 'shootoutAnswer', text: 'fout' });
@@ -696,7 +697,7 @@ describe('shootout', () => {
     expect(state.shootout?.contenders).toEqual(['p0', 'p1', 'p2']);
     expect(state.shootout?.winnerId).toBeNull();
 
-    state = tick(state, 3);
+    state = tick(state, SHOOTOUT_COUNTDOWN);
     state = gameReducer(state, { type: 'buzz', playerId: 'p1' });
     state = gameReducer(state, { type: 'shootoutAnswer', text: 'fout' });
     expect(state.shootout?.stage).toBe('result');
@@ -711,7 +712,7 @@ describe('shootout', () => {
     expect(state.phase).toBe('shootout');
     expect(state.shootout?.contenders).toEqual(['p0', 'p1']);
 
-    state = tick(state, 3);
+    state = tick(state, SHOOTOUT_COUNTDOWN);
     state = gameReducer(state, { type: 'buzz', playerId: 'p0' });
     state = gameReducer(state, { type: 'shootoutAnswer', text: 'fout' });
     expect(state.shootout?.stage).toBe('result');
@@ -722,7 +723,7 @@ describe('shootout', () => {
   });
 
   it('draws a new question when nobody buzzes in time', () => {
-    let state = tick(tiedRound(), 3);
+    let state = tick(tiedRound(), SHOOTOUT_COUNTDOWN);
     const firstQuestion = state.shootout?.question.id;
     state = tick(state, SHOOTOUT_OPEN_SECONDS);
     expect(state.shootout?.stage).toBe('countdown');

@@ -41,7 +41,7 @@ room and everyone else plays that set.
    number of rounds.
 2. The waiting room shows a **tafelcode** (five characters) and an
    **invite link** that already contains your network address, e.g.
-   `http://192.168.178.218:5173/?room=3CNC8`.
+   `http://192.168.x.x:5173/?room=3CNC8`.
 3. Your friend opens that link (or the same URL plus the code under
    **Online → Deelnemen**) on their own PC, in the same Wi-Fi network.
 4. When the second player sits down, the host presses **Start het spel**. Two

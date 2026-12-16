@@ -34,6 +34,11 @@ export interface GameConfig {
   seed: number;
   /** Question set for this game. Defaults to the classic bank. */
   deck?: QuestionDeck;
+  /**
+   * A validated pool to play instead of the shipped bank, generated before the
+   * game starts. `startGame` shuffles it exactly like a bank deck.
+   */
+  pool?: Question[];
   /** Online tables: every player fills in a sheet at the same time. */
   simultaneous?: boolean;
   /** Overrides the bot count that the mode would otherwise seat. */

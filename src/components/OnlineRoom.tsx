@@ -60,7 +60,8 @@ export function OnlineRoom({
   const share = resolveShareUrl(inviteUrl, room.lanHost);
   const host = room.players.find((player) => player.isHost);
   const isHost = Boolean(youId && room.hostId === youId);
-  const canStart = connected && isHost && room.players.length >= room.minPlayers;
+  const canStart =
+    connected && isHost && room.players.length >= room.minPlayers && !room.generating;
   const emptySeats = Math.max(0, room.maxPlayers - room.players.length);
 
   function copy(value: string | null, kind: 'code' | 'link') {
@@ -169,7 +170,7 @@ export function OnlineRoom({
               {share.overNetwork
                 ? 'Je vriend opent deze link op je eigen netwerk (zelfde Wi-Fi) en zit meteen aan tafel.'
                 : room.lanHost
-                  ? 'Je vriend opent deze link of vult de code in bij Online → Deelnemen.'
+                  ? 'Je vriend opent deze link of vult de code in bij Deelnemen.'
                   : 'Open de site via je netwerkadres (ipconfig) als je vriend op een andere pc meespeelt.'}
             </small>
           </label>
@@ -223,6 +224,7 @@ export function OnlineRoom({
               {room.deck === 'memes' ? '🃏' : '📚'} {DECK_LABELS[room.deck]}
             </span>
             <span>{room.rounds} rondes · 4 vragen per ronde</span>
+            {room.topics.length > 0 && <span>🧠 {room.topics.join(' · ')}</span>}
             <span>Startbankroll {formatMoney(750)}</span>
           </div>
 
@@ -240,9 +242,11 @@ export function OnlineRoom({
                 disabled={!canStart}
                 onClick={onStart}
               >
-                {room.players.length < room.minPlayers
-                  ? 'Wacht op je tweede speler'
-                  : 'Start het spel'}
+                {room.generating
+                  ? 'Vragen maken…'
+                  : room.players.length < room.minPlayers
+                    ? 'Wacht op je tweede speler'
+                    : 'Start het spel'}
                 <span aria-hidden>→</span>
               </button>
               <p className="room-note">

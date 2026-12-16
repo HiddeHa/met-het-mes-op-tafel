@@ -64,7 +64,7 @@ test.describe('met het mes op tafel', () => {
     await expect(page.locator('.end-title')).toHaveText('Anna wint');
 
     await page.getByRole('button', { name: 'Terug naar het menu' }).click();
-    await expect(page.locator('.setup-card')).toBeVisible();
+    await expect(page.locator('.table-card--online')).toBeVisible();
   });
 
   test('online speelt twee spelers samen een complete tafel uit', async ({

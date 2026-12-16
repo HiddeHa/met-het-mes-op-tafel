@@ -3,9 +3,14 @@ import { networkInterfaces } from 'node:os';
 import path from 'node:path';
 import sirv from 'sirv';
 import { WebSocket, WebSocketServer } from 'ws';
+import {
+  generateQuestionPool,
+  normalizeTopics,
+  type QuestionPoolGenerator,
+} from '../src/game/generation';
 import { createInitialState, gameReducer } from '../src/game/machine';
 import { randomSeed } from '../src/game/rng';
-import type { GameAction, GameConfig, GameState } from '../src/game/types';
+import type { GameAction, GameConfig, GameState, Question } from '../src/game/types';
 import {
   isValidRoomCode,
   MAX_ROOM_PLAYERS,
@@ -15,6 +20,7 @@ import {
   type ServerMessage,
 } from '../src/net/protocol';
 import { buildBotPlans, planKeyFor } from './bots';
+import { createHttpPoolGenerator } from './generation';
 import { projectStateFor } from './projection';
 import {
   clampRounds,
@@ -43,6 +49,8 @@ export interface OnlineServerOptions {
   rootDir?: string;
   silent?: boolean;
   idleCleanupMs?: number;
+  /** Overrides the HTTP generator; tests pass a stub. */
+  poolGenerator?: QuestionPoolGenerator;
 }
 
 export interface OnlineServer {
@@ -54,6 +62,11 @@ export interface OnlineServer {
 }
 
 const DEFAULT_IDLE_CLEANUP_MS = 6 * 60 * 60 * 1000;
+
+function rawTopics(value: unknown): string[] {
+  if (!Array.isArray(value)) return [];
+  return value.filter((topic): topic is string => typeof topic === 'string');
+}
 
 function send(socket: WebSocket, message: ServerMessage): void {
   if (socket.readyState === WebSocket.OPEN) {
@@ -119,6 +132,7 @@ export async function createOnlineServer(
   const silent = Boolean(options.silent);
   const idleCleanupMs = options.idleCleanupMs ?? DEFAULT_IDLE_CLEANUP_MS;
   const networkHost = lanHost();
+  const poolGenerator = options.poolGenerator ?? createHttpPoolGenerator();
 
   const assets = serveStatic
     ? sirv(path.resolve(rootDir, 'dist'), {
@@ -236,13 +250,45 @@ export async function createOnlineServer(
     }
   }
 
-  function beginGame(room: Room): string | null {
-    const connected = room.players.filter((player) => player.connected);
-    if (connected.length < MIN_ROOM_PLAYERS) {
+  /**
+   * Starts (or restarts) a table. A room with topics generates one question
+   * pool first through the same pipeline the tests use; the table waits in the
+   * room while that runs, and a failing model or unusable output leaves
+   * `generateQuestionPool` to fall back to the classic bank.
+   */
+  async function beginGame(room: Room): Promise<string | null> {
+    if (room.players.filter((player) => player.connected).length < MIN_ROOM_PLAYERS) {
       return 'Er zijn minstens twee spelers nodig om te beginnen.';
     }
 
-    room.players = connected;
+    const seed = randomSeed();
+    let pool: Question[] | undefined;
+    if (room.topics.length > 0) {
+      room.generating = true;
+      broadcastRoom(room);
+      const generated = await generateQuestionPool(poolGenerator, {
+        topics: room.topics,
+        rounds: room.rounds,
+        seed,
+      });
+      room.generating = false;
+      if (rooms.get(room.code) !== room) return 'Deze tafel bestaat niet meer.';
+      if (room.players.filter((player) => player.connected).length < MIN_ROOM_PLAYERS) {
+        broadcastRoom(room);
+        return 'Er zijn minstens twee spelers nodig om te beginnen.';
+      }
+      pool = generated.pool;
+      if (!silent) {
+        const { generated: made, toppedUp, fallback } = generated.stats;
+        console.log(
+          fallback
+            ? `[online] Tafel ${room.code}: geen bruikbare AI-vragen, klassieke bank gebruikt.`
+            : `[online] Tafel ${room.code}: ${made} AI-vragen + ${toppedUp} uit de bank (${room.topics.join(', ')}).`,
+        );
+      }
+    }
+
+    room.players = room.players.filter((player) => player.connected);
     ensureHost(room);
     room.players.forEach((player, index) => {
       player.seat = index;
@@ -256,8 +302,9 @@ export async function createOnlineServer(
       mode: room.players.length === 3 ? 'local' : 'duo',
       names: room.players.map((player) => player.name),
       rounds: room.rounds,
-      seed: randomSeed(),
+      seed,
       deck: room.deck,
+      ...(pool ? { pool } : {}),
       simultaneous: true,
       bots: 0,
     };
@@ -466,12 +513,18 @@ export async function createOnlineServer(
         const now = Date.now();
         const code = generateRoomCode(new Set(rooms.keys()));
         const deck = validDeck(message.deck);
+        // Generated questions only carry classic categories, so a meme table
+        // keeps playing its own bank.
+        const topics =
+          deck === 'classic' ? normalizeTopics(rawTopics(message.topics)) : [];
         const room: Room = {
           code,
           hostId: '',
           players: [],
           deck,
           rounds: clampRounds(message.rounds, deck),
+          topics,
+          generating: false,
           started: false,
           state: null,
           lanHost: networkHost,
@@ -593,8 +646,13 @@ export async function createOnlineServer(
           sendError(session, 'Het spel is al begonnen.');
           return;
         }
-        const error = beginGame(room);
-        if (error) sendError(session, error);
+        if (room.generating) {
+          sendError(session, 'De vragen worden al gemaakt.');
+          return;
+        }
+        void beginGame(room).then((error) => {
+          if (error) sendError(session, error);
+        });
         return;
       }
 
@@ -608,8 +666,13 @@ export async function createOnlineServer(
           sendError(session, 'Het spel is nog bezig.');
           return;
         }
-        const error = beginGame(room);
-        if (error) sendError(session, error);
+        if (room.generating) {
+          sendError(session, 'De vragen worden al gemaakt.');
+          return;
+        }
+        void beginGame(room).then((error) => {
+          if (error) sendError(session, error);
+        });
         return;
       }
 

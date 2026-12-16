@@ -20,6 +20,10 @@ export interface RoomView {
   deck: QuestionDeck;
   rounds: number;
   started: boolean;
+  /** Topics the host asked a generated pool for; empty means the bank. */
+  topics: string[];
+  /** True while the server is building the pool for this table. */
+  generating: boolean;
   minPlayers: number;
   maxPlayers: number;
   /** LAN address of the game server, so a host on localhost can share a reachable link. */
@@ -40,6 +44,8 @@ export type ClientMessage =
       name: string;
       rounds: number;
       deck: QuestionDeck;
+      /** Up to four topics for a generated classic pool; ignored for memes. */
+      topics?: string[];
     }
   | { type: 'joinRoom'; code: string; name: string }
   | { type: 'resume'; code: string; token: string }

@@ -14,15 +14,16 @@ import {
   SHOOTOUT_COUNTDOWN,
   SHOOTOUT_OPEN_SECONDS,
   createPlayers,
+  deckQuestions,
   emptyAnswers,
   getBetCap,
   getRoundStake,
   joinNames,
   nextSeat,
   pickRoundQuestions,
-  shufflePool,
 } from './engine';
 import { isCorrectAnswer } from './matching';
+import { makeRng, shuffle } from './rng';
 import type {
   GameAction,
   GameEventKind,
@@ -1004,7 +1005,12 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
       const next = createInitialState();
       next.config = config;
       next.players = createPlayers(config);
-      next.pool = shufflePool(config.seed, config.deck ?? 'classic');
+      // A generated pool is treated exactly like a bank deck: validated before
+      // it gets here, shuffled with the same seeded stream.
+      next.pool = shuffle(
+        makeRng(config.seed, 'pool'),
+        config.pool?.length ? config.pool : deckQuestions(config.deck),
+      );
       next.phase = 'answering';
       // Keep the event sequence monotonic across replays so audio cues are not
       // swallowed when a new game reuses low ids.

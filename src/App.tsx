@@ -179,7 +179,6 @@ export default function App() {
           onJoinRoom={online.joinRoom}
           onlineBusy={online.status === 'connecting'}
           onlineError={online.error}
-          initialOnline={Boolean(online.error)}
         />
         {rules}
       </>

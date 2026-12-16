@@ -1,5 +1,11 @@
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import WebSocket from 'ws';
+import { CATEGORIES, deckQuestions } from '../src/game/engine';
+import {
+  poolTarget,
+  type QuestionPoolGenerator,
+  type QuestionPoolRequest,
+} from '../src/game/generation';
 import type { GameState } from '../src/game/types';
 import type {
   ClientMessage,
@@ -335,4 +341,114 @@ describe('online rooms', () => {
         ),
     );
   });
+});
+
+describe('generated question pools', () => {
+  const SUBJECTS = [
+    'de Alpen',
+    'de Rijn',
+    'Napoleon',
+    'de Veluwe',
+    'de Maas',
+    'Rembrandt',
+    'de Efteling',
+    'de Elfstedentocht',
+    'de Noordzee',
+    'de Waddenzee',
+    'de Rotterdamse haven',
+    'de Bijenkorf',
+    'de HEMA',
+    'de Amstel',
+    'de Euromast',
+    'het Rijksmuseum',
+    'de Domtoren',
+    'de Achterhoek',
+    'de Schelde',
+    'de Flevopolder',
+    'de Waal',
+  ];
+  const CLASSIC_CATEGORIES = CATEGORIES.filter((category) => category !== 'Memes');
+
+  /** Two humans at a classic table whose host asked for topics. */
+  async function tableWith(poolGenerator: QuestionPoolGenerator) {
+    const server = await createOnlineServer({
+      port: 0,
+      host: '127.0.0.1',
+      silent: true,
+      poolGenerator,
+    });
+    const url = `ws://127.0.0.1:${server.port}/ws`;
+    const host = new TestClient(url);
+    await host.open();
+    host.send({
+      type: 'createRoom',
+      name: 'Host',
+      rounds: 4,
+      deck: 'classic',
+      topics: ['Wielrennen', 'Frankrijk'],
+    });
+    const joined = await host.wait('joined');
+    // Built only now: a socket opened earlier would fire `open` before the
+    // helper attaches its listener.
+    const friend = new TestClient(url);
+    await friend.open();
+    friend.send({ type: 'joinRoom', code: joined.room.code, name: 'Friend' });
+    await friend.wait('joined');
+    return { server, host, friend, joined };
+  }
+
+  it('plays the generated pool when the host starts the table', async () => {
+    const asked: QuestionPoolRequest[] = [];
+    const { server, host, friend, joined } = await tableWith(async (request) => {
+      asked.push(request);
+      return {
+        questions: SUBJECTS.slice(0, request.count).map((subject, index) => ({
+          id: `gen-proef-${index + 1}`,
+          category: CLASSIC_CATEGORIES[index % CLASSIC_CATEGORIES.length],
+          difficulty: (index % 3) + 1,
+          question: `${subject}: welk cijfer past hierbij?`,
+          answers: [`optic ${index + 1}`],
+        })),
+      };
+    });
+    try {
+      expect(joined.room.topics).toEqual(['Wielrennen', 'Frankrijk']);
+
+      host.send({ type: 'startGame' });
+      const state = await host.waitState((next) => next.phase === 'answering');
+      await friend.waitState((next) => next.phase === 'answering');
+
+      // One pool for the whole table, sized for every round plus shootouts.
+      expect(asked).toHaveLength(1);
+      expect(asked[0].topics).toEqual(['Wielrennen', 'Frankrijk']);
+      expect(asked[0].count).toBe(poolTarget(4));
+      expect(state.questions).toHaveLength(4);
+      expect(
+        state.questions.every((question) => question.id.startsWith('gen-proef-')),
+      ).toBe(true);
+    } finally {
+      host.close();
+      friend.close();
+      await server.close();
+    }
+  }, 20000);
+
+  it('keeps the table playable on the classic bank when generation fails', async () => {
+    const { server, host, friend } = await tableWith(async () => {
+      throw new Error('OPENAI_API_KEY is not set');
+    });
+    try {
+      host.send({ type: 'startGame' });
+      const state = await host.waitState((next) => next.phase === 'answering');
+      await friend.waitState((next) => next.phase === 'answering');
+
+      const bankIds = new Set(deckQuestions('classic').map((question) => question.id));
+      expect(state.questions).toHaveLength(4);
+      expect(state.questions.every((question) => bankIds.has(question.id))).toBe(true);
+    } finally {
+      host.close();
+      friend.close();
+      await server.close();
+    }
+  }, 20000);
 });

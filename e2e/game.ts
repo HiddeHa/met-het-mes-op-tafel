@@ -40,25 +40,22 @@ export async function startGame(
   const { mode, names, rounds, deck = 'classic' } = options;
 
   await page.goto('/');
-  await expect(page.locator('.setup-card')).toBeVisible();
-  await page.locator('.mode-card').filter({ hasText: MODE_LABELS[mode] }).click();
+  await expect(page.locator('.table-card--local')).toBeVisible();
+  await page
+    .locator('.segmented--tight')
+    .getByRole('button', { name: MODE_LABELS[mode], exact: true })
+    .click();
 
-  const nameInputs = page.locator('.name-grid .name-field input');
+  const nameInputs = page.locator('.name-grid--local .name-field input');
   await expect(nameInputs).toHaveCount(names.length);
   for (let index = 0; index < names.length; index++) {
     await nameInputs.nth(index).fill(names[index]);
   }
 
-  await page
-    .locator('.deck-switch button')
-    .filter({ hasText: deck === 'classic' ? 'Klassiek' : 'Memes' })
-    .click();
-  await page
-    .locator('.segmented')
-    .getByRole('button', { name: String(rounds), exact: true })
-    .click();
+  await page.locator('.local-settings select').nth(0).selectOption(deck);
+  await page.locator('.local-settings select').nth(1).selectOption(String(rounds));
 
-  await page.getByRole('button', { name: /Neem plaats aan tafel/ }).click();
+  await page.getByRole('button', { name: /Start lokaal/ }).click();
   await expect(page.locator('.stage--answering')).toBeVisible();
 }
 
@@ -299,15 +296,15 @@ export async function startOnlineGame(
   const { names, rounds, deck = 'classic' } = options;
 
   await host.goto('/');
-  await expect(host.locator('.setup-card')).toBeVisible();
-  await host.locator('.mode-card').filter({ hasText: 'Online' }).click();
-  await host.getByRole('textbox', { name: 'Speler' }).fill(names[0]);
+  await expect(host.locator('.table-card--online')).toBeVisible();
+  await host.getByRole('textbox', { name: 'Jouw naam' }).fill(names[0]);
+  await host.locator('.settings-disclosure summary').click();
   await host
     .locator('.deck-switch button')
     .filter({ hasText: deck === 'classic' ? 'Klassiek' : 'Memes' })
     .click();
   await host
-    .locator('.segmented')
+    .locator('.settings-body .segmented')
     .getByRole('button', { name: String(rounds), exact: true })
     .click();
 
@@ -317,8 +314,8 @@ export async function startOnlineGame(
   expect(code).toMatch(/^[A-Z2-9]{5}$/);
 
   await guest.goto(`/?room=${code}`);
-  await expect(guest.locator('.setup-card')).toBeVisible();
-  await guest.getByRole('textbox', { name: 'Speler' }).fill(names[1]);
+  await expect(guest.locator('.table-card--online')).toBeVisible();
+  await guest.getByRole('textbox', { name: 'Jouw naam' }).fill(names[1]);
   await guest.getByRole('button', { name: /^Aan tafel/ }).click();
 
   await expect(guest.locator('.room-card')).toBeVisible();

@@ -33,6 +33,9 @@ export interface Room {
   players: RoomPlayer[];
   deck: QuestionDeck;
   rounds: number;
+  /** Topics for a generated pool; empty means the bank deck is played. */
+  topics: string[];
+  generating: boolean;
   started: boolean;
   state: GameState | null;
   lanHost: string | null;
@@ -114,6 +117,8 @@ export function toRoomView(room: Room): RoomView {
     hostId: room.hostId,
     deck: room.deck,
     rounds: room.rounds,
+    topics: room.topics,
+    generating: room.generating,
     started: room.started,
     minPlayers: MIN_ROOM_PLAYERS,
     maxPlayers: MAX_ROOM_PLAYERS,

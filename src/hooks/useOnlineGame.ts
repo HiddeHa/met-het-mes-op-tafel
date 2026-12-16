@@ -25,7 +25,12 @@ export interface OnlineController {
   roomYouId: string | null;
   gameYouId: string | null;
   inviteUrl: string | null;
-  createRoom: (name: string, rounds: number, deck: QuestionDeck) => void;
+  createRoom: (
+    name: string,
+    rounds: number,
+    deck: QuestionDeck,
+    topics?: string[],
+  ) => void;
   joinRoom: (name: string, code: string) => void;
   startGame: () => void;
   rematch: () => void;
@@ -298,12 +303,17 @@ export function useOnlineGame(): OnlineController {
     connectRef.current();
   }
 
-  function createRoom(name: string, rounds: number, deck: QuestionDeck): void {
+  function createRoom(
+    name: string,
+    rounds: number,
+    deck: QuestionDeck,
+    topics: string[] = [],
+  ): void {
     sessionRef.current = null;
     clearSession();
     setError(null);
     setStatus('connecting');
-    sendOrQueue({ type: 'createRoom', name, rounds, deck });
+    sendOrQueue({ type: 'createRoom', name, rounds, deck, topics });
   }
 
   function joinRoom(name: string, code: string): void {

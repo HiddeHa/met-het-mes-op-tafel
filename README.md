@@ -3,8 +3,8 @@
 A web-based trivia and betting game inspired by the Dutch TV show
 *Met het Mes op Tafel*. Three contestants answer the same four questions in
 secret; the correct answers are revealed, and then the table bids for a central
-pot before the sheets are opened. Playable on one screen or online with a room
-code — each player on their own PC.
+pot before the sheets are opened. Built for online play with a room code — each
+player on their own PC — with the one-screen modes tucked into a side card.
 
 ![status](https://img.shields.io/badge/status-playable-e8c478)
 
@@ -20,30 +20,30 @@ server on port `8787` (Vite proxies `/ws`).
 
 Modes:
 
-- **Solo** — you against two AI opponents (Sanne and Daan).
-- **Duo** — two friends on one screen plus one bot.
-- **Lokaal** — three players, one screen, with a pass-the-screen curtain for
-  secret answers.
-- **Online** — everyone on their own device; the host shares a room code.
+- **Online** — the main table: everyone on their own device and the host shares a
+  room code. Two players make a two-player game; a third can still join.
+- **Solo**, **Duo** and **Lokaal** — the same game on one screen, in the compact
+  side card of the start screen: you against two bots, two friends plus a bot,
+  or three players passing the screen with a curtain for secret answers.
 
 The end screen shows the final leaderboard and the pot each player took home.
 
-**Question sets.** Before starting, pick which bank to play: **Klassiek** (220
-questions across the eleven trivia categories) or **Memes** (30 internet-meme
-questions, English prompts). The meme set is smaller, so it caps the table at
+**Question sets.** Before starting, pick which bank to play: **Klassiek** (440
+questions across the eleven trivia categories) or **Memes** (60 funny and
+internet-culture questions). The meme set is smaller, so it caps the table at
 seven rounds instead of nine. Online, the host picks the set when creating the
 room and everyone else plays that set.
 
 ## Online with a friend
 
-1. Start the game (`npm run dev`) on the PC that hosts the table and choose
-   **Online → Nieuwe tafel**. Enter your name, pick the question set and the
-   number of rounds.
+1. Start the game (`npm run dev`) on the PC that hosts the table, enter your
+   name and pick **Nieuwe tafel**. The question set and number of rounds live
+   under **Meer instellingen**; the defaults are Klassiek and seven rounds.
 2. The waiting room shows a **tafelcode** (five characters) and an
    **invite link** that already contains your network address, e.g.
    `http://192.168.x.x:5173/?room=3CNC8`.
-3. Your friend opens that link (or the same URL plus the code under
-   **Online → Deelnemen**) on their own PC, in the same Wi-Fi network.
+3. Your friend opens that link (or the same URL and fills the code under
+   **Deelnemen**) on their own PC, in the same Wi-Fi network.
 4. When the second player sits down, the host presses **Start het spel**. Two
    humans means a two-player game — no bot fills the third chair. A third human
    can still join before the start.
@@ -59,6 +59,13 @@ Things worth knowing:
   sheets and the scores stay on the server until the round is settled. Every
   player only receives their own sheet, and only the player whose turn it is can
   bid.
+- The host may add up to four topics when creating a classic table (for
+  example *wielrennen, Frankrijk*). The server then assembles one question pool
+  before the first round and plays it through the same reducer as the shipped
+  bank, so shootouts draw from it too. If the model is unavailable or its
+  questions don't validate, the table silently plays the classic bank instead —
+  a game always starts. Set `OPENAI_API_KEY` in `.env` on the game server to
+  enable it.
 - Refreshing a page keeps your seat: the browser stores a resume token, so you
   rejoin the same table after a reload or a short network drop.
 - Windows may ask to allow Node through the firewall the first time. Allow it on
@@ -128,8 +135,8 @@ proxy follows.
 - Pure reducer state machine, no external state or UI libraries
 - Authoritative Node game server (`ws`) that owns rooms and redacts state
 - WebAudio-synthesised sound effects, no audio assets
-- JSON question bank split in two sets: 220 classic questions across 11
-  categories, and 30 English meme questions in their own category
+- JSON question bank split in two sets: 440 classic questions across 11
+  categories, and 60 Dutch meme and comedy questions in their own category
 - Vitest for reducer, answer-matching, room/projection and full-game tests
 
 ## Structure
@@ -142,7 +149,7 @@ src/
     engine.ts             constants, obligatory stakes, player creation, bidding helpers
     ai.ts                 bot answer, bid, buzz and shootout logic
     matching.ts           accent/punctuation-insensitive answer matching
-    data/questions.json   220 classic and 30 meme questions with accepted alternatives
+    data/questions.json   440 classic and 60 meme questions with accepted alternatives
     machine.test.ts       rules and scoring tests
     simulation.test.ts    20 complete solo games driven by the AI
   hooks/
@@ -184,15 +191,16 @@ skips a phase. The tests are aimed at exactly that.
 
 ### Unit and integration — `npm test`
 
-57 Vitest tests over six files, no browser needed, under two seconds:
+65 Vitest tests over seven files, no browser needed, under two seconds:
 
 | File | Tests | What it pins down |
 |---|---|---|
 | `machine.test.ts` | 41 | the reducer: turns, bid steps, folding, tie shootout, carry-over |
 | `questions.test.ts` | 4 | question bank: unique ids and prompts, category sizes, non-empty answers |
+| `generation.test.ts` | 6 | generated pools: schema checks, bank dedupe, top-up, fallback, reducer feed |
 | `matching.test.ts` | 5 | answer matching: case, accents, articles, typos, alternative spellings |
 | `projection.test.ts` | 3 | what each player receives over the socket — another player's sheet stays closed |
-| `online.test.ts` | 3 | rooms: create, join, start, and no secret sheets in the protocol |
+| `online.test.ts` | 5 | rooms: create, join, start, no secret sheets, a generated pool at the table, bank fallback |
 | `simulation.test.ts` | 1 | twenty complete games against the bots, checked for illegal state |
 
 The projection tests are the security-relevant ones: they assert the server,

@@ -373,7 +373,7 @@ describe('answering phase', () => {
 
     it('deals only meme questions in the meme set', () => {
       const state = start({ deck: 'memes', rounds: 5 });
-      expect(state.pool.length).toBe(30);
+      expect(state.pool.length).toBe(60);
       expect(state.pool.every((question) => question.category === 'Memes')).toBe(true);
       expect(state.questions).toHaveLength(4);
       expect(state.questions.every((question) => question.category === 'Memes')).toBe(

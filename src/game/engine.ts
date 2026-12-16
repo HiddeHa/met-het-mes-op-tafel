@@ -1,5 +1,4 @@
 import rawQuestions from './data/questions.json' with { type: 'json' };
-import { shuffle, makeRng } from './rng';
 import type {
   Category,
   GameConfig,
@@ -167,7 +166,7 @@ export function deckQuestions(deck: QuestionDeck = 'classic'): Question[] {
 
 /**
  * The meme bank is smaller, so a nine-round game would run dry. Seven rounds
- * leave two questions for a tie shootout inside its thirty questions.
+ * leave two questions for a tie shootout inside its sixty questions.
  */
 export function maxRoundsForDeck(deck: QuestionDeck = 'classic'): number {
   return deck === 'memes' ? 7 : MAX_ROUNDS;
@@ -175,10 +174,6 @@ export function maxRoundsForDeck(deck: QuestionDeck = 'classic'): number {
 
 export function roundOptionsForDeck(deck: QuestionDeck = 'classic'): number[] {
   return deck === 'memes' ? [5, 7] : [5, 7, 9];
-}
-
-export function shufflePool(seed: number, deck: QuestionDeck = 'classic'): Question[] {
-  return shuffle(makeRng(seed, 'pool'), deckQuestions(deck));
 }
 
 export function nextSeat(

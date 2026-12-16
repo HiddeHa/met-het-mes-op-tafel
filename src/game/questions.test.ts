@@ -11,7 +11,7 @@ describe('question bank', () => {
     expect(new Set(ids).size).toBe(ids.length);
   });
 
-  it('keeps every classic category at twenty questions', () => {
+  it('keeps every classic category at forty questions', () => {
     const counts = Object.fromEntries(
       CLASSIC_CATEGORIES.map((category) => [
         category,
@@ -19,8 +19,14 @@ describe('question bank', () => {
       ]),
     );
     expect(counts).toEqual(
-      Object.fromEntries(CLASSIC_CATEGORIES.map((category) => [category, 20])),
+      Object.fromEntries(CLASSIC_CATEGORIES.map((category) => [category, 40])),
     );
+  });
+
+  it('holds five hundred questions in total', () => {
+    expect(QUESTIONS).toHaveLength(500);
+    expect(CLASSIC_QUESTIONS).toHaveLength(440);
+    expect(deckQuestions('memes')).toHaveLength(60);
   });
 
   it('asks no question twice', () => {

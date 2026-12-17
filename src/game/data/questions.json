@@ -361,7 +361,7 @@
     "id": "ges-37",
     "category": "Geschiedenis",
     "difficulty": 1,
-    "question": "In welk jaar wierp de Verenigde Staten een atoombom op Hiroshima?",
+    "question": "In welk jaar wierp de VS een atoombom op Hiroshima?",
     "answers": [
       "1945"
     ]
@@ -998,8 +998,7 @@
     "difficulty": 3,
     "question": "Welke rivier stroomt door Hamburg?",
     "answers": [
-      "Elbe",
-      "Elba"
+      "Elbe"
     ]
   },
   {
@@ -1796,7 +1795,10 @@
     "question": "Welke drie landen vormen de Benelux?",
     "answers": [
       "België, Nederland en Luxemburg",
-      "Nederland, België en Luxemburg"
+      "Nederland, België en Luxemburg",
+      "België, Nederland, Luxemburg",
+      "Nederland, België, Luxemburg",
+      "Luxemburg, België en Nederland"
     ]
   },
   {
@@ -1833,7 +1835,7 @@
     "id": "act-27",
     "category": "Actualiteit",
     "difficulty": 1,
-    "question": "In welk jaar begon de coronapandemie?",
+    "question": "In welk jaar begon de coronapandemie in Nederland?",
     "answers": [
       "2020"
     ]
@@ -2753,7 +2755,7 @@
     "id": "tv-1",
     "category": "TV & Reality Drama",
     "difficulty": 1,
-    "question": "Wie presenteerde Heel Holland Bakt vanaf 2013?",
+    "question": "Wie nam in 2016 de presentatie van Heel Holland Bakt over van Martine Bijl?",
     "answers": [
       "André van Duin",
       "Van Duin"
@@ -2783,7 +2785,7 @@
     "id": "tv-4",
     "category": "TV & Reality Drama",
     "difficulty": 1,
-    "question": "Wie speelde de hoofdrol in de film Titanic?",
+    "question": "Wie speelde Jack Dawson in de film Titanic?",
     "answers": [
       "Leonardo DiCaprio",
       "DiCaprio"
@@ -2995,7 +2997,7 @@
     "id": "tv-26",
     "category": "TV & Reality Drama",
     "difficulty": 2,
-    "question": "Wie presenteerde het autoprogramma Top Gear?",
+    "question": "Wie presenteerde Top Gear jarenlang samen met Richard Hammond en James May?",
     "answers": [
       "Jeremy Clarkson",
       "Clarkson"
@@ -3092,7 +3094,7 @@
     "id": "tv-36",
     "category": "TV & Reality Drama",
     "difficulty": 2,
-    "question": "Wie speelt de hoofdrol in de film The Devil Wears Prada?",
+    "question": "Wie speelt Miranda Priestly in de film The Devil Wears Prada?",
     "answers": [
       "Meryl Streep",
       "Streep"
@@ -3837,7 +3839,7 @@
     "id": "int-33",
     "category": "Internetcultuur & Actualiteit",
     "difficulty": 1,
-    "question": "Hoe heet de streamingdienst voor muziek?",
+    "question": "Welke Zweedse streamingdienst voor muziek werd in 2008 gelanceerd?",
     "answers": [
       "Spotify"
     ]
@@ -3991,7 +3993,7 @@
     "id": "bnl-9",
     "category": "Bekende Nederlanders & Culthelden",
     "difficulty": 2,
-    "question": "Wie was de Nederlandse ontdekkingsreiziger die Tasmanië zijn naam gaf?",
+    "question": "Naar welke Nederlandse ontdekkingsreiziger is het eiland Tasmanië genoemd?",
     "answers": [
       "Abel Tasman",
       "Tasman"
@@ -4025,14 +4027,15 @@
     "answers": [
       "Gerard en Anton Philips",
       "De broers Philips",
-      "Gerard Philips en Anton Philips"
+      "Gerard Philips en Anton Philips",
+      "Anton en Gerard Philips"
     ]
   },
   {
     "id": "bnl-13",
     "category": "Bekende Nederlanders & Culthelden",
     "difficulty": 2,
-    "question": "Wie was de Nederlandse voetballer die drie keer de Ballon d'Or won?",
+    "question": "Wie won in 1971, 1973 en 1974 de Ballon d'Or?",
     "answers": [
       "Johan Cruijff",
       "Cruijff",
@@ -4076,7 +4079,8 @@
     "question": "Welk presentatieduo presenteerde het kinderprogramma Telekids?",
     "answers": [
       "Carlo Boszhard en Irene Moors",
-      "Carlo en Irene"
+      "Carlo en Irene",
+      "Irene Moors en Carlo Boszhard"
     ]
   },
   {
@@ -4103,7 +4107,7 @@
     "id": "bnl-20",
     "category": "Bekende Nederlanders & Culthelden",
     "difficulty": 3,
-    "question": "Welke Nederlandse natuurkundige won in 1901 de eerste Nobelprijs voor de Natuurkunde?",
+    "question": "Welke Duitse natuurkundige won in 1901 de eerste Nobelprijs voor de Natuurkunde?",
     "answers": [
       "Röntgen",
       "Wilhelm Röntgen",
@@ -4771,11 +4775,11 @@
     "id": "mem-49",
     "category": "Memes",
     "difficulty": 2,
-    "question": "Welke bekende uitspraak is van Johan Cruijff?",
+    "question": "Wie zei de beroemde woorden 'Elk nadeel heb z'n voordeel'?",
     "answers": [
-      "Elk nadeel heb z'n voordeel",
-      "Elk nadeel heeft zijn voordeel",
-      "Je gaat het pas zien als je het doorhebt"
+      "Johan Cruijff",
+      "Cruijff",
+      "Cruyff"
     ]
   },
   {

@@ -3,1187 +3,1172 @@
     "id": "ges-1",
     "category": "Geschiedenis",
     "difficulty": 1,
-    "question": "In welk jaar werd Willem van Oranje vermoord?",
+    "question": "In welk jaar begon de Tweede Wereldoorlog?",
     "answers": [
-      "1584"
+      "1939",
+      "1 september 1939"
     ]
   },
   {
     "id": "ges-2",
     "category": "Geschiedenis",
     "difficulty": 1,
-    "question": "In welk jaar eindigde de Eerste Wereldoorlog?",
+    "question": "Wie was de eerste president van de Verenigde Staten?",
     "answers": [
-      "1918",
-      "11 november 1918"
+      "George Washington",
+      "Washington"
     ]
   },
   {
     "id": "ges-3",
     "category": "Geschiedenis",
-    "difficulty": 2,
-    "question": "Wie werd in het jaar 800 in Rome tot keizer gekroond?",
+    "difficulty": 1,
+    "question": "In welk jaar werd de Berlijnse Muur neergehaald?",
     "answers": [
-      "Karel de Grote",
-      "Karel"
+      "1989",
+      "9 november 1989"
     ]
   },
   {
     "id": "ges-4",
     "category": "Geschiedenis",
-    "difficulty": 1,
-    "question": "Wie was de eerste koning van Nederland?",
+    "difficulty": 2,
+    "question": "In welk jaar viel de Sovjet-Unie uiteen?",
     "answers": [
-      "Willem I",
-      "Willem de Eerste"
+      "1991"
     ]
   },
   {
     "id": "ges-5",
     "category": "Geschiedenis",
-    "difficulty": 1,
-    "question": "Wie was de koningin van Nederland tijdens de Tweede Wereldoorlog?",
+    "difficulty": 2,
+    "question": "Wie was de laatste president van de Sovjet-Unie?",
     "answers": [
-      "Wilhelmina",
-      "Koningin Wilhelmina"
+      "Michail Gorbatsjov",
+      "Gorbatsjov"
     ]
   },
   {
     "id": "ges-6",
     "category": "Geschiedenis",
-    "difficulty": 2,
-    "question": "In welk jaar werd de VOC opgericht?",
+    "difficulty": 1,
+    "question": "In welk jaar zonk de Titanic tijdens haar eerste reis?",
     "answers": [
-      "1602"
+      "1912",
+      "15 april 1912"
     ]
   },
   {
     "id": "ges-7",
     "category": "Geschiedenis",
-    "difficulty": 2,
-    "question": "In welk jaar werd de slavernij in Nederland afgeschaft?",
+    "difficulty": 3,
+    "question": "Welke Romeinse generaal stak in 49 voor Christus de Rubicon over?",
     "answers": [
-      "1863",
-      "1 juli 1863"
+      "Julius Caesar",
+      "Caesar"
     ]
   },
   {
     "id": "ges-8",
     "category": "Geschiedenis",
     "difficulty": 2,
-    "question": "In welk jaar veroverden de watergeuzen Den Briel?",
+    "question": "Wie was de eerste keizer van het Romeinse Rijk?",
     "answers": [
-      "1572",
-      "1 april 1572"
+      "Augustus",
+      "Octavianus"
     ]
   },
   {
     "id": "ges-9",
     "category": "Geschiedenis",
-    "difficulty": 1,
-    "question": "In welk jaar begon de Eerste Wereldoorlog?",
+    "difficulty": 3,
+    "question": "In welk jaar werd Pompeï bedolven onder as van de Vesuvius?",
     "answers": [
-      "1914"
+      "79 na Christus",
+      "79 n.Chr.",
+      "79"
     ]
   },
   {
     "id": "ges-10",
     "category": "Geschiedenis",
     "difficulty": 2,
-    "question": "Welke Duitse keizer regeerde aan het begin van de Eerste Wereldoorlog?",
+    "question": "Welke Griekse filosoof werd in 399 voor Christus ter dood gebracht met een gifbeker?",
     "answers": [
-      "Wilhelm II",
-      "Keizer Wilhelm II"
+      "Socrates"
     ]
   },
   {
     "id": "ges-11",
     "category": "Geschiedenis",
     "difficulty": 3,
-    "question": "Wie vermoordde aartshertog Franz Ferdinand in Sarajevo?",
+    "question": "Welke Macedonische koning versloeg in 338 voor Christus de Griekse steden bij Chaeronea?",
     "answers": [
-      "Gavrilo Princip",
-      "Princip"
+      "Philippus II",
+      "Philippus"
     ]
   },
   {
     "id": "ges-12",
     "category": "Geschiedenis",
-    "difficulty": 2,
-    "question": "In welk jaar werd Napoleon bij Waterloo verslagen?",
+    "difficulty": 3,
+    "question": "Welke Romeinse keizer liet na de brand van 64 na Christus Rome herbouwen?",
     "answers": [
-      "1815",
-      "18 juni 1815"
+      "Nero"
     ]
   },
   {
     "id": "ges-13",
     "category": "Geschiedenis",
     "difficulty": 2,
-    "question": "Wie voerde de Britse troepen aan bij de Slag bij Waterloo?",
+    "question": "In welk jaar vond de Slag bij Hastings plaats?",
     "answers": [
-      "Wellington",
-      "Hertog van Wellington"
+      "1066"
     ]
   },
   {
     "id": "ges-14",
     "category": "Geschiedenis",
     "difficulty": 2,
-    "question": "Wie leidde de expeditie die als eerste de wereld rondvoer?",
+    "question": "Wie was de eerste Europese zeevaarder die in 1498 over zee India bereikte?",
     "answers": [
-      "Magellaan",
-      "Ferdinand Magellaan",
-      "Magellan"
+      "Vasco da Gama",
+      "Da Gama"
     ]
   },
   {
     "id": "ges-15",
     "category": "Geschiedenis",
-    "difficulty": 1,
-    "question": "In welk jaar bereikte Columbus Amerika?",
+    "difficulty": 2,
+    "question": "In welk jaar werd de Spaanse Armada verslagen?",
     "answers": [
-      "1492",
-      "12 oktober 1492"
+      "1588"
     ]
   },
   {
     "id": "ges-16",
     "category": "Geschiedenis",
-    "difficulty": 3,
-    "question": "Welke Italiaanse ontdekkingsreiziger gaf zijn naam aan het Amerikaanse continent?",
+    "difficulty": 1,
+    "question": "Wie was de Engelse koningin tijdens de Spaanse Armada?",
     "answers": [
-      "Amerigo Vespucci",
-      "Vespucci"
+      "Elizabeth I",
+      "Elizabeth de Eerste"
     ]
   },
   {
     "id": "ges-17",
     "category": "Geschiedenis",
-    "difficulty": 2,
-    "question": "Wie was de leraar van Alexander de Grote?",
+    "difficulty": 1,
+    "question": "Wie was de eerste vrouwelijke premier van het Verenigd Koninkrijk?",
     "answers": [
-      "Aristoteles",
-      "Aristotle"
+      "Margaret Thatcher",
+      "Thatcher"
     ]
   },
   {
     "id": "ges-18",
     "category": "Geschiedenis",
-    "difficulty": 3,
-    "question": "In welk jaar stierf Alexander de Grote?",
+    "difficulty": 2,
+    "question": "Welke Franse koning werd in 1793 geëxecuteerd?",
     "answers": [
-      "323 voor Christus",
-      "323 v.Chr.",
-      "323 v. Chr."
+      "Lodewijk XVI",
+      "Lodewijk de Zestiende"
     ]
   },
   {
     "id": "ges-19",
     "category": "Geschiedenis",
-    "difficulty": 3,
-    "question": "Welke Engelse koning moest in 1215 de Magna Carta ondertekenen?",
+    "difficulty": 1,
+    "question": "In welk jaar begon de Franse Revolutie?",
     "answers": [
-      "Jan zonder Land",
-      "Koning Jan"
+      "1789",
+      "14 juli 1789"
     ]
   },
   {
     "id": "ges-20",
     "category": "Geschiedenis",
-    "difficulty": 1,
-    "question": "Welke Engelse koning had zes vrouwen?",
+    "difficulty": 3,
+    "question": "Welke Franse revolutionair werd in 1793 in zijn bad vermoord?",
     "answers": [
-      "Hendrik VIII",
-      "Hendrik de Achtste"
+      "Jean-Paul Marat",
+      "Marat"
     ]
   },
   {
     "id": "ges-21",
     "category": "Geschiedenis",
-    "difficulty": 2,
-    "question": "Wie spijkerde in 1517 zijn 95 stellingen aan de deur van een kerk in Wittenberg?",
+    "difficulty": 3,
+    "question": "Wie leidde de Franse revolutionaire regering tijdens de Terreur?",
     "answers": [
-      "Maarten Luther",
-      "Luther"
+      "Robespierre",
+      "Maximilien Robespierre"
     ]
   },
   {
     "id": "ges-22",
     "category": "Geschiedenis",
     "difficulty": 2,
-    "question": "Welke Spaanse veroveraar versloeg de Azteken?",
+    "question": "Wie was de president van de Verenigde Staten tijdens de Amerikaanse Burgeroorlog?",
     "answers": [
-      "Hernán Cortés",
-      "Cortés",
-      "Cortes"
+      "Abraham Lincoln",
+      "Lincoln"
     ]
   },
   {
     "id": "ges-23",
     "category": "Geschiedenis",
-    "difficulty": 3,
-    "question": "Wat was de hoofdstad van het Azteekse rijk?",
+    "difficulty": 2,
+    "question": "In welk jaar werd de Amerikaanse president tijdens de Burgeroorlog vermoord?",
     "answers": [
-      "Tenochtitlan"
+      "1865",
+      "14 april 1865"
     ]
   },
   {
     "id": "ges-24",
     "category": "Geschiedenis",
-    "difficulty": 1,
-    "question": "Wie hield in 1963 de beroemde redevoering met de woorden 'I have a dream'?",
+    "difficulty": 2,
+    "question": "In welk jaar begon de Amerikaanse Burgeroorlog?",
     "answers": [
-      "Martin Luther King",
-      "Martin Luther King jr."
+      "1861"
     ]
   },
   {
     "id": "ges-25",
     "category": "Geschiedenis",
-    "difficulty": 3,
-    "question": "In welk jaar werd Martin Luther King vermoord?",
+    "difficulty": 2,
+    "question": "Welk land schonk in 1886 het Vrijheidsbeeld aan de Verenigde Staten?",
     "answers": [
-      "1968",
-      "4 april 1968"
+      "Frankrijk",
+      "France"
     ]
   },
   {
     "id": "ges-26",
     "category": "Geschiedenis",
-    "difficulty": 2,
-    "question": "In welk jaar werd president John F. Kennedy vermoord?",
+    "difficulty": 1,
+    "question": "In welke stad staat het Vrijheidsbeeld?",
     "answers": [
-      "1963",
-      "22 november 1963"
+      "New York",
+      "New York City"
     ]
   },
   {
     "id": "ges-27",
     "category": "Geschiedenis",
     "difficulty": 3,
-    "question": "Welke Amerikaanse president trad in 1974 af door het Watergateschandaal?",
+    "question": "Wie kroonde in 1804 Napoleon tot keizer?",
     "answers": [
-      "Richard Nixon",
-      "Nixon"
+      "Paus Pius VII",
+      "Pius VII"
     ]
   },
   {
     "id": "ges-28",
     "category": "Geschiedenis",
-    "difficulty": 1,
-    "question": "Wie was de leider van de Sovjet-Unie tijdens de Tweede Wereldoorlog?",
+    "difficulty": 2,
+    "question": "Welke natuurkundige won als eerste vrouw een Nobelprijs?",
     "answers": [
-      "Stalin",
-      "Jozef Stalin"
+      "Marie Curie",
+      "Curie"
     ]
   },
   {
     "id": "ges-29",
     "category": "Geschiedenis",
-    "difficulty": 2,
-    "question": "Welke stad was in 1942 het keerpunt van de Tweede Wereldoorlog aan het oostfront?",
+    "difficulty": 3,
+    "question": "In welk jaar kreeg Marie Curie haar eerste Nobelprijs?",
     "answers": [
-      "Stalingrad"
+      "1903"
     ]
   },
   {
     "id": "ges-30",
     "category": "Geschiedenis",
-    "difficulty": 1,
-    "question": "Op welke datum landden de geallieerden in Normandië?",
+    "difficulty": 2,
+    "question": "Wie versloeg in 1532 het Incarijk?",
     "answers": [
-      "6 juni 1944",
-      "6 juni",
-      "D-day"
+      "Francisco Pizarro",
+      "Pizarro"
     ]
   },
   {
     "id": "ges-31",
     "category": "Geschiedenis",
-    "difficulty": 2,
-    "question": "Welke Japanse keizer regeerde tijdens de Tweede Wereldoorlog?",
+    "difficulty": 3,
+    "question": "Welke stad was de hoofdstad van het Incarijk?",
     "answers": [
-      "Hirohito",
-      "Keizer Hirohito"
+      "Cuzco",
+      "Cusco"
     ]
   },
   {
     "id": "ges-32",
     "category": "Geschiedenis",
     "difficulty": 1,
-    "question": "Wie was de Britse premier tijdens de Tweede Wereldoorlog?",
+    "question": "Wie schreef het dagboek 'Het Achterhuis'?",
     "answers": [
-      "Winston Churchill",
-      "Churchill"
+      "Anne Frank"
     ]
   },
   {
     "id": "ges-33",
     "category": "Geschiedenis",
-    "difficulty": 1,
-    "question": "Wie schreef samen met Friedrich Engels het Communistisch Manifest?",
+    "difficulty": 2,
+    "question": "Wie leidde de Nederlandse vloot tijdens de Tocht naar Chatham in 1667?",
     "answers": [
-      "Karl Marx",
-      "Marx"
+      "Michiel de Ruyter",
+      "De Ruyter"
     ]
   },
   {
     "id": "ges-34",
     "category": "Geschiedenis",
-    "difficulty": 1,
-    "question": "In welk land vond de Oktoberrevolutie van 1917 plaats?",
+    "difficulty": 2,
+    "question": "Welke Britse admiraal sneuvelde in 1805 bij Trafalgar?",
     "answers": [
-      "Rusland",
-      "Russische Rijk"
+      "Horatio Nelson",
+      "Nelson"
     ]
   },
   {
     "id": "ges-35",
     "category": "Geschiedenis",
-    "difficulty": 1,
-    "question": "Wie was de leider van de bolsjewieken tijdens de Russische Revolutie?",
+    "difficulty": 2,
+    "question": "Wie was de eerste kanselier van het Duitse Keizerrijk?",
     "answers": [
-      "Lenin",
-      "Vladimir Lenin"
+      "Otto von Bismarck",
+      "Bismarck"
     ]
   },
   {
     "id": "ges-36",
     "category": "Geschiedenis",
-    "difficulty": 3,
-    "question": "In welk jaar viel het West-Romeinse Rijk?",
+    "difficulty": 2,
+    "question": "Welke Italiaanse vrijheidsstrijder veroverde in 1860 Sicilië?",
     "answers": [
-      "476"
+      "Giuseppe Garibaldi",
+      "Garibaldi"
     ]
   },
   {
     "id": "ges-37",
     "category": "Geschiedenis",
     "difficulty": 1,
-    "question": "In welk jaar wierp de VS een atoombom op Hiroshima?",
+    "question": "In welk jaar eindigde de Tweede Wereldoorlog in Europa?",
     "answers": [
-      "1945"
+      "1945",
+      "8 mei 1945"
     ]
   },
   {
     "id": "ges-38",
     "category": "Geschiedenis",
-    "difficulty": 1,
-    "question": "In welk jaar werd de Amerikaanse Onafhankelijkheidsverklaring ondertekend?",
+    "difficulty": 3,
+    "question": "In welk jaar werd India onafhankelijk van het Verenigd Koninkrijk?",
     "answers": [
-      "1776",
-      "4 juli 1776"
+      "1947",
+      "15 augustus 1947"
     ]
   },
   {
     "id": "ges-39",
     "category": "Geschiedenis",
-    "difficulty": 2,
-    "question": "Wie schreef het grootste deel van de Amerikaanse Onafhankelijkheidsverklaring?",
+    "difficulty": 1,
+    "question": "Wie was de eerste president van Zuid-Afrika na de apartheid?",
     "answers": [
-      "Thomas Jefferson",
-      "Jefferson"
+      "Nelson Mandela",
+      "Mandela"
     ]
   },
   {
     "id": "ges-40",
     "category": "Geschiedenis",
-    "difficulty": 3,
-    "question": "Wie was de eerste minister-president van Nederland?",
+    "difficulty": 1,
+    "question": "Wie leidde de geweldloze onafhankelijkheidsbeweging van India?",
     "answers": [
-      "Schimmelpenninck",
-      "Gerrit Schimmelpenninck"
+      "Mahatma Gandhi",
+      "Gandhi"
     ]
   },
   {
     "id": "muz-1",
     "category": "Muziek",
-    "difficulty": 2,
-    "question": "Wie componeerde de opera Tosca?",
+    "difficulty": 1,
+    "question": "Hoeveel snaren heeft een klassieke gitaar?",
     "answers": [
-      "Puccini",
-      "Giacomo Puccini"
+      "6",
+      "zes"
     ]
   },
   {
     "id": "muz-2",
     "category": "Muziek",
-    "difficulty": 2,
-    "question": "Wie componeerde De Vier Jaargetijden?",
+    "difficulty": 1,
+    "question": "Uit hoeveel lijnen bestaat een notenbalk?",
     "answers": [
-      "Vivaldi",
-      "Antonio Vivaldi"
+      "5",
+      "vijf"
     ]
   },
   {
     "id": "muz-3",
     "category": "Muziek",
     "difficulty": 1,
-    "question": "Hoeveel snaren heeft een viool?",
+    "question": "Welk instrument bespeelt een pianist?",
+    "answers": [
+      "Piano",
+      "Vleugel"
+    ]
+  },
+  {
+    "id": "muz-4",
+    "category": "Muziek",
+    "difficulty": 1,
+    "question": "Hoeveel muzikanten zitten er in een kwartet?",
     "answers": [
       "4",
       "vier"
     ]
   },
   {
-    "id": "muz-4",
-    "category": "Muziek",
-    "difficulty": 2,
-    "question": "Welk instrument bespeelt de bekende cellist Yo-Yo Ma?",
-    "answers": [
-      "Cello",
-      "Violoncello"
-    ]
-  },
-  {
     "id": "muz-5",
     "category": "Muziek",
-    "difficulty": 3,
-    "question": "Wie componeerde de opera Der Ring des Nibelungen?",
+    "difficulty": 1,
+    "question": "Hoeveel muzikanten zitten er in een kwintet?",
     "answers": [
-      "Wagner",
-      "Richard Wagner"
+      "5",
+      "vijf"
     ]
   },
   {
     "id": "muz-6",
     "category": "Muziek",
-    "difficulty": 2,
-    "question": "Wie componeerde de opera Don Giovanni?",
+    "difficulty": 1,
+    "question": "Welke noot volgt direct op de C in de toonladder?",
     "answers": [
-      "Mozart",
-      "Wolfgang Amadeus Mozart"
+      "D"
     ]
   },
   {
     "id": "muz-7",
     "category": "Muziek",
-    "difficulty": 3,
-    "question": "Wie componeerde Peter en de Wolf?",
+    "difficulty": 1,
+    "question": "Hoeveel tellen duurt een hele noot in een vierkwartsmaat?",
     "answers": [
-      "Prokofjev",
-      "Sergej Prokofjev",
-      "Prokofiev"
+      "4",
+      "vier"
     ]
   },
   {
     "id": "muz-8",
     "category": "Muziek",
-    "difficulty": 2,
-    "question": "Wie componeerde Peer Gynt?",
+    "difficulty": 1,
+    "question": "Wie zong Jailhouse Rock?",
     "answers": [
-      "Grieg",
-      "Edvard Grieg"
+      "Elvis Presley",
+      "Elvis"
     ]
   },
   {
     "id": "muz-9",
     "category": "Muziek",
-    "difficulty": 3,
-    "question": "Wie componeerde de Messiah?",
+    "difficulty": 1,
+    "question": "Welke band zong Hey Jude?",
     "answers": [
-      "Handel",
-      "Georg Friedrich Händel",
-      "Händel"
+      "The Beatles",
+      "Beatles"
     ]
   },
   {
     "id": "muz-10",
     "category": "Muziek",
-    "difficulty": 2,
-    "question": "Uit welk land kwam de componist Frédéric Chopin?",
+    "difficulty": 1,
+    "question": "Welke band zong Dancing Queen?",
     "answers": [
-      "Polen",
-      "Poland"
+      "ABBA"
     ]
   },
   {
     "id": "muz-11",
     "category": "Muziek",
-    "difficulty": 3,
-    "question": "Wie componeerde de Hongaarse Dansen?",
+    "difficulty": 1,
+    "question": "Welk land is de bakermat van de tango?",
     "answers": [
-      "Brahms",
-      "Johannes Brahms"
+      "Argentinië",
+      "Argentinie"
     ]
   },
   {
     "id": "muz-12",
     "category": "Muziek",
     "difficulty": 1,
-    "question": "Hoeveel toetsen heeft een standaardpiano?",
+    "question": "Wie zong Purple Haze?",
     "answers": [
-      "88",
-      "achtentachtig"
+      "Jimi Hendrix",
+      "Hendrix"
     ]
   },
   {
     "id": "muz-13",
     "category": "Muziek",
-    "difficulty": 1,
-    "question": "Wie wordt de koning van de popmuziek genoemd?",
+    "difficulty": 2,
+    "question": "Wie componeerde de opera Carmen?",
     "answers": [
-      "Michael Jackson",
-      "Jackson"
+      "Georges Bizet",
+      "Bizet"
     ]
   },
   {
     "id": "muz-14",
     "category": "Muziek",
-    "difficulty": 1,
-    "question": "Wie zong het nummer What a Wonderful World?",
+    "difficulty": 2,
+    "question": "Wie componeerde de opera La Traviata?",
     "answers": [
-      "Louis Armstrong",
-      "Armstrong"
+      "Giuseppe Verdi",
+      "Verdi"
     ]
   },
   {
     "id": "muz-15",
     "category": "Muziek",
-    "difficulty": 1,
-    "question": "Wie zong My Way?",
+    "difficulty": 2,
+    "question": "Wie componeerde het ballet De Notenkraker?",
     "answers": [
-      "Frank Sinatra",
-      "Sinatra"
+      "Tsjaikovski",
+      "Pjotr Tsjaikovski",
+      "Tchaikovsky"
     ]
   },
   {
     "id": "muz-16",
     "category": "Muziek",
     "difficulty": 2,
-    "question": "Wie zong Respect?",
+    "question": "Wie componeerde de Negende Symfonie met de 'Ode an die Freude'?",
     "answers": [
-      "Aretha Franklin",
-      "Aretha"
+      "Beethoven",
+      "Ludwig van Beethoven"
     ]
   },
   {
     "id": "muz-17",
     "category": "Muziek",
     "difficulty": 2,
-    "question": "Wie zong Hallelujah uit 1984?",
+    "question": "Wie componeerde de Brandenburgse Concerten?",
     "answers": [
-      "Leonard Cohen",
-      "Cohen"
+      "Bach",
+      "Johann Sebastian Bach"
     ]
   },
   {
     "id": "muz-18",
     "category": "Muziek",
-    "difficulty": 1,
-    "question": "Wie zong Purple Rain?",
+    "difficulty": 2,
+    "question": "Wie componeerde Rhapsody in Blue?",
     "answers": [
-      "Prince"
+      "George Gershwin",
+      "Gershwin"
     ]
   },
   {
     "id": "muz-19",
     "category": "Muziek",
     "difficulty": 2,
-    "question": "Wie was de zanger van de band The Doors?",
+    "question": "In welke stad werd Mozart geboren?",
     "answers": [
-      "Jim Morrison",
-      "Morrison"
+      "Salzburg"
     ]
   },
   {
     "id": "muz-20",
     "category": "Muziek",
-    "difficulty": 1,
-    "question": "Uit welke stad komt de band The Beatles?",
+    "difficulty": 2,
+    "question": "Welke Italiaanse muziekterm betekent snel en vrolijk?",
     "answers": [
-      "Liverpool"
+      "Allegro"
     ]
   },
   {
     "id": "muz-21",
     "category": "Muziek",
     "difficulty": 2,
-    "question": "Wie was de drummer van The Beatles?",
+    "question": "Wat betekent het Italiaanse muziekwoord forte?",
     "answers": [
-      "Ringo Starr",
-      "Starr"
+      "Hard",
+      "Luid"
     ]
   },
   {
     "id": "muz-22",
     "category": "Muziek",
     "difficulty": 2,
-    "question": "Welke band bracht Stairway to Heaven uit?",
+    "question": "Hoeveel halve tonen zitten er in een octaaf?",
     "answers": [
-      "Led Zeppelin"
+      "12",
+      "twaalf"
     ]
   },
   {
     "id": "muz-23",
     "category": "Muziek",
     "difficulty": 3,
-    "question": "Wie was de zanger van Led Zeppelin?",
+    "question": "Welk instrument bespeelt Itzhak Perlman?",
     "answers": [
-      "Robert Plant",
-      "Plant"
+      "Viool"
     ]
   },
   {
     "id": "muz-24",
     "category": "Muziek",
     "difficulty": 3,
-    "question": "Welke band bracht in 1973 het album The Dark Side of the Moon uit?",
+    "question": "Welk instrument bespeelt James Galway?",
     "answers": [
-      "Pink Floyd"
+      "Dwarsfluit",
+      "Fluit"
     ]
   },
   {
     "id": "muz-25",
     "category": "Muziek",
-    "difficulty": 2,
-    "question": "Welke band staat bekend om het nummer Sultans of Swing?",
+    "difficulty": 3,
+    "question": "Welk instrument is de kleinste van de fluitfamilie?",
     "answers": [
-      "Dire Straits"
+      "Piccolo"
     ]
   },
   {
     "id": "muz-26",
     "category": "Muziek",
     "difficulty": 2,
-    "question": "Welke band zong Hotel California?",
+    "question": "Wie componeerde de muziek voor The Lord of the Rings?",
     "answers": [
-      "Eagles",
-      "The Eagles"
+      "Howard Shore",
+      "Shore"
     ]
   },
   {
     "id": "muz-27",
     "category": "Muziek",
     "difficulty": 2,
-    "question": "Wie componeerde de Bolero?",
+    "question": "Wie maakte de soundtrack van de rampenfilm Titanic?",
     "answers": [
-      "Ravel",
-      "Maurice Ravel"
+      "James Horner",
+      "Horner"
     ]
   },
   {
     "id": "muz-28",
     "category": "Muziek",
-    "difficulty": 3,
-    "question": "Wie componeerde Clair de Lune?",
+    "difficulty": 2,
+    "question": "Wie componeerde de muziek voor de film The Good, the Bad and the Ugly?",
     "answers": [
-      "Debussy",
-      "Claude Debussy"
+      "Ennio Morricone",
+      "Morricone"
     ]
   },
   {
     "id": "muz-29",
     "category": "Muziek",
-    "difficulty": 3,
-    "question": "Wie componeerde de opera De Barbier van Sevilla?",
+    "difficulty": 2,
+    "question": "Wie zong Johnny B. Goode?",
     "answers": [
-      "Rossini",
-      "Gioachino Rossini"
+      "Chuck Berry",
+      "Berry"
     ]
   },
   {
     "id": "muz-30",
     "category": "Muziek",
     "difficulty": 2,
-    "question": "Welke muziekstroming ontstond in New Orleans?",
+    "question": "Wie zong What'd I Say?",
     "answers": [
-      "Jazz",
-      "Jazzmuziek"
+      "Ray Charles"
     ]
   },
   {
     "id": "muz-31",
     "category": "Muziek",
-    "difficulty": 3,
-    "question": "Wie was de ragtimepianist van The Entertainer?",
+    "difficulty": 2,
+    "question": "Welke band zong Smoke on the Water?",
     "answers": [
-      "Scott Joplin",
-      "Joplin"
+      "Deep Purple"
     ]
   },
   {
     "id": "muz-32",
     "category": "Muziek",
     "difficulty": 2,
-    "question": "Welke muziekterm betekent 'zacht'?",
+    "question": "Welke band zong Dream On?",
     "answers": [
-      "Piano"
+      "Aerosmith"
     ]
   },
   {
     "id": "muz-33",
     "category": "Muziek",
-    "difficulty": 3,
-    "question": "Welk teken verhoogt een noot met een halve toon?",
+    "difficulty": 2,
+    "question": "Wie zong Take Me Home, Country Roads?",
     "answers": [
-      "Kruis"
+      "John Denver",
+      "Denver"
     ]
   },
   {
     "id": "muz-34",
     "category": "Muziek",
-    "difficulty": 2,
-    "question": "Wat is de maatsoort van een wals?",
+    "difficulty": 3,
+    "question": "Wie componeerde de Onvoltooide Symfonie?",
     "answers": [
-      "3/4",
-      "driekwartsmaat",
-      "drie-kwartsmaat"
+      "Franz Schubert",
+      "Schubert"
     ]
   },
   {
     "id": "muz-35",
     "category": "Muziek",
-    "difficulty": 1,
-    "question": "Tot welke instrumentfamilie hoort de trompet?",
+    "difficulty": 3,
+    "question": "Wie componeerde de Symphonie fantastique?",
     "answers": [
-      "Koperblazers",
-      "Koper"
+      "Hector Berlioz",
+      "Berlioz"
     ]
   },
   {
     "id": "muz-36",
     "category": "Muziek",
-    "difficulty": 2,
-    "question": "Welk koperinstrument heeft een uitschuifbare buis?",
+    "difficulty": 3,
+    "question": "Wie componeerde de bruiloftsmars uit Een Midzomernachtsdroom?",
     "answers": [
-      "Trombone",
-      "Schuiftrombone"
+      "Felix Mendelssohn",
+      "Mendelssohn"
     ]
   },
   {
     "id": "muz-37",
     "category": "Muziek",
-    "difficulty": 2,
-    "question": "Wie schreef de filmmuziek voor Star Wars?",
+    "difficulty": 3,
+    "question": "In welk jaar stierf Mozart?",
     "answers": [
-      "John Williams",
-      "Williams"
+      "1791"
     ]
   },
   {
     "id": "muz-38",
     "category": "Muziek",
-    "difficulty": 2,
-    "question": "Wie componeerde de muziek voor de film Inception?",
+    "difficulty": 3,
+    "question": "In welke stad werkte Bach jarenlang als cantor?",
     "answers": [
-      "Hans Zimmer",
-      "Zimmer"
+      "Leipzig"
     ]
   },
   {
     "id": "muz-39",
     "category": "Muziek",
     "difficulty": 3,
-    "question": "Wie was de zangeres van The Cranberries?",
+    "question": "Wie componeerde de opera Dido and Aeneas?",
     "answers": [
-      "Dolores O'Riordan",
-      "Dolores"
+      "Henry Purcell",
+      "Purcell"
     ]
   },
   {
     "id": "muz-40",
     "category": "Muziek",
-    "difficulty": 2,
-    "question": "Uit welk land komt de zangeres Björk?",
+    "difficulty": 3,
+    "question": "Wie componeerde de opera Salome?",
     "answers": [
-      "IJsland",
-      "Iceland"
+      "Richard Strauss"
     ]
   },
   {
     "id": "geo-1",
     "category": "Geografie",
     "difficulty": 1,
-    "question": "Wat is de hoofdstad van Noorwegen?",
+    "question": "Wat is de hoofdstad van Italië?",
     "answers": [
-      "Oslo"
+      "Rome",
+      "Roma"
     ]
   },
   {
     "id": "geo-2",
     "category": "Geografie",
     "difficulty": 1,
-    "question": "Wat is de hoofdstad van Zweden?",
+    "question": "Wat is de hoofdstad van Spanje?",
     "answers": [
-      "Stockholm"
+      "Madrid"
     ]
   },
   {
     "id": "geo-3",
     "category": "Geografie",
-    "difficulty": 2,
-    "question": "Wat is de hoofdstad van IJsland?",
+    "difficulty": 1,
+    "question": "Wat is de hoofdstad van Portugal?",
     "answers": [
-      "Reykjavik",
-      "Reykjavík"
+      "Lissabon",
+      "Lisbon"
     ]
   },
   {
     "id": "geo-4",
     "category": "Geografie",
-    "difficulty": 3,
-    "question": "Wat is de hoofdstad van Marokko?",
+    "difficulty": 1,
+    "question": "Wat is de hoofdstad van Griekenland?",
     "answers": [
-      "Rabat"
+      "Athene",
+      "Athens"
     ]
   },
   {
     "id": "geo-5",
     "category": "Geografie",
     "difficulty": 1,
-    "question": "Wat is de hoofdstad van Egypte?",
+    "question": "Wat is de hoofdstad van Oostenrijk?",
     "answers": [
-      "Caïro",
-      "Cairo"
+      "Wenen",
+      "Wien"
     ]
   },
   {
     "id": "geo-6",
     "category": "Geografie",
-    "difficulty": 2,
-    "question": "Wat is de hoofdstad van Turkije?",
+    "difficulty": 1,
+    "question": "Wat is de hoofdstad van Denemarken?",
     "answers": [
-      "Ankara"
+      "Kopenhagen",
+      "Copenhagen"
     ]
   },
   {
     "id": "geo-7",
     "category": "Geografie",
-    "difficulty": 3,
-    "question": "Wat is de hoofdstad van Brazilië?",
+    "difficulty": 1,
+    "question": "Wat is de hoofdstad van Ierland?",
     "answers": [
-      "Brasilia",
-      "Brasília"
+      "Dublin"
     ]
   },
   {
     "id": "geo-8",
     "category": "Geografie",
-    "difficulty": 2,
-    "question": "Wat is de hoofdstad van India?",
+    "difficulty": 1,
+    "question": "Wat is de hoofdstad van het Verenigd Koninkrijk?",
     "answers": [
-      "New Delhi",
-      "Delhi"
+      "Londen",
+      "London"
     ]
   },
   {
     "id": "geo-9",
     "category": "Geografie",
-    "difficulty": 2,
-    "question": "Wat is de hoofdstad van Zuid-Korea?",
+    "difficulty": 1,
+    "question": "Wat is de hoofdstad van Frankrijk?",
     "answers": [
-      "Seoul"
+      "Parijs",
+      "Paris"
     ]
   },
   {
     "id": "geo-10",
     "category": "Geografie",
     "difficulty": 1,
-    "question": "Wat is de hoofdstad van Japan?",
+    "question": "Welke rivier stroomt door Caïro?",
     "answers": [
-      "Tokio",
-      "Tokyo"
+      "Nijl",
+      "Nile"
     ]
   },
   {
     "id": "geo-11",
     "category": "Geografie",
-    "difficulty": 3,
-    "question": "Wat is de hoofdstad van Vietnam?",
+    "difficulty": 1,
+    "question": "Welk continent is het grootste ter wereld?",
     "answers": [
-      "Hanoi"
+      "Azië",
+      "Azie"
     ]
   },
   {
     "id": "geo-12",
     "category": "Geografie",
-    "difficulty": 3,
-    "question": "Wat is de hoofdstad van Slovenië?",
+    "difficulty": 1,
+    "question": "Welke taal wordt in Brazilië gesproken?",
     "answers": [
-      "Ljubljana"
+      "Portugees",
+      "Portuguese"
     ]
   },
   {
     "id": "geo-13",
     "category": "Geografie",
-    "difficulty": 1,
-    "question": "Wat is de hoofdstad van Duitsland?",
+    "difficulty": 2,
+    "question": "Wat is de hoofdstad van Zwitserland?",
     "answers": [
-      "Berlijn",
-      "Berlin"
+      "Bern",
+      "Berne"
     ]
   },
   {
     "id": "geo-14",
     "category": "Geografie",
-    "difficulty": 1,
-    "question": "Wat is de hoofdstad van België?",
+    "difficulty": 2,
+    "question": "Wat is de hoofdstad van Finland?",
     "answers": [
-      "Brussel",
-      "Brussels"
+      "Helsinki"
     ]
   },
   {
     "id": "geo-15",
     "category": "Geografie",
-    "difficulty": 1,
-    "question": "Wat is de hoofdstad van de Verenigde Staten?",
+    "difficulty": 2,
+    "question": "Wat is de hoofdstad van Polen?",
     "answers": [
-      "Washington D.C.",
-      "Washington"
+      "Warschau",
+      "Warsaw"
     ]
   },
   {
     "id": "geo-16",
     "category": "Geografie",
-    "difficulty": 1,
-    "question": "Wat is de hoofdstad van Friesland?",
+    "difficulty": 2,
+    "question": "Wat is de hoofdstad van Tsjechië?",
     "answers": [
-      "Leeuwarden"
+      "Praag",
+      "Prague"
     ]
   },
   {
     "id": "geo-17",
     "category": "Geografie",
     "difficulty": 2,
-    "question": "Wat is de hoofdstad van Zeeland?",
+    "question": "Wat is de hoofdstad van Hongarije?",
     "answers": [
-      "Middelburg"
+      "Boedapest",
+      "Budapest"
     ]
   },
   {
     "id": "geo-18",
     "category": "Geografie",
-    "difficulty": 1,
-    "question": "Welke rivier stroomt door Londen?",
+    "difficulty": 2,
+    "question": "Wat is de hoofdstad van Kroatië?",
     "answers": [
-      "Theems",
-      "Thames"
+      "Zagreb"
     ]
   },
   {
     "id": "geo-19",
     "category": "Geografie",
     "difficulty": 2,
-    "question": "Welke rivier stroomt door Rome?",
+    "question": "Wat is de hoofdstad van Servië?",
     "answers": [
-      "Tiber",
-      "Tevere"
+      "Belgrado",
+      "Belgrade"
     ]
   },
   {
     "id": "geo-20",
     "category": "Geografie",
-    "difficulty": 1,
-    "question": "Welke rivier stroomt door Amsterdam?",
+    "difficulty": 2,
+    "question": "Wat is de hoofdstad van Canada?",
     "answers": [
-      "Amstel"
+      "Ottawa"
     ]
   },
   {
     "id": "geo-21",
     "category": "Geografie",
-    "difficulty": 1,
-    "question": "Welke rivier stroomt door Maastricht?",
+    "difficulty": 2,
+    "question": "Wat is de hoofdstad van Mexico?",
     "answers": [
-      "Maas",
-      "Meuse"
+      "Mexico-Stad",
+      "Mexico City"
     ]
   },
   {
     "id": "geo-22",
     "category": "Geografie",
-    "difficulty": 3,
-    "question": "Welke rivier stroomt door Hamburg?",
+    "difficulty": 2,
+    "question": "Wat is de hoofdstad van Argentinië?",
     "answers": [
-      "Elbe"
+      "Buenos Aires"
     ]
   },
   {
     "id": "geo-23",
     "category": "Geografie",
     "difficulty": 2,
-    "question": "Welke oceaan is de grootste ter wereld?",
+    "question": "Wat is de hoofdstad van Peru?",
     "answers": [
-      "Stille Oceaan",
-      "Pacific",
-      "Grote Oceaan"
+      "Lima"
     ]
   },
   {
     "id": "geo-24",
     "category": "Geografie",
     "difficulty": 2,
-    "question": "Welke oceaan ligt tussen Afrika en Australië?",
+    "question": "Wat is de hoofdstad van Australië?",
     "answers": [
-      "Indische Oceaan",
-      "Indian Ocean"
+      "Canberra"
     ]
   },
   {
     "id": "geo-25",
     "category": "Geografie",
     "difficulty": 2,
-    "question": "Welke zee ligt tussen Engeland en Noorwegen?",
+    "question": "Wat is de hoofdstad van Thailand?",
     "answers": [
-      "Noordzee",
-      "North Sea"
+      "Bangkok"
     ]
   },
   {
     "id": "geo-26",
     "category": "Geografie",
-    "difficulty": 3,
-    "question": "Welke zee ligt tussen Zweden en Finland?",
+    "difficulty": 2,
+    "question": "Wat is de hoofdstad van Indonesië?",
     "answers": [
-      "Oostzee",
-      "Baltic"
+      "Jakarta"
     ]
   },
   {
     "id": "geo-27",
     "category": "Geografie",
     "difficulty": 2,
-    "question": "Welke zee ligt tussen Afrika en het Arabisch Schiereiland?",
+    "question": "Wat is de hoofdstad van Iran?",
     "answers": [
-      "Rode Zee",
-      "Red Sea"
+      "Teheran",
+      "Tehran"
     ]
   },
   {
     "id": "geo-28",
     "category": "Geografie",
-    "difficulty": 1,
-    "question": "In welk land ligt de stad Istanbul?",
+    "difficulty": 2,
+    "question": "Wat is de hoofdstad van Noord-Holland?",
     "answers": [
-      "Turkije",
-      "Turkey"
+      "Haarlem"
     ]
   },
   {
     "id": "geo-29",
     "category": "Geografie",
-    "difficulty": 1,
-    "question": "In welk land ligt Machu Picchu?",
+    "difficulty": 2,
+    "question": "Wat is de hoofdstad van Gelderland?",
     "answers": [
-      "Peru"
+      "Arnhem"
     ]
   },
   {
     "id": "geo-30",
     "category": "Geografie",
-    "difficulty": 1,
-    "question": "In welk land staat de Taj Mahal?",
+    "difficulty": 2,
+    "question": "Welke rivier stroomt door Wenen?",
     "answers": [
-      "India"
+      "Donau",
+      "Danube"
     ]
   },
   {
     "id": "geo-31",
     "category": "Geografie",
     "difficulty": 3,
-    "question": "In welk land ligt Petra?",
+    "question": "Wat is de hoofdstad van Roemenië?",
     "answers": [
-      "Jordanië",
-      "Jordan"
+      "Boekarest",
+      "Bucharest"
     ]
   },
   {
     "id": "geo-32",
     "category": "Geografie",
-    "difficulty": 1,
-    "question": "In welk land ligt de Grand Canyon?",
+    "difficulty": 3,
+    "question": "Wat is de hoofdstad van Bulgarije?",
     "answers": [
-      "Verenigde Staten",
-      "VS",
-      "USA"
+      "Sofia"
     ]
   },
   {
     "id": "geo-33",
     "category": "Geografie",
     "difficulty": 3,
-    "question": "In welk land ligt Angkor Wat?",
+    "question": "Welke stad is de hoofdstad van Nieuw-Zeeland?",
     "answers": [
-      "Cambodja",
-      "Cambodia"
+      "Wellington"
     ]
   },
   {
     "id": "geo-34",
     "category": "Geografie",
-    "difficulty": 2,
-    "question": "Welk eiland ligt ten zuiden van Italië?",
+    "difficulty": 3,
+    "question": "Wat is de hoofdstad van Kenia?",
     "answers": [
-      "Sicilië",
-      "Sicily"
+      "Nairobi"
     ]
   },
   {
     "id": "geo-35",
     "category": "Geografie",
-    "difficulty": 1,
-    "question": "Welk land heeft de vorm van een laars?",
+    "difficulty": 3,
+    "question": "Wat is de hoofdstad van Flevoland?",
     "answers": [
-      "Italië",
-      "Italy"
+      "Lelystad"
     ]
   },
   {
     "id": "geo-36",
     "category": "Geografie",
-    "difficulty": 2,
-    "question": "Welk land wordt het land van de rijzende zon genoemd?",
+    "difficulty": 3,
+    "question": "Welke rivier stroomt door Praag?",
     "answers": [
-      "Japan"
+      "Moldau",
+      "Vltava"
     ]
   },
   {
     "id": "geo-37",
     "category": "Geografie",
-    "difficulty": 1,
-    "question": "Wat is de grootste hete woestijn ter wereld?",
+    "difficulty": 3,
+    "question": "Wat is de hoogste berg van Zuid-Amerika?",
     "answers": [
-      "Sahara"
+      "Aconcagua"
     ]
   },
   {
     "id": "geo-38",
     "category": "Geografie",
     "difficulty": 3,
-    "question": "Wat is de hoogste berg ter wereld?",
+    "question": "Welke berg in Alaska is de hoogste van Noord-Amerika?",
     "answers": [
-      "Mount Everest",
-      "Everest"
+      "Denali",
+      "McKinley"
     ]
   },
   {
     "id": "geo-39",
     "category": "Geografie",
-    "difficulty": 2,
-    "question": "Wat is de hoogste waterval ter wereld?",
+    "difficulty": 3,
+    "question": "Wat is het kleinste land ter wereld?",
     "answers": [
-      "Angel Falls",
-      "Salto Ángel"
+      "Vaticaanstad",
+      "Vatican City"
     ]
   },
   {
     "id": "geo-40",
     "category": "Geografie",
     "difficulty": 3,
-    "question": "Wat is het grootste meer van Afrika?",
+    "question": "Welk land is het grootste van Afrika?",
     "answers": [
-      "Victoriameer",
-      "Lake Victoria"
+      "Algerije",
+      "Algeria"
     ]
   },
   {
     "id": "kun-1",
     "category": "Kunst",
     "difficulty": 1,
-    "question": "Wie schilderde Het Laatste Avondmaal?",
+    "question": "Wie schilderde de Mona Lisa?",
     "answers": [
       "Leonardo da Vinci",
       "Da Vinci"
@@ -1193,3700 +1178,3672 @@
     "id": "kun-2",
     "category": "Kunst",
     "difficulty": 1,
-    "question": "Wie beschilderde het plafond van de Sixtijnse Kapel?",
-    "answers": [
-      "Michelangelo"
-    ]
-  },
-  {
-    "id": "kun-3",
-    "category": "Kunst",
-    "difficulty": 2,
-    "question": "Wie schilderde het doek Guernica?",
-    "answers": [
-      "Picasso",
-      "Pablo Picasso"
-    ]
-  },
-  {
-    "id": "kun-4",
-    "category": "Kunst",
-    "difficulty": 2,
-    "question": "Wie schilderde De Geboorte van Venus?",
-    "answers": [
-      "Botticelli",
-      "Sandro Botticelli"
-    ]
-  },
-  {
-    "id": "kun-5",
-    "category": "Kunst",
-    "difficulty": 1,
-    "question": "Wie schilderde Het Meisje met de Parel?",
-    "answers": [
-      "Vermeer",
-      "Johannes Vermeer"
-    ]
-  },
-  {
-    "id": "kun-6",
-    "category": "Kunst",
-    "difficulty": 3,
-    "question": "Wie schilderde De Tuin der Lusten?",
-    "answers": [
-      "Jeroen Bosch",
-      "Hieronymus Bosch",
-      "Bosch"
-    ]
-  },
-  {
-    "id": "kun-7",
-    "category": "Kunst",
-    "difficulty": 3,
-    "question": "Wie schilderde De Toren van Babel?",
-    "answers": [
-      "Bruegel",
-      "Pieter Bruegel de Oude"
-    ]
-  },
-  {
-    "id": "kun-8",
-    "category": "Kunst",
-    "difficulty": 3,
-    "question": "Wie schilderde De Anatomische Les van Dr. Nicolaes Tulp?",
+    "question": "Wie schilderde De Nachtwacht?",
     "answers": [
       "Rembrandt",
       "Rembrandt van Rijn"
     ]
   },
   {
+    "id": "kun-3",
+    "category": "Kunst",
+    "difficulty": 1,
+    "question": "Wie schilderde Sterrennacht?",
+    "answers": [
+      "Vincent van Gogh",
+      "Van Gogh"
+    ]
+  },
+  {
+    "id": "kun-4",
+    "category": "Kunst",
+    "difficulty": 1,
+    "question": "Wie beeldhouwde het standbeeld van David in Florence?",
+    "answers": [
+      "Michelangelo",
+      "Michelangelo Buonarroti"
+    ]
+  },
+  {
+    "id": "kun-5",
+    "category": "Kunst",
+    "difficulty": 1,
+    "question": "Wie ontwierp de Sagrada Família in Barcelona?",
+    "answers": [
+      "Antoni Gaudí",
+      "Gaudi"
+    ]
+  },
+  {
+    "id": "kun-6",
+    "category": "Kunst",
+    "difficulty": 1,
+    "question": "Wie schreef de roman 1984?",
+    "answers": [
+      "George Orwell",
+      "Orwell"
+    ]
+  },
+  {
+    "id": "kun-7",
+    "category": "Kunst",
+    "difficulty": 1,
+    "question": "Wie schreef The Lord of the Rings?",
+    "answers": [
+      "J.R.R. Tolkien",
+      "Tolkien"
+    ]
+  },
+  {
+    "id": "kun-8",
+    "category": "Kunst",
+    "difficulty": 1,
+    "question": "Wie schreef De Kleine Prins?",
+    "answers": [
+      "Antoine de Saint-Exupéry",
+      "Saint-Exupéry"
+    ]
+  },
+  {
     "id": "kun-9",
     "category": "Kunst",
-    "difficulty": 3,
-    "question": "Wie ontwierp het Rijksmuseum in Amsterdam?",
+    "difficulty": 1,
+    "question": "Wie schreef Alice in Wonderland?",
     "answers": [
-      "Pierre Cuypers",
-      "Cuypers"
+      "Lewis Carroll",
+      "Carroll"
     ]
   },
   {
     "id": "kun-10",
     "category": "Kunst",
-    "difficulty": 3,
-    "question": "Welke architect ontwierp het Sydney Opera House?",
+    "difficulty": 1,
+    "question": "Wie schreef Dracula?",
     "answers": [
-      "Jørn Utzon",
-      "Utzon"
+      "Bram Stoker",
+      "Stoker"
     ]
   },
   {
     "id": "kun-11",
     "category": "Kunst",
-    "difficulty": 3,
-    "question": "Welke Italiaanse architect ontwierp samen met Richard Rogers het Centre Pompidou?",
+    "difficulty": 1,
+    "question": "Wie schreef De Drie Musketiers?",
     "answers": [
-      "Renzo Piano",
-      "Piano"
+      "Alexandre Dumas",
+      "Dumas"
     ]
   },
   {
     "id": "kun-12",
     "category": "Kunst",
-    "difficulty": 2,
-    "question": "Welke architect ontwierp het Guggenheim Museum in New York?",
+    "difficulty": 1,
+    "question": "Wie ontwierp de Eiffeltoren?",
     "answers": [
-      "Frank Lloyd Wright",
-      "Wright"
+      "Gustave Eiffel",
+      "Eiffel"
     ]
   },
   {
     "id": "kun-13",
     "category": "Kunst",
     "difficulty": 2,
-    "question": "Bij welke kunststroming hoort Andy Warhol?",
+    "question": "Wie schilderde Het Melkmeisje?",
     "answers": [
-      "Popart",
-      "Pop-art",
-      "Pop art"
+      "Johannes Vermeer",
+      "Vermeer"
     ]
   },
   {
     "id": "kun-14",
     "category": "Kunst",
     "difficulty": 2,
-    "question": "Bij welke kunststroming horen schilderijen met hoekige vlakken en meerdere gezichtspunten?",
+    "question": "Wie schilderde De School van Athene?",
     "answers": [
-      "Kubisme",
-      "Cubisme"
+      "Rafaël",
+      "Raphael",
+      "Raffaello"
     ]
   },
   {
     "id": "kun-15",
     "category": "Kunst",
-    "difficulty": 3,
-    "question": "Welke Amerikaanse kunstenares werd beroemd met enorme schilderijen van bloemen?",
+    "difficulty": 2,
+    "question": "Wie schilderde de serie Waterlelies?",
     "answers": [
-      "Georgia O'Keeffe",
-      "O'Keeffe"
+      "Claude Monet",
+      "Monet"
     ]
   },
   {
     "id": "kun-16",
     "category": "Kunst",
     "difficulty": 2,
-    "question": "Voor welke Franse koning werd het paleis van Versailles gebouwd?",
+    "question": "Wie schilderde De Vrolijke Drinker?",
     "answers": [
-      "Lodewijk XIV",
-      "Louis XIV",
-      "Zonnekoning"
+      "Frans Hals",
+      "Hals"
     ]
   },
   {
     "id": "kun-17",
     "category": "Kunst",
-    "difficulty": 3,
-    "question": "Wie tekende de strip Kuifje?",
+    "difficulty": 2,
+    "question": "Bij welke kunststroming hoort het werk van Salvador Dalí?",
     "answers": [
-      "Hergé",
-      "Herge"
+      "Surrealisme",
+      "Surrealism"
     ]
   },
   {
     "id": "kun-18",
     "category": "Kunst",
     "difficulty": 2,
-    "question": "Wie tekende de strip Guust Flater?",
+    "question": "Wie ontwierp het Guggenheim Museum in Bilbao?",
     "answers": [
-      "Franquin",
-      "André Franquin"
+      "Frank Gehry",
+      "Gehry"
     ]
   },
   {
     "id": "kun-19",
     "category": "Kunst",
-    "difficulty": 1,
-    "question": "Wie schreef Romeo en Julia?",
+    "difficulty": 2,
+    "question": "Wie schreef Pride and Prejudice?",
     "answers": [
-      "Shakespeare",
-      "William Shakespeare"
+      "Jane Austen",
+      "Austen"
     ]
   },
   {
     "id": "kun-20",
     "category": "Kunst",
-    "difficulty": 3,
-    "question": "Wie schreef Oorlog en Vrede?",
+    "difficulty": 2,
+    "question": "Wie schreef Moby Dick?",
     "answers": [
-      "Tolstoj",
-      "Leo Tolstoj",
-      "Tolstoy"
+      "Herman Melville",
+      "Melville"
     ]
   },
   {
     "id": "kun-21",
     "category": "Kunst",
     "difficulty": 2,
-    "question": "Wie schiep de detective Sherlock Holmes?",
+    "question": "Wie schreef The Great Gatsby?",
     "answers": [
-      "Arthur Conan Doyle",
-      "Conan Doyle"
+      "F. Scott Fitzgerald",
+      "Fitzgerald"
     ]
   },
   {
     "id": "kun-22",
     "category": "Kunst",
     "difficulty": 2,
-    "question": "Wie schreef Don Quichot?",
+    "question": "Wie schreef Oliver Twist?",
     "answers": [
-      "Cervantes",
-      "Miguel de Cervantes"
+      "Charles Dickens",
+      "Dickens"
     ]
   },
   {
     "id": "kun-23",
     "category": "Kunst",
     "difficulty": 2,
-    "question": "Wie schreef het toneelstuk Faust?",
+    "question": "Wie schreef Les Misérables?",
     "answers": [
-      "Goethe",
-      "Johann Wolfgang von Goethe"
+      "Victor Hugo",
+      "Hugo"
     ]
   },
   {
     "id": "kun-24",
     "category": "Kunst",
-    "difficulty": 1,
-    "question": "In welke stad staat het Van Gogh Museum?",
+    "difficulty": 2,
+    "question": "Wie schreef Madame Bovary?",
     "answers": [
-      "Amsterdam"
+      "Gustave Flaubert",
+      "Flaubert"
     ]
   },
   {
     "id": "kun-25",
     "category": "Kunst",
     "difficulty": 2,
-    "question": "In welke stad staat het Mauritshuis?",
+    "question": "Wie schreef De Gedaanteverwisseling?",
     "answers": [
-      "Den Haag",
-      "The Hague"
+      "Franz Kafka",
+      "Kafka"
     ]
   },
   {
     "id": "kun-26",
     "category": "Kunst",
-    "difficulty": 1,
-    "question": "Welke kleuren meng je om groen te maken?",
+    "difficulty": 2,
+    "question": "Wie schreef Frankenstein?",
     "answers": [
-      "Blauw en geel",
-      "Geel en blauw"
+      "Mary Shelley",
+      "Shelley"
     ]
   },
   {
     "id": "kun-27",
     "category": "Kunst",
-    "difficulty": 1,
-    "question": "Welke kleur krijg je als je rood en blauw mengt?",
+    "difficulty": 2,
+    "question": "Wie schreef De Goddelijke Komedie?",
     "answers": [
-      "Paars",
-      "Purper"
+      "Dante Alighieri",
+      "Dante"
     ]
   },
   {
     "id": "kun-28",
     "category": "Kunst",
     "difficulty": 2,
-    "question": "Wat is de naam van het gereedschap waarop een schilder verf mengt?",
+    "question": "Wie schreef De Prins?",
     "answers": [
-      "Palet",
-      "Schilderspalet"
+      "Niccolò Machiavelli",
+      "Machiavelli"
     ]
   },
   {
     "id": "kun-29",
     "category": "Kunst",
-    "difficulty": 3,
-    "question": "Hoe heet de schildertechniek waarbij verf op een natte kalkpleister wordt aangebracht?",
+    "difficulty": 2,
+    "question": "Wie schreef Het Lof der Zotheid?",
     "answers": [
-      "Fresco"
+      "Desiderius Erasmus",
+      "Erasmus"
     ]
   },
   {
     "id": "kun-30",
     "category": "Kunst",
     "difficulty": 2,
-    "question": "Welk museum in Parijs is gevestigd in een voormalig treinstation?",
+    "question": "Wie schreef de roman Kaas?",
     "answers": [
-      "Musée d'Orsay",
-      "Orsay",
-      "D'Orsay"
+      "Willem Elsschot",
+      "Elsschot"
     ]
   },
   {
     "id": "kun-31",
     "category": "Kunst",
     "difficulty": 3,
-    "question": "In welke stad staat het Prado?",
+    "question": "Wie schilderde het drieluik over de kruisafname in Antwerpen?",
     "answers": [
-      "Madrid"
+      "Peter Paul Rubens",
+      "Rubens"
     ]
   },
   {
     "id": "kun-32",
     "category": "Kunst",
-    "difficulty": 1,
-    "question": "Hoe heet een schilderij van fruit, bloemen of voorwerpen op een tafel?",
+    "difficulty": 3,
+    "question": "Wie schreef het toneelstuk Gijsbrecht van Aemstel?",
     "answers": [
-      "Stilleven",
-      "Still life"
+      "Joost van den Vondel",
+      "Vondel"
     ]
   },
   {
     "id": "kun-33",
     "category": "Kunst",
     "difficulty": 3,
-    "question": "Wie ontwierp de Brandenburger Tor in Berlijn?",
+    "question": "Wie schreef De Leeuw van Vlaanderen?",
     "answers": [
-      "Carl Gotthard Langhans",
-      "Langhans"
+      "Hendrik Conscience",
+      "Conscience"
     ]
   },
   {
     "id": "kun-34",
     "category": "Kunst",
-    "difficulty": 1,
-    "question": "In welk land staat de Eiffeltoren?",
+    "difficulty": 3,
+    "question": "Wie schreef De Odyssee?",
     "answers": [
-      "Frankrijk",
-      "France"
+      "Homerus",
+      "Homer"
     ]
   },
   {
     "id": "kun-35",
     "category": "Kunst",
-    "difficulty": 2,
-    "question": "Wie tekende de strip Suske en Wiske?",
+    "difficulty": 3,
+    "question": "In welke stad staat het museum Uffizi?",
     "answers": [
-      "Willy Vandersteen",
-      "Vandersteen"
+      "Florence",
+      "Firenze"
     ]
   },
   {
     "id": "kun-36",
     "category": "Kunst",
-    "difficulty": 2,
-    "question": "Welke Nederlandse schrijver schreef Max Havelaar?",
+    "difficulty": 3,
+    "question": "In welke stad staat de Hermitage?",
     "answers": [
-      "Multatuli",
-      "Eduard Douwes Dekker"
+      "Sint-Petersburg",
+      "Saint Petersburg"
     ]
   },
   {
     "id": "kun-37",
     "category": "Kunst",
     "difficulty": 3,
-    "question": "Wie schilderde het doek 'Het Sint-Nicolaasfeest'?",
+    "question": "Wie ontwierp de Erasmusbrug in Rotterdam?",
     "answers": [
-      "Jan Steen",
-      "Steen"
+      "Ben van Berkel",
+      "Van Berkel"
     ]
   },
   {
     "id": "kun-38",
     "category": "Kunst",
-    "difficulty": 1,
-    "question": "Hoe heet een kunstenaar die met een beitel in steen werkt?",
+    "difficulty": 3,
+    "question": "Wie ontwierp Het Atomium in Brussel?",
     "answers": [
-      "Beeldhouwer",
-      "Beeldhouwster"
+      "André Waterkeyn",
+      "Waterkeyn"
     ]
   },
   {
     "id": "kun-39",
     "category": "Kunst",
     "difficulty": 3,
-    "question": "Welke Nederlandse architect ontwierp het Paleis op de Dam?",
+    "question": "Wie ontwierp de Amsterdamse beurs aan het Beursplein?",
     "answers": [
-      "Jacob van Campen",
-      "Van Campen"
+      "Hendrik Petrus Berlage",
+      "Berlage",
+      "H.P. Berlage"
     ]
   },
   {
     "id": "kun-40",
     "category": "Kunst",
-    "difficulty": 1,
-    "question": "Welke kleur krijg je als je geel en rood mengt?",
+    "difficulty": 3,
+    "question": "Wie schilderde The Fighting Temeraire?",
     "answers": [
-      "Oranje"
+      "J.M.W. Turner",
+      "Turner"
     ]
   },
   {
     "id": "act-1",
     "category": "Actualiteit",
     "difficulty": 1,
-    "question": "In welk jaar werd de euro als munt ingevoerd in Nederland?",
+    "question": "Wat is de hoofdstad van Nederland?",
     "answers": [
-      "2002"
+      "Amsterdam"
     ]
   },
   {
     "id": "act-2",
     "category": "Actualiteit",
-    "difficulty": 2,
-    "question": "Welke instelling in Frankfurt bepaalt het rentebeleid van de euro?",
+    "difficulty": 1,
+    "question": "Op welke datum viert Nederland Bevrijdingsdag?",
     "answers": [
-      "Europese Centrale Bank",
-      "ECB"
+      "5 mei"
     ]
   },
   {
     "id": "act-3",
     "category": "Actualiteit",
-    "difficulty": 3,
-    "question": "In welke stad zetelt het Europees Hof van Justitie?",
+    "difficulty": 1,
+    "question": "Op welke datum is het kerstfeest?",
     "answers": [
-      "Luxemburg",
-      "Luxembourg"
+      "25 december"
     ]
   },
   {
     "id": "act-4",
     "category": "Actualiteit",
-    "difficulty": 2,
-    "question": "In welke stad zetelt het Internationaal Strafhof?",
+    "difficulty": 1,
+    "question": "Op welke datum begint het nieuwe jaar?",
     "answers": [
-      "Den Haag",
-      "The Hague"
+      "1 januari"
     ]
   },
   {
     "id": "act-5",
     "category": "Actualiteit",
-    "difficulty": 2,
-    "question": "Hoeveel landen zijn lid van de Europese Unie?",
+    "difficulty": 1,
+    "question": "Hoeveel sterren staan er op de vlag van de Europese Unie?",
     "answers": [
-      "27",
-      "zevenentwintig"
+      "12",
+      "twaalf"
     ]
   },
   {
     "id": "act-6",
     "category": "Actualiteit",
     "difficulty": 1,
-    "question": "Hoeveel zetels heeft de Tweede Kamer?",
+    "question": "Welk land verliet in 2020 de Europese Unie?",
     "answers": [
-      "150"
+      "Verenigd Koninkrijk",
+      "Groot-Brittannië"
     ]
   },
   {
     "id": "act-7",
     "category": "Actualiteit",
-    "difficulty": 2,
-    "question": "Hoeveel zetels heeft de Eerste Kamer?",
+    "difficulty": 1,
+    "question": "In welk jaar vond de aanslag op het World Trade Center in New York plaats?",
     "answers": [
-      "75"
+      "2001",
+      "11 september 2001"
     ]
   },
   {
     "id": "act-8",
     "category": "Actualiteit",
-    "difficulty": 2,
-    "question": "Hoe heet het Nederlandse parlement?",
+    "difficulty": 1,
+    "question": "Wie staat aan het hoofd van een Nederlandse gemeente?",
     "answers": [
-      "Staten-Generaal",
-      "Staten Generaal"
+      "Burgemeester"
     ]
   },
   {
     "id": "act-9",
     "category": "Actualiteit",
     "difficulty": 1,
-    "question": "In welke stad zetelt de Nederlandse regering?",
+    "question": "Welke kleur heeft de vlag van de Europese Unie?",
     "answers": [
-      "Den Haag",
-      "The Hague"
+      "Blauw"
     ]
   },
   {
     "id": "act-10",
     "category": "Actualiteit",
     "difficulty": 1,
-    "question": "Op welke datum is Koningsdag?",
+    "question": "Op welke datum valt oudejaarsdag?",
     "answers": [
-      "27 april"
+      "31 december"
     ]
   },
   {
     "id": "act-11",
     "category": "Actualiteit",
     "difficulty": 1,
-    "question": "Op welke datum is de landelijke dodenherdenking?",
+    "question": "Wat is de officiële munt van Nederland?",
     "answers": [
-      "4 mei"
+      "Euro"
     ]
   },
   {
     "id": "act-12",
     "category": "Actualiteit",
-    "difficulty": 2,
-    "question": "Welke datum is de nationale feestdag van Frankrijk?",
+    "difficulty": 1,
+    "question": "Op welke datum vieren Nederlanders sinterklaasavond?",
     "answers": [
-      "14 juli"
+      "5 december",
+      "5 decemberavond"
     ]
   },
   {
     "id": "act-13",
     "category": "Actualiteit",
-    "difficulty": 3,
-    "question": "Wat is de nationale feestdag van Duitsland?",
-    "answers": [
-      "3 oktober",
-      "Dag van de Duitse Eenheid"
-    ]
-  },
-  {
-    "id": "act-14",
-    "category": "Actualiteit",
-    "difficulty": 3,
-    "question": "Wat is de nationale feestdag van België?",
-    "answers": [
-      "21 juli"
-    ]
-  },
-  {
-    "id": "act-15",
-    "category": "Actualiteit",
-    "difficulty": 1,
-    "question": "Op welke datum vieren de Verenigde Staten hun onafhankelijkheid?",
-    "answers": [
-      "4 juli",
-      "Independence Day"
-    ]
-  },
-  {
-    "id": "act-16",
-    "category": "Actualiteit",
-    "difficulty": 3,
-    "question": "In welk jaar werd het homohuwelijk in Nederland ingevoerd?",
-    "answers": [
-      "2001"
-    ]
-  },
-  {
-    "id": "act-17",
-    "category": "Actualiteit",
     "difficulty": 2,
-    "question": "In welk jaar kregen vrouwen in Nederland het kiesrecht?",
-    "answers": [
-      "1919"
-    ]
-  },
-  {
-    "id": "act-18",
-    "category": "Actualiteit",
-    "difficulty": 1,
-    "question": "Wat is het Europese noodnummer?",
-    "answers": [
-      "112"
-    ]
-  },
-  {
-    "id": "act-19",
-    "category": "Actualiteit",
-    "difficulty": 1,
-    "question": "Welke organisatie werd in 1945 opgericht en zetelt in New York?",
-    "answers": [
-      "Verenigde Naties",
-      "VN",
-      "United Nations"
-    ]
-  },
-  {
-    "id": "act-20",
-    "category": "Actualiteit",
-    "difficulty": 3,
-    "question": "Hoeveel landen zijn lid van de Verenigde Naties?",
-    "answers": [
-      "193"
-    ]
-  },
-  {
-    "id": "act-21",
-    "category": "Actualiteit",
-    "difficulty": 2,
-    "question": "In welke stad zetelt de NAVO?",
-    "answers": [
-      "Brussel",
-      "Brussels"
-    ]
-  },
-  {
-    "id": "act-22",
-    "category": "Actualiteit",
-    "difficulty": 3,
-    "question": "In welk jaar werd de NAVO opgericht?",
-    "answers": [
-      "1949"
-    ]
-  },
-  {
-    "id": "act-23",
-    "category": "Actualiteit",
-    "difficulty": 2,
-    "question": "Welke drie landen vormen de Benelux?",
-    "answers": [
-      "België, Nederland en Luxemburg",
-      "Nederland, België en Luxemburg",
-      "België, Nederland, Luxemburg",
-      "Nederland, België, Luxemburg",
-      "Luxemburg, België en Nederland"
-    ]
-  },
-  {
-    "id": "act-24",
-    "category": "Actualiteit",
-    "difficulty": 3,
-    "question": "In welk jaar vond de vuurwerkramp in Enschede plaats?",
-    "answers": [
-      "2000",
-      "13 mei 2000"
-    ]
-  },
-  {
-    "id": "act-25",
-    "category": "Actualiteit",
-    "difficulty": 3,
-    "question": "In welk jaar vond de vliegramp in de Bijlmermeer plaats?",
-    "answers": [
-      "1992",
-      "4 oktober 1992"
-    ]
-  },
-  {
-    "id": "act-26",
-    "category": "Actualiteit",
-    "difficulty": 2,
-    "question": "In welk jaar vond de watersnoodramp in Nederland plaats?",
-    "answers": [
-      "1953",
-      "1 februari 1953"
-    ]
-  },
-  {
-    "id": "act-27",
-    "category": "Actualiteit",
-    "difficulty": 1,
-    "question": "In welk jaar begon de coronapandemie in Nederland?",
-    "answers": [
-      "2020"
-    ]
-  },
-  {
-    "id": "act-28",
-    "category": "Actualiteit",
-    "difficulty": 2,
-    "question": "In welk jaar werd de eerste iPhone geïntroduceerd?",
-    "answers": [
-      "2007"
-    ]
-  },
-  {
-    "id": "act-29",
-    "category": "Actualiteit",
-    "difficulty": 3,
-    "question": "In welke stad vonden de Olympische Winterspelen van 2018 plaats?",
-    "answers": [
-      "Pyeongchang",
-      "PyeongChang"
-    ]
-  },
-  {
-    "id": "act-30",
-    "category": "Actualiteit",
-    "difficulty": 1,
-    "question": "In welke stad vonden de Olympische Zomerspelen van 2012 plaats?",
-    "answers": [
-      "Londen",
-      "London"
-    ]
-  },
-  {
-    "id": "act-31",
-    "category": "Actualiteit",
-    "difficulty": 1,
-    "question": "In welke stad vonden de Olympische Zomerspelen van 2016 plaats?",
-    "answers": [
-      "Rio de Janeiro",
-      "Rio"
-    ]
-  },
-  {
-    "id": "act-32",
-    "category": "Actualiteit",
-    "difficulty": 3,
-    "question": "In welk jaar trad Kroatië toe tot de Europese Unie?",
-    "answers": [
-      "2013"
-    ]
-  },
-  {
-    "id": "act-33",
-    "category": "Actualiteit",
-    "difficulty": 1,
-    "question": "Welk land won het WK voetbal in 2018?",
-    "answers": [
-      "Frankrijk",
-      "France"
-    ]
-  },
-  {
-    "id": "act-34",
-    "category": "Actualiteit",
-    "difficulty": 2,
-    "question": "Welk land won het Europees kampioenschap voetbal in 2021?",
-    "answers": [
-      "Italië",
-      "Italy"
-    ]
-  },
-  {
-    "id": "act-35",
-    "category": "Actualiteit",
-    "difficulty": 3,
-    "question": "Wie was de eerste president van Rusland?",
-    "answers": [
-      "Boris Jeltsin",
-      "Jeltsin",
-      "Yeltsin"
-    ]
-  },
-  {
-    "id": "act-36",
-    "category": "Actualiteit",
-    "difficulty": 3,
-    "question": "In welk jaar werd de Wereldgezondheidsorganisatie opgericht?",
-    "answers": [
-      "1948"
-    ]
-  },
-  {
-    "id": "act-37",
-    "category": "Actualiteit",
-    "difficulty": 3,
-    "question": "In welke stad zetelt het Europees Parlement officieel?",
-    "answers": [
-      "Straatsburg",
-      "Strasbourg"
-    ]
-  },
-  {
-    "id": "act-38",
-    "category": "Actualiteit",
-    "difficulty": 2,
-    "question": "In welk jaar werd het Verdrag van Maastricht ondertekend?",
-    "answers": [
-      "1992"
-    ]
-  },
-  {
-    "id": "act-39",
-    "category": "Actualiteit",
-    "difficulty": 2,
-    "question": "In welk jaar vond de aardbeving en tsunami in de Indische Oceaan plaats?",
-    "answers": [
-      "2004",
-      "26 december 2004"
-    ]
-  },
-  {
-    "id": "act-40",
-    "category": "Actualiteit",
-    "difficulty": 2,
-    "question": "In welk jaar werd het Klimaatakkoord van Parijs gesloten?",
-    "answers": [
-      "2015"
-    ]
-  },
-  {
-    "id": "wet-1",
-    "category": "Wetenschap",
-    "difficulty": 1,
-    "question": "Wat is het chemische symbool voor goud?",
-    "answers": [
-      "Au"
-    ]
-  },
-  {
-    "id": "wet-2",
-    "category": "Wetenschap",
-    "difficulty": 2,
-    "question": "Wat is het chemische symbool voor ijzer?",
-    "answers": [
-      "Fe"
-    ]
-  },
-  {
-    "id": "wet-3",
-    "category": "Wetenschap",
-    "difficulty": 1,
-    "question": "Wat is het chemische symbool voor zuurstof?",
-    "answers": [
-      "O"
-    ]
-  },
-  {
-    "id": "wet-4",
-    "category": "Wetenschap",
-    "difficulty": 2,
-    "question": "Wat is het chemische symbool voor natrium?",
-    "answers": [
-      "Na"
-    ]
-  },
-  {
-    "id": "wet-5",
-    "category": "Wetenschap",
-    "difficulty": 2,
-    "question": "Wat is het chemische symbool voor zilver?",
-    "answers": [
-      "Ag"
-    ]
-  },
-  {
-    "id": "wet-6",
-    "category": "Wetenschap",
-    "difficulty": 1,
-    "question": "Wat is de chemische formule van water?",
-    "answers": [
-      "H2O"
-    ]
-  },
-  {
-    "id": "wet-7",
-    "category": "Wetenschap",
-    "difficulty": 1,
-    "question": "Wat is de chemische formule van koolstofdioxide?",
-    "answers": [
-      "CO2"
-    ]
-  },
-  {
-    "id": "wet-8",
-    "category": "Wetenschap",
-    "difficulty": 1,
-    "question": "Welke planeet staat het dichtst bij de zon?",
-    "answers": [
-      "Mercurius",
-      "Mercury"
-    ]
-  },
-  {
-    "id": "wet-9",
-    "category": "Wetenschap",
-    "difficulty": 1,
-    "question": "Welke planeet staat bekend als de rode planeet?",
-    "answers": [
-      "Mars"
-    ]
-  },
-  {
-    "id": "wet-10",
-    "category": "Wetenschap",
-    "difficulty": 1,
-    "question": "Welke planeet is de grootste van ons zonnestelsel?",
-    "answers": [
-      "Jupiter"
-    ]
-  },
-  {
-    "id": "wet-11",
-    "category": "Wetenschap",
-    "difficulty": 1,
-    "question": "Welke ster staat het dichtst bij de aarde?",
-    "answers": [
-      "De zon",
-      "Zon",
-      "Sun"
-    ]
-  },
-  {
-    "id": "wet-12",
-    "category": "Wetenschap",
-    "difficulty": 3,
-    "question": "Wat is de dichtstbijzijnde ster na de zon?",
-    "answers": [
-      "Proxima Centauri",
-      "Proxima"
-    ]
-  },
-  {
-    "id": "wet-13",
-    "category": "Wetenschap",
-    "difficulty": 2,
-    "question": "Wat is de naam van ons sterrenstelsel?",
-    "answers": [
-      "Melkweg",
-      "Milky Way"
-    ]
-  },
-  {
-    "id": "wet-14",
-    "category": "Wetenschap",
-    "difficulty": 1,
-    "question": "Welke kracht trekt voorwerpen naar de aarde?",
-    "answers": [
-      "Zwaartekracht"
-    ]
-  },
-  {
-    "id": "wet-15",
-    "category": "Wetenschap",
-    "difficulty": 1,
-    "question": "Welk orgaan pompt bloed door het lichaam?",
-    "answers": [
-      "Hart",
-      "Heart"
-    ]
-  },
-  {
-    "id": "wet-16",
-    "category": "Wetenschap",
-    "difficulty": 1,
-    "question": "Hoeveel kamers heeft het menselijk hart?",
-    "answers": [
-      "4",
-      "vier"
-    ]
-  },
-  {
-    "id": "wet-17",
-    "category": "Wetenschap",
-    "difficulty": 2,
-    "question": "Wat is het grootste orgaan van het menselijk lichaam?",
-    "answers": [
-      "Huid"
-    ]
-  },
-  {
-    "id": "wet-18",
-    "category": "Wetenschap",
-    "difficulty": 2,
-    "question": "Welke bloedcellen vervoeren zuurstof?",
-    "answers": [
-      "Rode bloedcellen",
-      "Rode bloedlichaampjes"
-    ]
-  },
-  {
-    "id": "wet-19",
-    "category": "Wetenschap",
-    "difficulty": 2,
-    "question": "Welk orgaan filtert afvalstoffen uit het bloed?",
-    "answers": [
-      "Nieren",
-      "Nier"
-    ]
-  },
-  {
-    "id": "wet-20",
-    "category": "Wetenschap",
-    "difficulty": 2,
-    "question": "Welk orgaan maakt gal?",
-    "answers": [
-      "Lever",
-      "Liver"
-    ]
-  },
-  {
-    "id": "wet-21",
-    "category": "Wetenschap",
-    "difficulty": 2,
-    "question": "Hoeveel tanden heeft een volwassen mens?",
-    "answers": [
-      "32",
-      "tweeendertig"
-    ]
-  },
-  {
-    "id": "wet-22",
-    "category": "Wetenschap",
-    "difficulty": 1,
-    "question": "Hoeveel poten heeft een spin?",
-    "answers": [
-      "8",
-      "acht"
-    ]
-  },
-  {
-    "id": "wet-23",
-    "category": "Wetenschap",
-    "difficulty": 1,
-    "question": "Hoeveel poten heeft een insect?",
-    "answers": [
-      "6",
-      "zes"
-    ]
-  },
-  {
-    "id": "wet-24",
-    "category": "Wetenschap",
-    "difficulty": 2,
-    "question": "Welk zoogdier is het enige dat kan vliegen?",
-    "answers": [
-      "Vleermuis",
-      "Bat"
-    ]
-  },
-  {
-    "id": "wet-25",
-    "category": "Wetenschap",
-    "difficulty": 1,
-    "question": "Wat is het snelste landdier?",
-    "answers": [
-      "Jachtluipaard",
-      "Cheetah",
-      "Cheeta"
-    ]
-  },
-  {
-    "id": "wet-26",
-    "category": "Wetenschap",
-    "difficulty": 1,
-    "question": "Wat is het grootste landdier?",
-    "answers": [
-      "Olifant",
-      "Afrikaanse olifant",
-      "Elephant"
-    ]
-  },
-  {
-    "id": "wet-27",
-    "category": "Wetenschap",
-    "difficulty": 1,
-    "question": "Hoeveel manen heeft de aarde?",
-    "answers": [
-      "1",
-      "één",
-      "een"
-    ]
-  },
-  {
-    "id": "wet-28",
-    "category": "Wetenschap",
-    "difficulty": 3,
-    "question": "Wie was de tweede mens op de maan?",
-    "answers": [
-      "Buzz Aldrin",
-      "Aldrin"
-    ]
-  },
-  {
-    "id": "wet-29",
-    "category": "Wetenschap",
-    "difficulty": 2,
-    "question": "Wie ontwikkelde de periodieke tabel?",
-    "answers": [
-      "Mendelejev",
-      "Mendeleev"
-    ]
-  },
-  {
-    "id": "wet-30",
-    "category": "Wetenschap",
-    "difficulty": 2,
-    "question": "Wie ontdekte de structuur van DNA?",
-    "answers": [
-      "Watson en Crick",
-      "James Watson en Francis Crick"
-    ]
-  },
-  {
-    "id": "wet-31",
-    "category": "Wetenschap",
-    "difficulty": 2,
-    "question": "Wat is de pH van puur water?",
-    "answers": [
-      "7",
-      "zeven"
-    ]
-  },
-  {
-    "id": "wet-32",
-    "category": "Wetenschap",
-    "difficulty": 1,
-    "question": "Hoeveel graden Celsius is het vriespunt van water?",
-    "answers": [
-      "0",
-      "nul"
-    ]
-  },
-  {
-    "id": "wet-33",
-    "category": "Wetenschap",
-    "difficulty": 2,
-    "question": "Wat is de eenheid van energie?",
-    "answers": [
-      "Joule"
-    ]
-  },
-  {
-    "id": "wet-34",
-    "category": "Wetenschap",
-    "difficulty": 2,
-    "question": "Wat is de eenheid van vermogen?",
-    "answers": [
-      "Watt"
-    ]
-  },
-  {
-    "id": "wet-35",
-    "category": "Wetenschap",
-    "difficulty": 2,
-    "question": "Welk gas is het meest voorkomende in de aardatmosfeer?",
-    "answers": [
-      "Stikstof",
-      "Nitrogen"
-    ]
-  },
-  {
-    "id": "wet-36",
-    "category": "Wetenschap",
-    "difficulty": 2,
-    "question": "Wat is de studie van het weer?",
-    "answers": [
-      "Meteorologie",
-      "Weerkunde"
-    ]
-  },
-  {
-    "id": "wet-37",
-    "category": "Wetenschap",
-    "difficulty": 2,
-    "question": "Wie ontdekte in 1610 de vier grote manen van Jupiter?",
-    "answers": [
-      "Galileo Galilei",
-      "Galilei",
-      "Galileo"
-    ]
-  },
-  {
-    "id": "wet-38",
-    "category": "Wetenschap",
-    "difficulty": 2,
-    "question": "Wat is een vallende ster eigenlijk?",
-    "answers": [
-      "Meteoor"
-    ]
-  },
-  {
-    "id": "wet-39",
-    "category": "Wetenschap",
-    "difficulty": 3,
-    "question": "Welk deeltje heeft een negatieve lading?",
-    "answers": [
-      "Elektron"
-    ]
-  },
-  {
-    "id": "wet-40",
-    "category": "Wetenschap",
-    "difficulty": 2,
-    "question": "Hoe heet het proces waarbij waterdamp weer vloeibaar water wordt?",
-    "answers": [
-      "Condensatie"
-    ]
-  },
-  {
-    "id": "spo-1",
-    "category": "Sport",
-    "difficulty": 1,
-    "question": "Hoeveel spelers staan er van een basketbalteam op het veld?",
-    "answers": [
-      "5",
-      "vijf"
-    ]
-  },
-  {
-    "id": "spo-2",
-    "category": "Sport",
-    "difficulty": 2,
-    "question": "Hoeveel spelers staan er van een handbalteam op het veld?",
-    "answers": [
-      "7",
-      "zeven"
-    ]
-  },
-  {
-    "id": "spo-3",
-    "category": "Sport",
-    "difficulty": 3,
-    "question": "Hoeveel spelers telt een rugbyteam op het veld?",
-    "answers": [
-      "15",
-      "vijftien"
-    ]
-  },
-  {
-    "id": "spo-4",
-    "category": "Sport",
-    "difficulty": 2,
-    "question": "Hoeveel holes heeft een standaard golfbaan?",
+    "question": "Hoe oud moet je zijn om te stemmen voor de Tweede Kamer?",
     "answers": [
       "18",
       "achttien"
     ]
   },
   {
-    "id": "spo-5",
+    "id": "act-14",
+    "category": "Actualiteit",
+    "difficulty": 2,
+    "question": "Hoe lang duurt de zittingsperiode van de Tweede Kamer?",
+    "answers": [
+      "4 jaar",
+      "vier jaar"
+    ]
+  },
+  {
+    "id": "act-15",
+    "category": "Actualiteit",
+    "difficulty": 2,
+    "question": "Welke drie landen maken naast Nederland deel uit van het Koninkrijk der Nederlanden?",
+    "answers": [
+      "Aruba, Curaçao en Sint Maarten",
+      "Aruba, Curacao en Sint Maarten",
+      "Sint Maarten, Aruba en Curaçao"
+    ]
+  },
+  {
+    "id": "act-16",
+    "category": "Actualiteit",
+    "difficulty": 2,
+    "question": "Wat is de hoofdstad van Aruba?",
+    "answers": [
+      "Oranjestad"
+    ]
+  },
+  {
+    "id": "act-17",
+    "category": "Actualiteit",
+    "difficulty": 2,
+    "question": "Wat is de hoofdstad van Curaçao?",
+    "answers": [
+      "Willemstad"
+    ]
+  },
+  {
+    "id": "act-18",
+    "category": "Actualiteit",
+    "difficulty": 2,
+    "question": "Op welke datum is Internationale Vrouwendag?",
+    "answers": [
+      "8 maart"
+    ]
+  },
+  {
+    "id": "act-19",
+    "category": "Actualiteit",
+    "difficulty": 2,
+    "question": "Welke organisatie geeft in Nederland weeralarmen uit?",
+    "answers": [
+      "KNMI"
+    ]
+  },
+  {
+    "id": "act-20",
+    "category": "Actualiteit",
+    "difficulty": 2,
+    "question": "Hoe heet het Nederlandse waarschuwingssysteem via mobiele telefoons bij rampen?",
+    "answers": [
+      "NL-Alert",
+      "NL Alert"
+    ]
+  },
+  {
+    "id": "act-21",
+    "category": "Actualiteit",
+    "difficulty": 2,
+    "question": "Wie zorgt in Nederland voor waterkering en waterbeheer?",
+    "answers": [
+      "Waterschappen",
+      "Waterschap"
+    ]
+  },
+  {
+    "id": "act-22",
+    "category": "Actualiteit",
+    "difficulty": 2,
+    "question": "Wie is de vertegenwoordiger van de Kroon in een Nederlandse provincie?",
+    "answers": [
+      "Commissaris van de Koning",
+      "Commissaris van de Koningin"
+    ]
+  },
+  {
+    "id": "act-23",
+    "category": "Actualiteit",
+    "difficulty": 2,
+    "question": "Waar kunnen burgers terecht met klachten over de overheid?",
+    "answers": [
+      "Nationale ombudsman",
+      "Ombudsman"
+    ]
+  },
+  {
+    "id": "act-24",
+    "category": "Actualiteit",
+    "difficulty": 2,
+    "question": "In welk jaar nam de Verenigde Naties de Universele Verklaring van de Rechten van de Mens aan?",
+    "answers": [
+      "1948",
+      "10 december 1948"
+    ]
+  },
+  {
+    "id": "act-25",
+    "category": "Actualiteit",
+    "difficulty": 2,
+    "question": "Welke organisatie beschermt vluchtelingen wereldwijd?",
+    "answers": [
+      "UNHCR",
+      "Vluchtelingenorganisatie van de Verenigde Naties"
+    ]
+  },
+  {
+    "id": "act-26",
+    "category": "Actualiteit",
+    "difficulty": 2,
+    "question": "In welke stad zetelt de Wereldhandelsorganisatie?",
+    "answers": [
+      "Genève",
+      "Geneva"
+    ]
+  },
+  {
+    "id": "act-27",
+    "category": "Actualiteit",
+    "difficulty": 2,
+    "question": "In welk jaar vond de kernramp in Tsjernobyl plaats?",
+    "answers": [
+      "1986",
+      "26 april 1986"
+    ]
+  },
+  {
+    "id": "act-28",
+    "category": "Actualiteit",
+    "difficulty": 2,
+    "question": "In welk jaar werd de Japanse kerncentrale Fukushima getroffen door een aardbeving en tsunami?",
+    "answers": [
+      "2011",
+      "11 maart 2011"
+    ]
+  },
+  {
+    "id": "act-29",
+    "category": "Actualiteit",
+    "difficulty": 2,
+    "question": "In welk jaar werd het Statuut voor het Koninkrijk der Nederlanden ondertekend?",
+    "answers": [
+      "1954"
+    ]
+  },
+  {
+    "id": "act-30",
+    "category": "Actualiteit",
+    "difficulty": 2,
+    "question": "In welk jaar werd de Europese Unie opgericht?",
+    "answers": [
+      "1993"
+    ]
+  },
+  {
+    "id": "act-31",
+    "category": "Actualiteit",
+    "difficulty": 3,
+    "question": "In welk jaar werd de EEG opgericht?",
+    "answers": [
+      "1957",
+      "Verdrag van Rome"
+    ]
+  },
+  {
+    "id": "act-32",
+    "category": "Actualiteit",
+    "difficulty": 3,
+    "question": "In welk jaar werd de Duitse Democratische Republiek opgericht?",
+    "answers": [
+      "1949",
+      "7 oktober 1949"
+    ]
+  },
+  {
+    "id": "act-33",
+    "category": "Actualiteit",
+    "difficulty": 3,
+    "question": "Welke stad was de hoofdstad van de Duitse Democratische Republiek?",
+    "answers": [
+      "Oost-Berlijn",
+      "East Berlin"
+    ]
+  },
+  {
+    "id": "act-34",
+    "category": "Actualiteit",
+    "difficulty": 3,
+    "question": "In welk jaar werd Tsjecho-Slowakije gesplitst?",
+    "answers": [
+      "1993",
+      "1 januari 1993"
+    ]
+  },
+  {
+    "id": "act-35",
+    "category": "Actualiteit",
+    "difficulty": 3,
+    "question": "In welk jaar vond de olieramp met de Deepwater Horizon plaats?",
+    "answers": [
+      "2010",
+      "20 april 2010"
+    ]
+  },
+  {
+    "id": "act-36",
+    "category": "Actualiteit",
+    "difficulty": 3,
+    "question": "In welk jaar trad het Verenigd Koninkrijk toe tot de Europese Gemeenschappen?",
+    "answers": [
+      "1973"
+    ]
+  },
+  {
+    "id": "act-37",
+    "category": "Actualiteit",
+    "difficulty": 3,
+    "question": "In welk jaar werd de Europese Gemeenschap voor Kolen en Staal opgericht?",
+    "answers": [
+      "1951"
+    ]
+  },
+  {
+    "id": "act-38",
+    "category": "Actualiteit",
+    "difficulty": 3,
+    "question": "In welk jaar werd het Warschaupact opgericht?",
+    "answers": [
+      "1955",
+      "14 mei 1955"
+    ]
+  },
+  {
+    "id": "act-39",
+    "category": "Actualiteit",
+    "difficulty": 3,
+    "question": "In welk jaar werd de euro als giraal betaalmiddel ingevoerd?",
+    "answers": [
+      "1999"
+    ]
+  },
+  {
+    "id": "act-40",
+    "category": "Actualiteit",
+    "difficulty": 3,
+    "question": "Welke instantie houdt toezicht op de financiële markten in Nederland?",
+    "answers": [
+      "AFM",
+      "Autoriteit Financiële Markten"
+    ]
+  },
+  {
+    "id": "wet-1",
+    "category": "Wetenschap",
+    "difficulty": 1,
+    "question": "Hoeveel planeten heeft ons zonnestelsel?",
+    "answers": [
+      "8",
+      "acht"
+    ]
+  },
+  {
+    "id": "wet-2",
+    "category": "Wetenschap",
+    "difficulty": 1,
+    "question": "Welke planeet heeft de grootste ringen?",
+    "answers": [
+      "Saturnus",
+      "Saturn"
+    ]
+  },
+  {
+    "id": "wet-3",
+    "category": "Wetenschap",
+    "difficulty": 1,
+    "question": "Welke vitamine maak je aan in de zon?",
+    "answers": [
+      "Vitamine D"
+    ]
+  },
+  {
+    "id": "wet-4",
+    "category": "Wetenschap",
+    "difficulty": 1,
+    "question": "Welk gas hebben planten nodig voor fotosynthese?",
+    "answers": [
+      "Koolstofdioxide",
+      "CO2"
+    ]
+  },
+  {
+    "id": "wet-5",
+    "category": "Wetenschap",
+    "difficulty": 1,
+    "question": "Welk gas produceren planten bij fotosynthese?",
+    "answers": [
+      "Zuurstof",
+      "Oxygen"
+    ]
+  },
+  {
+    "id": "wet-6",
+    "category": "Wetenschap",
+    "difficulty": 1,
+    "question": "Wat is de hardste natuurlijke stof?",
+    "answers": [
+      "Diamant",
+      "Diamond"
+    ]
+  },
+  {
+    "id": "wet-7",
+    "category": "Wetenschap",
+    "difficulty": 1,
+    "question": "Welk dier kan van kleur veranderen?",
+    "answers": [
+      "Kameleon",
+      "Chameleon"
+    ]
+  },
+  {
+    "id": "wet-8",
+    "category": "Wetenschap",
+    "difficulty": 1,
+    "question": "Wat is de larve van een vlinder?",
+    "answers": [
+      "Rups",
+      "Caterpillar"
+    ]
+  },
+  {
+    "id": "wet-9",
+    "category": "Wetenschap",
+    "difficulty": 1,
+    "question": "Welk orgaan bestuurt het menselijk lichaam?",
+    "answers": [
+      "Hersenen",
+      "Brein"
+    ]
+  },
+  {
+    "id": "wet-10",
+    "category": "Wetenschap",
+    "difficulty": 1,
+    "question": "Wat is het grootste dier dat ooit heeft geleefd?",
+    "answers": [
+      "Blauwe vinvis",
+      "Blue whale"
+    ]
+  },
+  {
+    "id": "wet-11",
+    "category": "Wetenschap",
+    "difficulty": 1,
+    "question": "Welk instrument meet de temperatuur?",
+    "answers": [
+      "Thermometer"
+    ]
+  },
+  {
+    "id": "wet-12",
+    "category": "Wetenschap",
+    "difficulty": 1,
+    "question": "Welk instrument meet de luchtdruk?",
+    "answers": [
+      "Barometer"
+    ]
+  },
+  {
+    "id": "wet-13",
+    "category": "Wetenschap",
+    "difficulty": 2,
+    "question": "Welke planeet is het verst van de zon?",
+    "answers": [
+      "Neptunus",
+      "Neptune"
+    ]
+  },
+  {
+    "id": "wet-14",
+    "category": "Wetenschap",
+    "difficulty": 2,
+    "question": "Welke dwergplaneet werd in 2006 geschrapt als planeet?",
+    "answers": [
+      "Pluto"
+    ]
+  },
+  {
+    "id": "wet-15",
+    "category": "Wetenschap",
+    "difficulty": 2,
+    "question": "Welke eenheid meet elektrische stroom?",
+    "answers": [
+      "Ampère",
+      "Ampere"
+    ]
+  },
+  {
+    "id": "wet-16",
+    "category": "Wetenschap",
+    "difficulty": 2,
+    "question": "Welke eenheid meet elektrische spanning?",
+    "answers": [
+      "Volt"
+    ]
+  },
+  {
+    "id": "wet-17",
+    "category": "Wetenschap",
+    "difficulty": 2,
+    "question": "Welke eenheid meet frequentie?",
+    "answers": [
+      "Hertz"
+    ]
+  },
+  {
+    "id": "wet-18",
+    "category": "Wetenschap",
+    "difficulty": 2,
+    "question": "Welk chemisch symbool heeft koper?",
+    "answers": [
+      "Cu"
+    ]
+  },
+  {
+    "id": "wet-19",
+    "category": "Wetenschap",
+    "difficulty": 2,
+    "question": "Welk chemisch symbool heeft kalium?",
+    "answers": [
+      "K"
+    ]
+  },
+  {
+    "id": "wet-20",
+    "category": "Wetenschap",
+    "difficulty": 2,
+    "question": "Wat is de chemische formule van keukenzout?",
+    "answers": [
+      "NaCl"
+    ]
+  },
+  {
+    "id": "wet-21",
+    "category": "Wetenschap",
+    "difficulty": 2,
+    "question": "Welk deeltje in de atoomkern heeft een positieve lading?",
+    "answers": [
+      "Proton"
+    ]
+  },
+  {
+    "id": "wet-22",
+    "category": "Wetenschap",
+    "difficulty": 2,
+    "question": "Welk deeltje in de atoomkern heeft geen lading?",
+    "answers": [
+      "Neutron"
+    ]
+  },
+  {
+    "id": "wet-23",
+    "category": "Wetenschap",
+    "difficulty": 2,
+    "question": "Wie formuleerde de wetten van de beweging?",
+    "answers": [
+      "Isaac Newton",
+      "Newton"
+    ]
+  },
+  {
+    "id": "wet-24",
+    "category": "Wetenschap",
+    "difficulty": 2,
+    "question": "Wie ontdekte penicilline?",
+    "answers": [
+      "Alexander Fleming",
+      "Fleming"
+    ]
+  },
+  {
+    "id": "wet-25",
+    "category": "Wetenschap",
+    "difficulty": 2,
+    "question": "Wie legde de basis voor de evolutietheorie?",
+    "answers": [
+      "Charles Darwin",
+      "Darwin"
+    ]
+  },
+  {
+    "id": "wet-26",
+    "category": "Wetenschap",
+    "difficulty": 2,
+    "question": "Welk orgaan produceert insuline?",
+    "answers": [
+      "Alvleesklier",
+      "Pancreas"
+    ]
+  },
+  {
+    "id": "wet-27",
+    "category": "Wetenschap",
+    "difficulty": 2,
+    "question": "Wat is het langste bot in het menselijk lichaam?",
+    "answers": [
+      "Dijbeen",
+      "Femur"
+    ]
+  },
+  {
+    "id": "wet-28",
+    "category": "Wetenschap",
+    "difficulty": 2,
+    "question": "Uit hoeveel botten bestaat het skelet van een volwassen persoon?",
+    "answers": [
+      "206"
+    ]
+  },
+  {
+    "id": "wet-29",
+    "category": "Wetenschap",
+    "difficulty": 2,
+    "question": "Welke stof in rode bloedcellen bindt zuurstof?",
+    "answers": [
+      "Hemoglobine",
+      "Hemoglobin"
+    ]
+  },
+  {
+    "id": "wet-30",
+    "category": "Wetenschap",
+    "difficulty": 2,
+    "question": "Welk waterzoogdier met een snavel legt eieren?",
+    "answers": [
+      "Vogelbekdier",
+      "Platypus"
+    ]
+  },
+  {
+    "id": "wet-31",
+    "category": "Wetenschap",
+    "difficulty": 3,
+    "question": "Welke eenheid meet elektrische weerstand?",
+    "answers": [
+      "Ohm"
+    ]
+  },
+  {
+    "id": "wet-32",
+    "category": "Wetenschap",
+    "difficulty": 3,
+    "question": "Welk chemisch symbool heeft kwik?",
+    "answers": [
+      "Hg"
+    ]
+  },
+  {
+    "id": "wet-33",
+    "category": "Wetenschap",
+    "difficulty": 3,
+    "question": "Welk chemisch symbool heeft tin?",
+    "answers": [
+      "Sn"
+    ]
+  },
+  {
+    "id": "wet-34",
+    "category": "Wetenschap",
+    "difficulty": 3,
+    "question": "Wat is de chemische formule van ammoniak?",
+    "answers": [
+      "NH3"
+    ]
+  },
+  {
+    "id": "wet-35",
+    "category": "Wetenschap",
+    "difficulty": 3,
+    "question": "Wat is de chemische formule van methaan?",
+    "answers": [
+      "CH4"
+    ]
+  },
+  {
+    "id": "wet-36",
+    "category": "Wetenschap",
+    "difficulty": 3,
+    "question": "Welk element heeft atoomnummer 1?",
+    "answers": [
+      "Waterstof",
+      "Hydrogen"
+    ]
+  },
+  {
+    "id": "wet-37",
+    "category": "Wetenschap",
+    "difficulty": 3,
+    "question": "Welk element heeft het symbool W?",
+    "answers": [
+      "Wolfraam",
+      "Tungsten"
+    ]
+  },
+  {
+    "id": "wet-38",
+    "category": "Wetenschap",
+    "difficulty": 3,
+    "question": "Hoeveel ogen heeft een bij?",
+    "answers": [
+      "5",
+      "vijf"
+    ]
+  },
+  {
+    "id": "wet-39",
+    "category": "Wetenschap",
+    "difficulty": 3,
+    "question": "Welke ziekte wordt veroorzaakt door een tekort aan vitamine C?",
+    "answers": [
+      "Scheurbuik",
+      "Scurvy"
+    ]
+  },
+  {
+    "id": "wet-40",
+    "category": "Wetenschap",
+    "difficulty": 3,
+    "question": "Wat is de temperatuur van het absolute nulpunt in graden Celsius?",
+    "answers": [
+      "-273,15",
+      "min 273"
+    ]
+  },
+  {
+    "id": "spo-1",
     "category": "Sport",
     "difficulty": 1,
-    "question": "Bij welke sport hoort het toernooi Roland Garros?",
+    "question": "Met hoeveel spelers begint een voetbalteam aan een wedstrijd?",
+    "answers": [
+      "11",
+      "elf"
+    ]
+  },
+  {
+    "id": "spo-2",
+    "category": "Sport",
+    "difficulty": 1,
+    "question": "Hoeveel ringen heeft de olympische vlag?",
+    "answers": [
+      "5",
+      "vijf"
+    ]
+  },
+  {
+    "id": "spo-3",
+    "category": "Sport",
+    "difficulty": 1,
+    "question": "Welke sport beoefent Rafael Nadal?",
     "answers": [
       "Tennis"
     ]
   },
   {
-    "id": "spo-6",
-    "category": "Sport",
-    "difficulty": 2,
-    "question": "Op welk oppervlak wordt het tennistoernooi van Wimbledon gespeeld?",
-    "answers": [
-      "Gras"
-    ]
-  },
-  {
-    "id": "spo-7",
-    "category": "Sport",
-    "difficulty": 2,
-    "question": "Bij welk Formule 1-team werd Max Verstappen in 2021 wereldkampioen?",
-    "answers": [
-      "Red Bull",
-      "Red Bull Racing"
-    ]
-  },
-  {
-    "id": "spo-8",
-    "category": "Sport",
-    "difficulty": 2,
-    "question": "In welk jaar werd Max Verstappen voor het eerst wereldkampioen?",
-    "answers": [
-      "2021"
-    ]
-  },
-  {
-    "id": "spo-9",
+    "id": "spo-4",
     "category": "Sport",
     "difficulty": 1,
-    "question": "Wie was de eerste Nederlandse Formule 1-winnaar?",
+    "question": "Welke nationale ploeg werd in 2022 wereldkampioen voetbal?",
     "answers": [
-      "Max Verstappen",
-      "Verstappen"
+      "Argentinië",
+      "Argentina"
     ]
   },
   {
-    "id": "spo-10",
-    "category": "Sport",
-    "difficulty": 2,
-    "question": "Welk land won het WK voetbal in 2010?",
-    "answers": [
-      "Spanje",
-      "Spain"
-    ]
-  },
-  {
-    "id": "spo-11",
-    "category": "Sport",
-    "difficulty": 2,
-    "question": "Welk land won het WK voetbal in 2006?",
-    "answers": [
-      "Italië",
-      "Italy"
-    ]
-  },
-  {
-    "id": "spo-12",
-    "category": "Sport",
-    "difficulty": 2,
-    "question": "Welk land won het WK voetbal in 2002?",
-    "answers": [
-      "Brazilië",
-      "Brazil"
-    ]
-  },
-  {
-    "id": "spo-13",
-    "category": "Sport",
-    "difficulty": 3,
-    "question": "Hoeveel wereldtitels heeft het Nederlands elftal bij de mannen gewonnen?",
-    "answers": [
-      "0",
-      "geen",
-      "nul"
-    ]
-  },
-  {
-    "id": "spo-14",
-    "category": "Sport",
-    "difficulty": 3,
-    "question": "Welke Nederlander won in 1968 als eerste de Tour de France?",
-    "answers": [
-      "Jan Janssen",
-      "Janssen"
-    ]
-  },
-  {
-    "id": "spo-15",
-    "category": "Sport",
-    "difficulty": 2,
-    "question": "Wie won in 2024 de Tour de France?",
-    "answers": [
-      "Tadej Pogačar",
-      "Pogacar",
-      "Pogačar"
-    ]
-  },
-  {
-    "id": "spo-16",
+    "id": "spo-5",
     "category": "Sport",
     "difficulty": 1,
-    "question": "Waar eindigt de Tour de France elk jaar?",
+    "question": "Welke stad organiseerde de Olympische Zomerspelen van 2024?",
     "answers": [
       "Parijs",
       "Paris"
     ]
   },
   {
-    "id": "spo-17",
+    "id": "spo-6",
     "category": "Sport",
     "difficulty": 1,
-    "question": "In welke sport is Ireen Wüst olympisch kampioen geworden?",
+    "question": "Wie won de meeste olympische gouden medailles in de geschiedenis?",
     "answers": [
-      "Schaatsen",
-      "Langebaanschaatsen"
+      "Michael Phelps",
+      "Phelps"
     ]
   },
   {
-    "id": "spo-18",
-    "category": "Sport",
-    "difficulty": 3,
-    "question": "Wie is de succesvolste Nederlandse olympiër aller tijden?",
-    "answers": [
-      "Ireen Wüst",
-      "Wüst"
-    ]
-  },
-  {
-    "id": "spo-19",
-    "category": "Sport",
-    "difficulty": 2,
-    "question": "In welke sport werd Sifan Hassan olympisch kampioen?",
-    "answers": [
-      "Atletiek",
-      "Hardlopen"
-    ]
-  },
-  {
-    "id": "spo-20",
-    "category": "Sport",
-    "difficulty": 3,
-    "question": "Wie won in 2024 de olympische marathon bij de vrouwen?",
-    "answers": [
-      "Sifan Hassan",
-      "Hassan"
-    ]
-  },
-  {
-    "id": "spo-21",
-    "category": "Sport",
-    "difficulty": 2,
-    "question": "Wie won Wimbledon bij de mannen in 2023?",
-    "answers": [
-      "Carlos Alcaraz",
-      "Alcaraz"
-    ]
-  },
-  {
-    "id": "spo-22",
-    "category": "Sport",
-    "difficulty": 3,
-    "question": "Welke tennisser won in 2023 zijn 23e grandslamtitel?",
-    "answers": [
-      "Novak Djokovic",
-      "Djokovic"
-    ]
-  },
-  {
-    "id": "spo-23",
+    "id": "spo-7",
     "category": "Sport",
     "difficulty": 1,
-    "question": "Uit welk land komt de legendarische bokser Muhammad Ali?",
+    "question": "Welke sport gebruikt een shuttle?",
     "answers": [
-      "Verenigde Staten",
-      "VS",
-      "USA"
+      "Badminton"
     ]
   },
   {
-    "id": "spo-24",
+    "id": "spo-8",
     "category": "Sport",
     "difficulty": 1,
-    "question": "In welke sport werd Muhammad Ali wereldberoemd?",
+    "question": "Welke sport gebruikt een puck?",
     "answers": [
-      "Boksen",
-      "Boxing"
+      "IJshockey",
+      "Ice hockey"
     ]
   },
   {
-    "id": "spo-25",
-    "category": "Sport",
-    "difficulty": 2,
-    "question": "Bij welke sport hoort een 'strike'?",
-    "answers": [
-      "Bowlen",
-      "Bowling"
-    ]
-  },
-  {
-    "id": "spo-26",
-    "category": "Sport",
-    "difficulty": 3,
-    "question": "Bij welke sport hoort een 'try'?",
-    "answers": [
-      "Rugby"
-    ]
-  },
-  {
-    "id": "spo-27",
-    "category": "Sport",
-    "difficulty": 2,
-    "question": "In welke sport gebruiken spelers een bezem op het ijs?",
-    "answers": [
-      "Curling"
-    ]
-  },
-  {
-    "id": "spo-28",
-    "category": "Sport",
-    "difficulty": 2,
-    "question": "Welke Rotterdamse club won in 1970 de Europacup I?",
-    "answers": [
-      "Feyenoord"
-    ]
-  },
-  {
-    "id": "spo-29",
-    "category": "Sport",
-    "difficulty": 2,
-    "question": "Welke Amsterdamse club won in 1995 de Champions League?",
-    "answers": [
-      "Ajax"
-    ]
-  },
-  {
-    "id": "spo-30",
+    "id": "spo-9",
     "category": "Sport",
     "difficulty": 1,
-    "question": "Welk land won het EK voetbal in 1988?",
+    "question": "Hoeveel meter is een rondje op een atletiekbaan?",
     "answers": [
-      "Nederland",
-      "Oranje"
+      "400",
+      "vierhonderd"
     ]
   },
   {
-    "id": "spo-31",
+    "id": "spo-10",
     "category": "Sport",
     "difficulty": 1,
-    "question": "Hoe heet het stadion van Feyenoord?",
+    "question": "In welke sport gebruikt men de term birdie?",
     "answers": [
-      "De Kuip"
+      "Golf"
     ]
   },
   {
-    "id": "spo-32",
-    "category": "Sport",
-    "difficulty": 2,
-    "question": "Hoe heet het stadion van PSV?",
-    "answers": [
-      "Philips Stadion",
-      "Philipsstadion"
-    ]
-  },
-  {
-    "id": "spo-33",
-    "category": "Sport",
-    "difficulty": 2,
-    "question": "Hoe lang is een marathon?",
-    "answers": [
-      "42,195 km",
-      "42.195 km",
-      "42195 meter"
-    ]
-  },
-  {
-    "id": "spo-34",
-    "category": "Sport",
-    "difficulty": 3,
-    "question": "Welke Belgische wielrenner won vijf keer de Tour de France?",
-    "answers": [
-      "Eddy Merckx",
-      "Merckx"
-    ]
-  },
-  {
-    "id": "spo-35",
+    "id": "spo-11",
     "category": "Sport",
     "difficulty": 1,
-    "question": "Om de hoeveel jaar worden de Olympische Zomerspelen gehouden?",
+    "question": "Wie won in 2023 voor de achtste keer de Ballon d'Or?",
     "answers": [
-      "4 jaar",
-      "vier jaar",
-      "om de 4 jaar"
+      "Lionel Messi",
+      "Messi"
     ]
   },
   {
-    "id": "spo-36",
+    "id": "spo-12",
     "category": "Sport",
     "difficulty": 1,
-    "question": "Hoeveel minuten duurt een voetbalwedstrijd?",
-    "answers": [
-      "90",
-      "negentig"
-    ]
-  },
-  {
-    "id": "spo-37",
-    "category": "Sport",
-    "difficulty": 2,
-    "question": "In welk land vond het WK voetbal van 1974 plaats?",
-    "answers": [
-      "West-Duitsland",
-      "Duitsland"
-    ]
-  },
-  {
-    "id": "spo-38",
-    "category": "Sport",
-    "difficulty": 2,
-    "question": "In welke stad staat het Olympisch Stadion uit 1928?",
-    "answers": [
-      "Amsterdam"
-    ]
-  },
-  {
-    "id": "spo-39",
-    "category": "Sport",
-    "difficulty": 3,
-    "question": "Welke Nederlandse schaatser won in 2022 olympisch goud op de 1000 meter?",
-    "answers": [
-      "Thomas Krol",
-      "Krol"
-    ]
-  },
-  {
-    "id": "spo-40",
-    "category": "Sport",
-    "difficulty": 3,
-    "question": "Welke Nederlandse wielrenster won in 2022 de Tour de France Femmes?",
-    "answers": [
-      "Annemiek van Vleuten",
-      "Van Vleuten"
-    ]
-  },
-  {
-    "id": "tv-1",
-    "category": "TV & Reality Drama",
-    "difficulty": 1,
-    "question": "Wie nam in 2016 de presentatie van Heel Holland Bakt over van Martine Bijl?",
-    "answers": [
-      "André van Duin",
-      "Van Duin"
-    ]
-  },
-  {
-    "id": "tv-2",
-    "category": "TV & Reality Drama",
-    "difficulty": 2,
-    "question": "Wie speelde Harry Potter in de gelijknamige films?",
-    "answers": [
-      "Daniel Radcliffe",
-      "Radcliffe"
-    ]
-  },
-  {
-    "id": "tv-3",
-    "category": "TV & Reality Drama",
-    "difficulty": 1,
-    "question": "Wie schreef de boeken over Harry Potter?",
-    "answers": [
-      "J.K. Rowling",
-      "Rowling"
-    ]
-  },
-  {
-    "id": "tv-4",
-    "category": "TV & Reality Drama",
-    "difficulty": 1,
-    "question": "Wie speelde Jack Dawson in de film Titanic?",
-    "answers": [
-      "Leonardo DiCaprio",
-      "DiCaprio"
-    ]
-  },
-  {
-    "id": "tv-5",
-    "category": "TV & Reality Drama",
-    "difficulty": 2,
-    "question": "Wie regisseerde de film Titanic?",
-    "answers": [
-      "James Cameron",
-      "Cameron"
-    ]
-  },
-  {
-    "id": "tv-6",
-    "category": "TV & Reality Drama",
-    "difficulty": 1,
-    "question": "Wie speelde de hoofdrol in Forrest Gump?",
-    "answers": [
-      "Tom Hanks",
-      "Hanks"
-    ]
-  },
-  {
-    "id": "tv-7",
-    "category": "TV & Reality Drama",
-    "difficulty": 3,
-    "question": "Welke film won in 2020 de Oscar voor Beste Film?",
-    "answers": [
-      "Parasite"
-    ]
-  },
-  {
-    "id": "tv-8",
-    "category": "TV & Reality Drama",
-    "difficulty": 2,
-    "question": "Welke film won in 2024 de Oscar voor Beste Film?",
-    "answers": [
-      "Oppenheimer"
-    ]
-  },
-  {
-    "id": "tv-9",
-    "category": "TV & Reality Drama",
-    "difficulty": 2,
-    "question": "Wie regisseerde de film Oppenheimer?",
-    "answers": [
-      "Christopher Nolan",
-      "Nolan"
-    ]
-  },
-  {
-    "id": "tv-10",
-    "category": "TV & Reality Drama",
-    "difficulty": 2,
-    "question": "Wie speelde de Joker in The Dark Knight?",
-    "answers": [
-      "Heath Ledger",
-      "Ledger"
-    ]
-  },
-  {
-    "id": "tv-11",
-    "category": "TV & Reality Drama",
-    "difficulty": 3,
-    "question": "Wie regisseerde de film The Godfather?",
-    "answers": [
-      "Francis Ford Coppola",
-      "Coppola"
-    ]
-  },
-  {
-    "id": "tv-12",
-    "category": "TV & Reality Drama",
-    "difficulty": 2,
-    "question": "Wie speelde Danny in de musicalfilm Grease?",
-    "answers": [
-      "John Travolta",
-      "Travolta"
-    ]
-  },
-  {
-    "id": "tv-13",
-    "category": "TV & Reality Drama",
-    "difficulty": 2,
-    "question": "Wie speelde Luke Skywalker in Star Wars?",
-    "answers": [
-      "Mark Hamill",
-      "Hamill"
-    ]
-  },
-  {
-    "id": "tv-14",
-    "category": "TV & Reality Drama",
-    "difficulty": 2,
-    "question": "Wie speelde de hoofdrol in The Martian?",
-    "answers": [
-      "Matt Damon",
-      "Damon"
-    ]
-  },
-  {
-    "id": "tv-15",
-    "category": "TV & Reality Drama",
-    "difficulty": 2,
-    "question": "Wie regisseerde de film Jaws?",
-    "answers": [
-      "Steven Spielberg",
-      "Spielberg"
-    ]
-  },
-  {
-    "id": "tv-16",
-    "category": "TV & Reality Drama",
-    "difficulty": 1,
-    "question": "Welke film van Steven Spielberg uit 1993 gaat over dinosauriërs in een pretpark?",
-    "answers": [
-      "Jurassic Park"
-    ]
-  },
-  {
-    "id": "tv-17",
-    "category": "TV & Reality Drama",
-    "difficulty": 1,
-    "question": "Wie speelde Kevin in de film Home Alone?",
-    "answers": [
-      "Macaulay Culkin",
-      "Culkin"
-    ]
-  },
-  {
-    "id": "tv-18",
-    "category": "TV & Reality Drama",
-    "difficulty": 1,
-    "question": "Welke Disney-animatiefilm uit 1994 gaat over een leeuwenwelp?",
-    "answers": [
-      "The Lion King",
-      "De Leeuwenkoning"
-    ]
-  },
-  {
-    "id": "tv-19",
-    "category": "TV & Reality Drama",
-    "difficulty": 1,
-    "question": "Welke Pixar-film uit 1995 gaat over speelgoed dat tot leven komt?",
-    "answers": [
-      "Toy Story"
-    ]
-  },
-  {
-    "id": "tv-20",
-    "category": "TV & Reality Drama",
-    "difficulty": 1,
-    "question": "Welke Disney-film uit 2013 gaat over de zussen Elsa en Anna?",
-    "answers": [
-      "Frozen"
-    ]
-  },
-  {
-    "id": "tv-21",
-    "category": "TV & Reality Drama",
-    "difficulty": 2,
-    "question": "In welke Netflix-serie speelt het meisje Eleven een hoofdrol?",
-    "answers": [
-      "Stranger Things"
-    ]
-  },
-  {
-    "id": "tv-22",
-    "category": "TV & Reality Drama",
-    "difficulty": 1,
-    "question": "In welke serie vecht de familie Stark om de IJzeren Troon?",
-    "answers": [
-      "Game of Thrones"
-    ]
-  },
-  {
-    "id": "tv-23",
-    "category": "TV & Reality Drama",
-    "difficulty": 2,
-    "question": "Wie speelde Tyrion Lannister in Game of Thrones?",
-    "answers": [
-      "Peter Dinklage",
-      "Dinklage"
-    ]
-  },
-  {
-    "id": "tv-24",
-    "category": "TV & Reality Drama",
-    "difficulty": 2,
-    "question": "Hoe heet de Spaanse hitserie over een overval op de Koninklijke Munt?",
-    "answers": [
-      "La Casa de Papel",
-      "Money Heist"
-    ]
-  },
-  {
-    "id": "tv-25",
-    "category": "TV & Reality Drama",
-    "difficulty": 3,
-    "question": "Hoe heet de Britse komedieserie over een hotel?",
-    "answers": [
-      "Fawlty Towers"
-    ]
-  },
-  {
-    "id": "tv-26",
-    "category": "TV & Reality Drama",
-    "difficulty": 2,
-    "question": "Wie presenteerde Top Gear jarenlang samen met Richard Hammond en James May?",
-    "answers": [
-      "Jeremy Clarkson",
-      "Clarkson"
-    ]
-  },
-  {
-    "id": "tv-27",
-    "category": "TV & Reality Drama",
-    "difficulty": 1,
-    "question": "Wie is bekend als verteller van natuurfilms als Planet Earth?",
-    "answers": [
-      "David Attenborough",
-      "Attenborough"
-    ]
-  },
-  {
-    "id": "tv-28",
-    "category": "TV & Reality Drama",
-    "difficulty": 3,
-    "question": "Welke Britse soap speelt zich af in de fictieve wijk Walford?",
-    "answers": [
-      "EastEnders"
-    ]
-  },
-  {
-    "id": "tv-29",
-    "category": "TV & Reality Drama",
-    "difficulty": 2,
-    "question": "Hoe heet de Australische soapserie over de bewoners van Ramsay Street?",
-    "answers": [
-      "Neighbours",
-      "Buren"
-    ]
-  },
-  {
-    "id": "tv-30",
-    "category": "TV & Reality Drama",
-    "difficulty": 2,
-    "question": "Welke acteur speelt Sheldon in The Big Bang Theory?",
-    "answers": [
-      "Jim Parsons",
-      "Parsons"
-    ]
-  },
-  {
-    "id": "tv-31",
-    "category": "TV & Reality Drama",
-    "difficulty": 1,
-    "question": "Hoe heet de Amerikaanse sitcom over zes vrienden in New York?",
-    "answers": [
-      "Friends"
-    ]
-  },
-  {
-    "id": "tv-32",
-    "category": "TV & Reality Drama",
-    "difficulty": 2,
-    "question": "Hoe heet het café in de sitcom Friends?",
-    "answers": [
-      "Central Perk"
-    ]
-  },
-  {
-    "id": "tv-33",
-    "category": "TV & Reality Drama",
-    "difficulty": 1,
-    "question": "Hoe heet de tekenfilmserie over de familie Simpson in Springfield?",
-    "answers": [
-      "The Simpsons",
-      "De Simpsons"
-    ]
-  },
-  {
-    "id": "tv-34",
-    "category": "TV & Reality Drama",
-    "difficulty": 2,
-    "question": "Welke Nederlandse acteur speelde de hoofdrol in de film Amsterdamned?",
-    "answers": [
-      "Huub Stapel",
-      "Stapel"
-    ]
-  },
-  {
-    "id": "tv-35",
-    "category": "TV & Reality Drama",
-    "difficulty": 1,
-    "question": "Wie speelde de hoofdrol in de film Pretty Woman?",
-    "answers": [
-      "Julia Roberts",
-      "Roberts"
-    ]
-  },
-  {
-    "id": "tv-36",
-    "category": "TV & Reality Drama",
-    "difficulty": 2,
-    "question": "Wie speelt Miranda Priestly in de film The Devil Wears Prada?",
-    "answers": [
-      "Meryl Streep",
-      "Streep"
-    ]
-  },
-  {
-    "id": "tv-37",
-    "category": "TV & Reality Drama",
-    "difficulty": 2,
-    "question": "Welke Japanse animatiestudio maakte de film Spirited Away?",
-    "answers": [
-      "Studio Ghibli",
-      "Ghibli"
-    ]
-  },
-  {
-    "id": "tv-38",
-    "category": "TV & Reality Drama",
-    "difficulty": 2,
-    "question": "Welke film van Quentin Tarantino uit 1994 draait om twee huurmoordenaars?",
-    "answers": [
-      "Pulp Fiction"
-    ]
-  },
-  {
-    "id": "tv-39",
-    "category": "TV & Reality Drama",
-    "difficulty": 2,
-    "question": "Hoe heet de Britse sciencefictionserie over een tijdreiziger in een blauwe telefooncel?",
-    "answers": [
-      "Doctor Who"
-    ]
-  },
-  {
-    "id": "tv-40",
-    "category": "TV & Reality Drama",
-    "difficulty": 1,
-    "question": "In welke realityserie proberen deelnemers op een onbewoond eiland te overleven?",
-    "answers": [
-      "Expeditie Robinson",
-      "Robinson"
-    ]
-  },
-  {
-    "id": "pop-1",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 1,
-    "question": "Wie zong de hit Happy uit 2013?",
-    "answers": [
-      "Pharrell Williams",
-      "Pharrell"
-    ]
-  },
-  {
-    "id": "pop-2",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 2,
-    "question": "Welke Nederlandse dj maakte de hit This Is What It Feels Like?",
-    "answers": [
-      "Armin van Buuren",
-      "Armin"
-    ]
-  },
-  {
-    "id": "pop-3",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 2,
-    "question": "Welke Nederlandse zanger zong de hit Het is een nacht?",
-    "answers": [
-      "Guus Meeuwis",
-      "Meeuwis"
-    ]
-  },
-  {
-    "id": "pop-4",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 1,
-    "question": "Welke Nederlandse zanger zong de hit Dromen zijn bedrog?",
-    "answers": [
-      "Marco Borsato",
-      "Borsato"
-    ]
-  },
-  {
-    "id": "pop-5",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 1,
-    "question": "Wie zong de hit Zij gelooft in mij?",
-    "answers": [
-      "André Hazes",
-      "Hazes"
-    ]
-  },
-  {
-    "id": "pop-6",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 2,
-    "question": "Wie zong de hit Het regent zonnestralen?",
-    "answers": [
-      "Acda en de Munnik",
-      "Acda & de Munnik"
-    ]
-  },
-  {
-    "id": "pop-7",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 2,
-    "question": "Welke Nederlandse band scoorde de hit I Would Stay?",
-    "answers": [
-      "Krezip"
-    ]
-  },
-  {
-    "id": "pop-8",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 1,
-    "question": "Welke Nederlandse band scoorde de hit Sinds 1 dag of 2?",
-    "answers": [
-      "Doe Maar"
-    ]
-  },
-  {
-    "id": "pop-9",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 3,
-    "question": "Wie was de zanger van Doe Maar?",
-    "answers": [
-      "Henny Vrienten",
-      "Vrienten"
-    ]
-  },
-  {
-    "id": "pop-10",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 2,
-    "question": "Welke Nederlandse formatie deed in 2014 mee aan het Eurovisiesongfestival met Calm After the Storm?",
-    "answers": [
-      "The Common Linnets",
-      "Common Linnets"
-    ]
-  },
-  {
-    "id": "pop-11",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 2,
-    "question": "Welke Nederlandse band scoorde met Geike Arnaert de hit Zoutelande?",
-    "answers": [
-      "BLØF",
-      "Blof"
-    ]
-  },
-  {
-    "id": "pop-12",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 3,
-    "question": "Wie zong de hit Liefde van later?",
-    "answers": [
-      "Herman van Veen",
-      "Van Veen"
-    ]
-  },
-  {
-    "id": "pop-13",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 1,
-    "question": "Wie zong de hit Umbrella?",
-    "answers": [
-      "Rihanna"
-    ]
-  },
-  {
-    "id": "pop-14",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 2,
-    "question": "Wie zong de hit Single Ladies?",
-    "answers": [
-      "Beyoncé",
-      "Beyonce"
-    ]
-  },
-  {
-    "id": "pop-15",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 1,
-    "question": "Welke groep zong de hit Wannabe?",
-    "answers": [
-      "Spice Girls"
-    ]
-  },
-  {
-    "id": "pop-16",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 2,
-    "question": "Welke Britse band zong de hit Creep?",
-    "answers": [
-      "Radiohead"
-    ]
-  },
-  {
-    "id": "pop-17",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 2,
-    "question": "Wie zong de hit I Will Always Love You?",
-    "answers": [
-      "Whitney Houston",
-      "Houston"
-    ]
-  },
-  {
-    "id": "pop-18",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 2,
-    "question": "Wie zong de hit Imagine?",
-    "answers": [
-      "John Lennon",
-      "Lennon"
-    ]
-  },
-  {
-    "id": "pop-19",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 2,
-    "question": "Wie zong de hit Nothing Compares 2 U?",
-    "answers": [
-      "Sinéad O'Connor",
-      "Sinead O'Connor"
-    ]
-  },
-  {
-    "id": "pop-20",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 2,
-    "question": "Wie zong de hit Angels?",
-    "answers": [
-      "Robbie Williams",
-      "Williams"
-    ]
-  },
-  {
-    "id": "pop-21",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 2,
-    "question": "Wie zong de hit Watermelon Sugar?",
-    "answers": [
-      "Harry Styles",
-      "Styles"
-    ]
-  },
-  {
-    "id": "pop-22",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 2,
-    "question": "Welke Canadese zanger scoorde de hit Baby?",
-    "answers": [
-      "Justin Bieber",
-      "Bieber"
-    ]
-  },
-  {
-    "id": "pop-23",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 2,
-    "question": "Wie zong de hit Havana?",
-    "answers": [
-      "Camila Cabello",
-      "Cabello"
-    ]
-  },
-  {
-    "id": "pop-24",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 2,
-    "question": "Wie zong de hit Despacito?",
-    "answers": [
-      "Luis Fonsi",
-      "Fonsi"
-    ]
-  },
-  {
-    "id": "pop-25",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 1,
-    "question": "Welke Colombiaanse zangeres scoorde de hit Waka Waka?",
-    "answers": [
-      "Shakira"
-    ]
-  },
-  {
-    "id": "pop-26",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 3,
-    "question": "Wie is de zanger van Imagine Dragons?",
-    "answers": [
-      "Dan Reynolds",
-      "Reynolds"
-    ]
-  },
-  {
-    "id": "pop-27",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 3,
-    "question": "Welke Amerikaanse rockband bracht Sweet Child o' Mine uit?",
-    "answers": [
-      "Guns N' Roses",
-      "Guns and Roses"
-    ]
-  },
-  {
-    "id": "pop-28",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 2,
-    "question": "Welke Australische rockband bracht Highway to Hell uit?",
-    "answers": [
-      "AC/DC",
-      "ACDC"
-    ]
-  },
-  {
-    "id": "pop-29",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 3,
-    "question": "Wie is de zanger van Green Day?",
-    "answers": [
-      "Billie Joe Armstrong",
-      "Armstrong"
-    ]
-  },
-  {
-    "id": "pop-30",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 1,
-    "question": "Wie zong de hit Gangnam Style?",
-    "answers": [
-      "PSY",
-      "Psy"
-    ]
-  },
-  {
-    "id": "pop-31",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 2,
-    "question": "Wie zong de hit Old Town Road?",
-    "answers": [
-      "Lil Nas X"
-    ]
-  },
-  {
-    "id": "pop-32",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 2,
-    "question": "Welke artiest zong de hit Espresso?",
-    "answers": [
-      "Sabrina Carpenter",
-      "Carpenter"
-    ]
-  },
-  {
-    "id": "pop-33",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 2,
-    "question": "Wie zong de hit drivers license?",
-    "answers": [
-      "Olivia Rodrigo",
-      "Rodrigo"
-    ]
-  },
-  {
-    "id": "pop-34",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 1,
-    "question": "Uit welke boyband kwam Harry Styles?",
-    "answers": [
-      "One Direction",
-      "1D"
-    ]
-  },
-  {
-    "id": "pop-35",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 3,
-    "question": "Welke Amerikaanse metalband bracht in 1986 het album Master of Puppets uit?",
-    "answers": [
-      "Metallica"
-    ]
-  },
-  {
-    "id": "pop-36",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 2,
-    "question": "Wie is de zanger van Metallica?",
-    "answers": [
-      "James Hetfield",
-      "Hetfield"
-    ]
-  },
-  {
-    "id": "pop-37",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 3,
-    "question": "Wie zong de hit Zeg me dat het niet zo is?",
-    "answers": [
-      "Frank Boeijen",
-      "Boeijen"
-    ]
-  },
-  {
-    "id": "pop-38",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 2,
-    "question": "Wie zong de hit Someone You Loved?",
-    "answers": [
-      "Lewis Capaldi",
-      "Capaldi"
-    ]
-  },
-  {
-    "id": "pop-39",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 2,
-    "question": "Wie zong de hit Dance Monkey?",
-    "answers": [
-      "Tones and I",
-      "Tones and I"
-    ]
-  },
-  {
-    "id": "pop-40",
-    "category": "Popmuziek & Viral Memes",
-    "difficulty": 2,
-    "question": "Welke boyband zong de hit I Want It That Way?",
-    "answers": [
-      "Backstreet Boys",
-      "Backstreet Boys"
-    ]
-  },
-  {
-    "id": "int-1",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 1,
-    "question": "Welk bedrijf ontwikkelde Windows?",
-    "answers": [
-      "Microsoft"
-    ]
-  },
-  {
-    "id": "int-2",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 1,
-    "question": "Wie is de oprichter van Microsoft?",
-    "answers": [
-      "Bill Gates",
-      "Gates"
-    ]
-  },
-  {
-    "id": "int-3",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 1,
-    "question": "Wie is de oprichter van Facebook?",
-    "answers": [
-      "Mark Zuckerberg",
-      "Zuckerberg"
-    ]
-  },
-  {
-    "id": "int-4",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 2,
-    "question": "In welk jaar werd Facebook gelanceerd?",
-    "answers": [
-      "2004"
-    ]
-  },
-  {
-    "id": "int-5",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 2,
-    "question": "In welk jaar werd Instagram gelanceerd?",
-    "answers": [
-      "2010"
-    ]
-  },
-  {
-    "id": "int-6",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 1,
-    "question": "Welk bedrijf is eigenaar van Instagram?",
-    "answers": [
-      "Meta",
-      "Facebook"
-    ]
-  },
-  {
-    "id": "int-7",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 1,
-    "question": "Welk bedrijf maakt de iPhone?",
-    "answers": [
-      "Apple"
-    ]
-  },
-  {
-    "id": "int-8",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 1,
-    "question": "Wie is de oprichter van Apple?",
-    "answers": [
-      "Steve Jobs",
-      "Jobs"
-    ]
-  },
-  {
-    "id": "int-9",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 1,
-    "question": "Wie is de oprichter van Amazon?",
-    "answers": [
-      "Jeff Bezos",
-      "Bezos"
-    ]
-  },
-  {
-    "id": "int-10",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 1,
-    "question": "Welke zoekmachine is het populairst?",
-    "answers": [
-      "Google"
-    ]
-  },
-  {
-    "id": "int-11",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 2,
-    "question": "Welke e-maildienst is van Google?",
-    "answers": [
-      "Gmail"
-    ]
-  },
-  {
-    "id": "int-12",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 1,
-    "question": "Wat betekent 'www'?",
-    "answers": [
-      "World Wide Web"
-    ]
-  },
-  {
-    "id": "int-13",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 2,
-    "question": "Wie bedacht het World Wide Web?",
-    "answers": [
-      "Tim Berners-Lee",
-      "Berners-Lee"
-    ]
-  },
-  {
-    "id": "int-14",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 1,
-    "question": "Wat betekent AI?",
-    "answers": [
-      "Kunstmatige intelligentie",
-      "Artificial intelligence"
-    ]
-  },
-  {
-    "id": "int-15",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 2,
-    "question": "Wat betekent GPS?",
-    "answers": [
-      "Global Positioning System",
-      "Wereldwijd plaatsbepalingssysteem"
-    ]
-  },
-  {
-    "id": "int-16",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 2,
-    "question": "Wat betekent spam?",
-    "answers": [
-      "Ongewenste e-mail",
-      "Ongewenste email"
-    ]
-  },
-  {
-    "id": "int-17",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 1,
-    "question": "Wat betekent lol?",
-    "answers": [
-      "Laughing out loud"
-    ]
-  },
-  {
-    "id": "int-18",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 2,
-    "question": "Wat betekent FAQ?",
-    "answers": [
-      "Frequently asked questions",
-      "Veelgestelde vragen"
-    ]
-  },
-  {
-    "id": "int-19",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 2,
-    "question": "Wat betekent CEO?",
-    "answers": [
-      "Chief executive officer"
-    ]
-  },
-  {
-    "id": "int-20",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 1,
-    "question": "Wat betekent btw?",
-    "answers": [
-      "Belasting over de toegevoegde waarde",
-      "Omzetbelasting"
-    ]
-  },
-  {
-    "id": "int-21",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 3,
-    "question": "Wie is de bedenker van de programmeertaal C?",
-    "answers": [
-      "Dennis Ritchie",
-      "Ritchie"
-    ]
-  },
-  {
-    "id": "int-22",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 2,
-    "question": "Wie is de maker van Linux?",
-    "answers": [
-      "Linus Torvalds",
-      "Torvalds"
-    ]
-  },
-  {
-    "id": "int-23",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 3,
-    "question": "Welke programmeertaal ontwikkelde James Gosling?",
-    "answers": [
-      "Java"
-    ]
-  },
-  {
-    "id": "int-24",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 2,
-    "question": "Welk bedrijf ontwikkelde de programmeertaal Go?",
-    "answers": [
-      "Google"
-    ]
-  },
-  {
-    "id": "int-25",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 1,
-    "question": "Welk besturingssysteem voor smartphones is van Google?",
-    "answers": [
-      "Android"
-    ]
-  },
-  {
-    "id": "int-26",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 1,
-    "question": "Welke browser van Google gebruikt veel mensen?",
-    "answers": [
-      "Chrome"
-    ]
-  },
-  {
-    "id": "int-27",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 2,
-    "question": "In welk jaar werd Google opgericht?",
-    "answers": [
-      "1998"
-    ]
-  },
-  {
-    "id": "int-28",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 3,
-    "question": "Wie waren de oprichters van Google?",
-    "answers": [
-      "Larry Page en Sergey Brin",
-      "Page en Brin",
-      "Sergey Brin en Larry Page"
-    ]
-  },
-  {
-    "id": "int-29",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 3,
-    "question": "Hoe heet de Nederlandse toezichthouder op persoonsgegevens?",
-    "answers": [
-      "Autoriteit Persoonsgegevens",
-      "AP"
-    ]
-  },
-  {
-    "id": "int-30",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 1,
-    "question": "Hoe heet de Nederlandse betaalapp van ABN AMRO waarmee je vrienden om een bedrag kunt vragen?",
-    "answers": [
-      "Tikkie"
-    ]
-  },
-  {
-    "id": "int-31",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 2,
-    "question": "Welke app staat bekend om berichten die na het lezen verdwijnen?",
-    "answers": [
-      "Snapchat"
-    ]
-  },
-  {
-    "id": "int-32",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 2,
-    "question": "Op welke website kunnen programmeurs code delen?",
-    "answers": [
-      "GitHub",
-      "Github"
-    ]
-  },
-  {
-    "id": "int-33",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 1,
-    "question": "Welke Zweedse streamingdienst voor muziek werd in 2008 gelanceerd?",
-    "answers": [
-      "Spotify"
-    ]
-  },
-  {
-    "id": "int-34",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 3,
-    "question": "Wat betekent NSFW?",
-    "answers": [
-      "Not safe for work"
-    ]
-  },
-  {
-    "id": "int-35",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 2,
-    "question": "Wat betekent AFK?",
-    "answers": [
-      "Away from keyboard"
-    ]
-  },
-  {
-    "id": "int-36",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 1,
-    "question": "Wat betekent DM?",
-    "answers": [
-      "Direct message"
-    ]
-  },
-  {
-    "id": "int-37",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 2,
-    "question": "Wat betekent gg?",
-    "answers": [
-      "Good game"
-    ]
-  },
-  {
-    "id": "int-38",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 1,
-    "question": "Wat is de Nederlandse naam voor een grappige internetfoto?",
-    "answers": [
-      "Meme"
-    ]
-  },
-  {
-    "id": "int-39",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 1,
-    "question": "Hoe heet het bedrijf dat de PlayStation maakt?",
-    "answers": [
-      "Sony"
-    ]
-  },
-  {
-    "id": "int-40",
-    "category": "Internetcultuur & Actualiteit",
-    "difficulty": 1,
-    "question": "Wat betekent 'downloaden'?",
-    "answers": [
-      "Bestanden van internet halen",
-      "Ophalen van internet"
-    ]
-  },
-  {
-    "id": "bnl-1",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 1,
-    "question": "Wie werd in 2013 koning van Nederland?",
-    "answers": [
-      "Willem-Alexander",
-      "Willem Alexander"
-    ]
-  },
-  {
-    "id": "bnl-2",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 1,
-    "question": "Hoe heet de vrouw van koning Willem-Alexander?",
-    "answers": [
-      "Máxima",
-      "Maxima"
-    ]
-  },
-  {
-    "id": "bnl-3",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 2,
-    "question": "Wie is de vader van koning Willem-Alexander?",
-    "answers": [
-      "Prins Claus",
-      "Claus"
-    ]
-  },
-  {
-    "id": "bnl-4",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 1,
-    "question": "Welke Nederlandse astronaut ging in 2004 voor het eerst naar het ISS?",
-    "answers": [
-      "André Kuipers",
-      "Kuipers"
-    ]
-  },
-  {
-    "id": "bnl-5",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 2,
-    "question": "Wie vloog in 1985 als Nederlandse astronaut mee met de Challenger?",
-    "answers": [
-      "Wubbo Ockels",
-      "Ockels"
-    ]
-  },
-  {
-    "id": "bnl-6",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 3,
-    "question": "Welke Nederlandse schrijver schreef 'Nooit meer slapen'?",
-    "answers": [
-      "W.F. Hermans",
-      "Hermans",
-      "Willem Frederik Hermans"
-    ]
-  },
-  {
-    "id": "bnl-7",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 2,
-    "question": "Wie schreef het boek 'Oorlogswinter'?",
-    "answers": [
-      "Jan Terlouw",
-      "Terlouw"
-    ]
-  },
-  {
-    "id": "bnl-8",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 3,
-    "question": "Wie schreef het gedicht 'De Achttien Doden'?",
-    "answers": [
-      "Jan Campert",
-      "Campert"
-    ]
-  },
-  {
-    "id": "bnl-9",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 2,
-    "question": "Naar welke Nederlandse ontdekkingsreiziger is het eiland Tasmanië genoemd?",
-    "answers": [
-      "Abel Tasman",
-      "Tasman"
-    ]
-  },
-  {
-    "id": "bnl-10",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 3,
-    "question": "Welke Nederlandse componist schreef 'Canto Ostinato'?",
-    "answers": [
-      "Simeon ten Holt",
-      "Ten Holt"
-    ]
-  },
-  {
-    "id": "bnl-11",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 2,
-    "question": "Wie was de Nederlandse premier tijdens de Tweede Wereldoorlog in Londen?",
-    "answers": [
-      "Pieter Gerbrandy",
-      "Gerbrandy"
-    ]
-  },
-  {
-    "id": "bnl-12",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 2,
-    "question": "Welke Nederlandse ondernemers richtten Philips op?",
-    "answers": [
-      "Gerard en Anton Philips",
-      "De broers Philips",
-      "Gerard Philips en Anton Philips",
-      "Anton en Gerard Philips"
-    ]
-  },
-  {
-    "id": "bnl-13",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 2,
-    "question": "Wie won in 1971, 1973 en 1974 de Ballon d'Or?",
-    "answers": [
-      "Johan Cruijff",
-      "Cruijff",
-      "Cruyff"
-    ]
-  },
-  {
-    "id": "bnl-14",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 3,
-    "question": "Welke Nederlandse wielrenner won in 1980 de Tour de France?",
-    "answers": [
-      "Joop Zoetemelk",
-      "Zoetemelk"
-    ]
-  },
-  {
-    "id": "bnl-15",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 3,
-    "question": "Wie schreef de roman 'De Wetten'?",
-    "answers": [
-      "Connie Palmen",
-      "Palmen"
-    ]
-  },
-  {
-    "id": "bnl-16",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 2,
-    "question": "Wie presenteerde jarenlang het Sinterklaasjournaal?",
-    "answers": [
-      "Dieuwertje Blok",
-      "Blok"
-    ]
-  },
-  {
-    "id": "bnl-17",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 2,
-    "question": "Welk presentatieduo presenteerde het kinderprogramma Telekids?",
-    "answers": [
-      "Carlo Boszhard en Irene Moors",
-      "Carlo en Irene",
-      "Irene Moors en Carlo Boszhard"
-    ]
-  },
-  {
-    "id": "bnl-18",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 3,
-    "question": "Wie tekende de Nederlandse strip 'Jan, Jans en de kinderen'?",
-    "answers": [
-      "Jan Kruis",
-      "Kruis"
-    ]
-  },
-  {
-    "id": "bnl-19",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 3,
-    "question": "Welke Nederlandse arts won in 1924 de Nobelprijs voor de Geneeskunde?",
-    "answers": [
-      "Willem Einthoven",
-      "Einthoven"
-    ]
-  },
-  {
-    "id": "bnl-20",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 3,
-    "question": "Welke Duitse natuurkundige won in 1901 de eerste Nobelprijs voor de Natuurkunde?",
-    "answers": [
-      "Röntgen",
-      "Wilhelm Röntgen",
-      "Roentgen"
-    ]
-  },
-  {
-    "id": "bnl-21",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 3,
-    "question": "Welke Nederlandse wetenschapper verbeterde in de zeventiende eeuw de microscoop?",
-    "answers": [
-      "Antoni van Leeuwenhoek",
-      "Van Leeuwenhoek"
-    ]
-  },
-  {
-    "id": "bnl-22",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 3,
-    "question": "Wie was de Nederlandse minister-president van 1973 tot 1977?",
-    "answers": [
-      "Joop den Uyl",
-      "Den Uyl"
-    ]
-  },
-  {
-    "id": "bnl-23",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 3,
-    "question": "Wie was de Nederlandse minister-president van 1982 tot 1994?",
-    "answers": [
-      "Ruud Lubbers",
-      "Lubbers"
-    ]
-  },
-  {
-    "id": "bnl-24",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 2,
-    "question": "Wie werd in 2002 minister-president van Nederland?",
-    "answers": [
-      "Jan Peter Balkenende",
-      "Balkenende"
-    ]
-  },
-  {
-    "id": "bnl-25",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 2,
-    "question": "Wie schreef de roman 'Turks fruit'?",
-    "answers": [
-      "Jan Wolkers",
-      "Wolkers"
-    ]
-  },
-  {
-    "id": "bnl-26",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 3,
-    "question": "Wie schreef de roman 'De kleine blonde dood'?",
-    "answers": [
-      "Boudewijn Büch",
-      "Büch"
-    ]
-  },
-  {
-    "id": "bnl-27",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 3,
-    "question": "Wie schreef het toneelstuk 'Op Hoop van Zegen'?",
-    "answers": [
-      "Herman Heijermans",
-      "Heijermans"
-    ]
-  },
-  {
-    "id": "bnl-28",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 3,
-    "question": "Wie schreef de roman 'De stille kracht'?",
-    "answers": [
-      "Louis Couperus",
-      "Couperus"
-    ]
-  },
-  {
-    "id": "bnl-29",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 3,
-    "question": "Wie schreef de roman 'De avond is ongemak'?",
-    "answers": [
-      "Marieke Lucas Rijneveld",
-      "Rijneveld"
-    ]
-  },
-  {
-    "id": "bnl-30",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 3,
-    "question": "Wie schreef de roman 'Joe Speedboot'?",
-    "answers": [
-      "Tommy Wieringa",
-      "Wieringa"
-    ]
-  },
-  {
-    "id": "bnl-31",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 3,
-    "question": "Welke Nederlandse regisseur maakte de film 'De Lift'?",
-    "answers": [
-      "Dick Maas",
-      "Maas"
-    ]
-  },
-  {
-    "id": "bnl-32",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 2,
-    "question": "Wie presenteerde jarenlang het radioprogramma De Avondspits?",
-    "answers": [
-      "Frits Spits",
-      "Spits"
-    ]
-  },
-  {
-    "id": "bnl-33",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 3,
-    "question": "Wie schreef de kinderboeken over De Kleine Kapitein?",
-    "answers": [
-      "Paul Biegel",
-      "Biegel"
-    ]
-  },
-  {
-    "id": "bnl-34",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 1,
-    "question": "Wie schreef het kinderboek 'Pluk van de Petteflet'?",
-    "answers": [
-      "Annie M.G. Schmidt",
-      "Annie Schmidt",
-      "Schmidt"
-    ]
-  },
-  {
-    "id": "bnl-35",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 3,
-    "question": "Wie schreef het jeugdboek 'De brief voor de koning'?",
-    "answers": [
-      "Tonke Dragt",
-      "Dragt"
-    ]
-  },
-  {
-    "id": "bnl-36",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 3,
-    "question": "Wie schreef het jeugdboek 'De scheepsjongens van Bontekoe'?",
-    "answers": [
-      "Johan Fabricius",
-      "Fabricius"
-    ]
-  },
-  {
-    "id": "bnl-37",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 2,
-    "question": "Welke Nederlandse turner won in 2012 olympisch goud op rekstok?",
-    "answers": [
-      "Epke Zonderland",
-      "Zonderland"
-    ]
-  },
-  {
-    "id": "bnl-38",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 3,
-    "question": "Welke Nederlandse vliegtuigbouwer richtte in 1919 een eigen vliegtuigfabriek op?",
-    "answers": [
-      "Anthony Fokker",
-      "Fokker"
-    ]
-  },
-  {
-    "id": "bnl-39",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 2,
-    "question": "Welke Nederlandse band scoorde de hit Love You More?",
-    "answers": [
-      "Racoon",
-      "Racoon"
-    ]
-  },
-  {
-    "id": "bnl-40",
-    "category": "Bekende Nederlanders & Culthelden",
-    "difficulty": 3,
-    "question": "Welke Nederlandse scheikundige won in 1901 de eerste Nobelprijs voor de Scheikunde?",
-    "answers": [
-      "Jacobus van 't Hoff",
-      "Van 't Hoff"
-    ]
-  },
-  {
-    "id": "mem-1",
-    "category": "Memes",
-    "difficulty": 2,
-    "question": "Welk hondenras is het gezicht van de meme 'Doge'?",
-    "answers": [
-      "Shiba Inu",
-      "Shiba"
-    ]
-  },
-  {
-    "id": "mem-2",
-    "category": "Memes",
-    "difficulty": 2,
-    "question": "Hoe heet de beroemde chagrijnige kat uit de internetmemes?",
-    "answers": [
-      "Grumpy Cat"
-    ]
-  },
-  {
-    "id": "mem-3",
-    "category": "Memes",
-    "difficulty": 2,
-    "question": "Welk liedje wordt gebruikt om iemand online te 'rickrollen'?",
-    "answers": [
-      "Never Gonna Give You Up"
-    ]
-  },
-  {
-    "id": "mem-4",
-    "category": "Memes",
-    "difficulty": 1,
-    "question": "Welke zin hoort bij de meme van een hondje in een brandend huis?",
-    "answers": [
-      "This is fine"
-    ]
-  },
-  {
-    "id": "mem-5",
-    "category": "Memes",
-    "difficulty": 2,
-    "question": "Hoe heet de dansende regenboogkat uit de vroege internetmemes?",
-    "answers": [
-      "Nyan Cat"
-    ]
-  },
-  {
-    "id": "mem-6",
-    "category": "Memes",
-    "difficulty": 2,
-    "question": "Hoe heet het grijnzende gezicht dat symbool staat voor online plagen?",
-    "answers": [
-      "Trollface"
-    ]
-  },
-  {
-    "id": "mem-7",
-    "category": "Memes",
-    "difficulty": 3,
-    "question": "Hoe heet de peuter die een vuistje balt op het strand in een bekende meme?",
-    "answers": [
-      "Success Kid"
-    ]
-  },
-  {
-    "id": "mem-8",
-    "category": "Memes",
-    "difficulty": 3,
-    "question": "Hoe heet de witte kat uit de meme waarin een vrouw tegen haar schreeuwt?",
-    "answers": [
-      "Smudge"
-    ]
-  },
-  {
-    "id": "mem-9",
-    "category": "Memes",
-    "difficulty": 3,
-    "question": "Hoe heet de kat die in een vroege viral video op een piano speelt?",
-    "answers": [
-      "Keyboard Cat"
-    ]
-  },
-  {
-    "id": "mem-10",
-    "category": "Memes",
-    "difficulty": 2,
-    "question": "Welke Noorse broers scoorden in 2013 een virale hit over dierengeluiden?",
-    "answers": [
-      "Ylvis"
-    ]
-  },
-  {
-    "id": "mem-11",
-    "category": "Memes",
-    "difficulty": 2,
-    "question": "Wat betekent het Engelse internetwoord 'cringe'?",
-    "answers": [
-      "Plaatsvervangende schaamte",
-      "Schaamte"
-    ]
-  },
-  {
-    "id": "mem-12",
-    "category": "Memes",
-    "difficulty": 2,
-    "question": "Wat betekent het Engelse internetwoord 'goat'?",
-    "answers": [
-      "Greatest of all time",
-      "Grootste aller tijden"
-    ]
-  },
-  {
-    "id": "mem-13",
-    "category": "Memes",
-    "difficulty": 3,
-    "question": "Wat betekent de afkorting 'IMO'?",
-    "answers": [
-      "In my opinion",
-      "Naar mijn mening"
-    ]
-  },
-  {
-    "id": "mem-14",
-    "category": "Memes",
-    "difficulty": 1,
-    "question": "Welk blokkenbouwend computerspel is het bestverkochte ter wereld?",
-    "answers": [
-      "Minecraft"
-    ]
-  },
-  {
-    "id": "mem-15",
-    "category": "Memes",
-    "difficulty": 3,
-    "question": "Uit welk land komt het computerspel Minecraft?",
-    "answers": [
-      "Zweden",
-      "Sweden"
-    ]
-  },
-  {
-    "id": "mem-16",
-    "category": "Memes",
-    "difficulty": 1,
-    "question": "Welk spel met vallende blokjes is sinds de jaren tachtig beroemd?",
-    "answers": [
-      "Tetris"
-    ]
-  },
-  {
-    "id": "mem-17",
-    "category": "Memes",
-    "difficulty": 1,
-    "question": "Hoe heet het gele muisje uit Pokémon?",
-    "answers": [
-      "Pikachu"
-    ]
-  },
-  {
-    "id": "mem-18",
-    "category": "Memes",
-    "difficulty": 1,
-    "question": "Uit welk land komt Pokémon?",
-    "answers": [
-      "Japan"
-    ]
-  },
-  {
-    "id": "mem-19",
-    "category": "Memes",
-    "difficulty": 1,
-    "question": "Welke bekende loodgieter is het gezicht van Nintendo?",
-    "answers": [
-      "Mario"
-    ]
-  },
-  {
-    "id": "mem-20",
-    "category": "Memes",
-    "difficulty": 2,
-    "question": "Welk spel werd in 2020 een rage met crewleden en bedriegers?",
-    "answers": [
-      "Among Us"
-    ]
-  },
-  {
-    "id": "mem-21",
-    "category": "Memes",
-    "difficulty": 2,
-    "question": "Welk spel van Epic Games werd een grote battle-royale hit?",
-    "answers": [
-      "Fortnite"
-    ]
-  },
-  {
-    "id": "mem-22",
-    "category": "Memes",
-    "difficulty": 2,
-    "question": "Hoe heet de Nederlandse snack van een krokante korst met ragout?",
-    "answers": [
-      "Kroket"
-    ]
-  },
-  {
-    "id": "mem-23",
-    "category": "Memes",
-    "difficulty": 1,
-    "question": "Wat hoort er traditioneel in een bitterbal?",
-    "answers": [
-      "Ragout"
-    ]
-  },
-  {
-    "id": "mem-24",
-    "category": "Memes",
-    "difficulty": 1,
-    "question": "Wat eten Nederlanders traditioneel met oud en nieuw?",
-    "answers": [
-      "Oliebollen"
-    ]
-  },
-  {
-    "id": "mem-25",
-    "category": "Memes",
-    "difficulty": 3,
-    "question": "Welke specerij is het duurste ter wereld per kilo?",
-    "answers": [
-      "Saffraan",
-      "Saffron"
-    ]
-  },
-  {
-    "id": "mem-26",
-    "category": "Memes",
-    "difficulty": 2,
-    "question": "Welke noten zitten er in pesto?",
-    "answers": [
-      "Pijnboompitten",
-      "Pine nuts"
-    ]
-  },
-  {
-    "id": "mem-27",
-    "category": "Memes",
-    "difficulty": 3,
-    "question": "Van welk graan wordt couscous gemaakt?",
-    "answers": [
-      "Tarwe",
-      "Durumtarwe"
-    ]
-  },
-  {
-    "id": "mem-28",
-    "category": "Memes",
-    "difficulty": 2,
-    "question": "Wat is het hoofdingrediënt van hummus?",
-    "answers": [
-      "Kikkererwten",
-      "Chickpeas"
-    ]
-  },
-  {
-    "id": "mem-29",
-    "category": "Memes",
-    "difficulty": 1,
-    "question": "Welke vrucht wordt gebruikt om wijn te maken?",
-    "answers": [
-      "Druiven",
-      "Druif"
-    ]
-  },
-  {
-    "id": "mem-30",
-    "category": "Memes",
-    "difficulty": 1,
-    "question": "Uit welk land komt de taco?",
-    "answers": [
-      "Mexico"
-    ]
-  },
-  {
-    "id": "mem-31",
-    "category": "Memes",
-    "difficulty": 2,
-    "question": "Welke Italiaanse kaas wordt vaak op pizza gebruikt?",
-    "answers": [
-      "Mozzarella"
-    ]
-  },
-  {
-    "id": "mem-32",
-    "category": "Memes",
-    "difficulty": 1,
-    "question": "Hoe heet het Japanse gerecht van rauwe vis?",
-    "answers": [
-      "Sashimi"
-    ]
-  },
-  {
-    "id": "mem-33",
-    "category": "Memes",
-    "difficulty": 2,
-    "question": "Uit welk land komt de schnitzel?",
-    "answers": [
-      "Oostenrijk",
-      "Austria"
-    ]
-  },
-  {
-    "id": "mem-34",
-    "category": "Memes",
-    "difficulty": 2,
-    "question": "Uit welk land komt het gerecht goulash?",
-    "answers": [
-      "Hongarije",
-      "Hungary"
-    ]
-  },
-  {
-    "id": "mem-35",
-    "category": "Memes",
-    "difficulty": 2,
-    "question": "Uit welk land komt het gerecht paella?",
+    "question": "Welk land kroonde zich in 2024 tot Europees kampioen voetbal?",
     "answers": [
       "Spanje",
       "Spain"
     ]
   },
   {
+    "id": "spo-13",
+    "category": "Sport",
+    "difficulty": 2,
+    "question": "Met hoeveel spelers staat een volleybalteam in het veld?",
+    "answers": [
+      "6",
+      "zes"
+    ]
+  },
+  {
+    "id": "spo-14",
+    "category": "Sport",
+    "difficulty": 2,
+    "question": "Hoeveel spelers heeft een honkbalploeg in het veld?",
+    "answers": [
+      "9",
+      "negen"
+    ]
+  },
+  {
+    "id": "spo-15",
+    "category": "Sport",
+    "difficulty": 2,
+    "question": "Hoeveel spelers telt een korfbalteam?",
+    "answers": [
+      "8",
+      "acht"
+    ]
+  },
+  {
+    "id": "spo-16",
+    "category": "Sport",
+    "difficulty": 2,
+    "question": "Welke kleuren hebben de olympische ringen?",
+    "answers": [
+      "Blauw, geel, zwart, groen en rood",
+      "Blauw, geel, zwart, groen, rood"
+    ]
+  },
+  {
+    "id": "spo-17",
+    "category": "Sport",
+    "difficulty": 2,
+    "question": "Welke tennisser veroverde in 2025 de titel op het gras van Wimbledon?",
+    "answers": [
+      "Jannik Sinner",
+      "Sinner"
+    ]
+  },
+  {
+    "id": "spo-18",
+    "category": "Sport",
+    "difficulty": 2,
+    "question": "In welke stad werden de Olympische Winterspelen van 2022 gehouden?",
+    "answers": [
+      "Peking",
+      "Beijing"
+    ]
+  },
+  {
+    "id": "spo-19",
+    "category": "Sport",
+    "difficulty": 2,
+    "question": "Wie won in 2022 olympisch goud op de 1500 meter schaatsen bij de mannen?",
+    "answers": [
+      "Kjeld Nuis",
+      "Nuis"
+    ]
+  },
+  {
+    "id": "spo-20",
+    "category": "Sport",
+    "difficulty": 2,
+    "question": "Welke Nederlandse schaatsster won in 2022 olympisch goud op de 3000 meter?",
+    "answers": [
+      "Irene Schouten",
+      "Schouten"
+    ]
+  },
+  {
+    "id": "spo-21",
+    "category": "Sport",
+    "difficulty": 2,
+    "question": "Welke Nederlandse darter won drie keer het PDC World Darts Championship?",
+    "answers": [
+      "Michael van Gerwen",
+      "Van Gerwen"
+    ]
+  },
+  {
+    "id": "spo-22",
+    "category": "Sport",
+    "difficulty": 2,
+    "question": "Hoeveel punten is een touchdown waard in American football?",
+    "answers": [
+      "6",
+      "zes"
+    ]
+  },
+  {
+    "id": "spo-23",
+    "category": "Sport",
+    "difficulty": 2,
+    "question": "Bij welke sport horen een bat en wickets?",
+    "answers": [
+      "Cricket"
+    ]
+  },
+  {
+    "id": "spo-24",
+    "category": "Sport",
+    "difficulty": 2,
+    "question": "Welke sport is de nationale sport van Japan?",
+    "answers": [
+      "Sumo",
+      "Sumoworstelen"
+    ]
+  },
+  {
+    "id": "spo-25",
+    "category": "Sport",
+    "difficulty": 2,
+    "question": "In welke stad werden de eerste moderne Olympische Spelen gehouden?",
+    "answers": [
+      "Athene",
+      "Athens"
+    ]
+  },
+  {
+    "id": "spo-26",
+    "category": "Sport",
+    "difficulty": 2,
+    "question": "In welk stadion speelt Ajax zijn thuiswedstrijden?",
+    "answers": [
+      "Johan Cruijff ArenA",
+      "Johan Cruyff ArenA",
+      "ArenA"
+    ]
+  },
+  {
+    "id": "spo-27",
+    "category": "Sport",
+    "difficulty": 2,
+    "question": "Wie is de topscorer aller tijden van de Eredivisie?",
+    "answers": [
+      "Willy van der Kuijlen",
+      "Van der Kuijlen"
+    ]
+  },
+  {
+    "id": "spo-28",
+    "category": "Sport",
+    "difficulty": 2,
+    "question": "Welke wielerronde eindigt in Milaan?",
+    "answers": [
+      "Giro d'Italia",
+      "Ronde van Italië"
+    ]
+  },
+  {
+    "id": "spo-29",
+    "category": "Sport",
+    "difficulty": 2,
+    "question": "Welke Nederlandse zwemster won in 2000 olympisch goud op de 100 meter vlinderslag?",
+    "answers": [
+      "Inge de Bruijn",
+      "De Bruijn"
+    ]
+  },
+  {
+    "id": "spo-30",
+    "category": "Sport",
+    "difficulty": 2,
+    "question": "Wie is de wereldrecordhouder op de 100 meter bij de mannen?",
+    "answers": [
+      "Usain Bolt",
+      "Bolt"
+    ]
+  },
+  {
+    "id": "spo-31",
+    "category": "Sport",
+    "difficulty": 3,
+    "question": "Welke renster won in 2024 de ronde voor vrouwen die in Frankrijk wordt verreden?",
+    "answers": [
+      "Kasia Niewiadoma",
+      "Niewiadoma"
+    ]
+  },
+  {
+    "id": "spo-32",
+    "category": "Sport",
+    "difficulty": 3,
+    "question": "In welk jaar werden de eerste moderne Olympische Spelen gehouden?",
+    "answers": [
+      "1896"
+    ]
+  },
+  {
+    "id": "spo-33",
+    "category": "Sport",
+    "difficulty": 3,
+    "question": "Wie was in 2024 de snelste man op de olympische marathon?",
+    "answers": [
+      "Tamirat Tola",
+      "Tola"
+    ]
+  },
+  {
+    "id": "spo-34",
+    "category": "Sport",
+    "difficulty": 3,
+    "question": "Welke stad was gastheer van de Olympische Zomerspelen in 2000?",
+    "answers": [
+      "Sydney"
+    ]
+  },
+  {
+    "id": "spo-35",
+    "category": "Sport",
+    "difficulty": 3,
+    "question": "Hoeveel keer won Usain Bolt olympisch goud op de 100 meter?",
+    "answers": [
+      "3",
+      "drie"
+    ]
+  },
+  {
+    "id": "spo-36",
+    "category": "Sport",
+    "difficulty": 3,
+    "question": "In welk jaar werd de eerste Tour de France verreden?",
+    "answers": [
+      "1903"
+    ]
+  },
+  {
+    "id": "spo-37",
+    "category": "Sport",
+    "difficulty": 3,
+    "question": "Wie won in 2024 de US Open bij de vrouwen?",
+    "answers": [
+      "Aryna Sabalenka",
+      "Sabalenka"
+    ]
+  },
+  {
+    "id": "spo-38",
+    "category": "Sport",
+    "difficulty": 3,
+    "question": "Welke trui draagt de leider in het algemeen klassement van de Tour de France?",
+    "answers": [
+      "Gele trui",
+      "Geel",
+      "Maillot jaune"
+    ]
+  },
+  {
+    "id": "spo-39",
+    "category": "Sport",
+    "difficulty": 3,
+    "question": "Hoeveel punten krijgt de winnaar van een Formule 1-race?",
+    "answers": [
+      "25",
+      "vijfentwintig"
+    ]
+  },
+  {
+    "id": "spo-40",
+    "category": "Sport",
+    "difficulty": 3,
+    "question": "Bij welke sport hoort de stand 40-40 die deuce wordt genoemd?",
+    "answers": [
+      "Tennis"
+    ]
+  },
+  {
+    "id": "tv-1",
+    "category": "TV & Reality Drama",
+    "difficulty": 1,
+    "question": "Welke film uit 1985 gaat over tijdreizen in een DeLorean?",
+    "answers": [
+      "Back to the Future"
+    ]
+  },
+  {
+    "id": "tv-2",
+    "category": "TV & Reality Drama",
+    "difficulty": 1,
+    "question": "Welke serie draait om een scheikundeleraar die methamfetamine maakt?",
+    "answers": [
+      "Breaking Bad"
+    ]
+  },
+  {
+    "id": "tv-3",
+    "category": "TV & Reality Drama",
+    "difficulty": 1,
+    "question": "Welke serie draait om een dodelijk kinderspel in Zuid-Korea?",
+    "answers": [
+      "Squid Game"
+    ]
+  },
+  {
+    "id": "tv-4",
+    "category": "TV & Reality Drama",
+    "difficulty": 1,
+    "question": "Welke Disney-film uit 1989 gaat over een zeemeermin?",
+    "answers": [
+      "The Little Mermaid",
+      "De Kleine Zeemeermin"
+    ]
+  },
+  {
+    "id": "tv-5",
+    "category": "TV & Reality Drama",
+    "difficulty": 1,
+    "question": "Welke Pixar-film uit 2009 gaat over een huis dat met ballonnen vliegt?",
+    "answers": [
+      "Up"
+    ]
+  },
+  {
+    "id": "tv-6",
+    "category": "TV & Reality Drama",
+    "difficulty": 1,
+    "question": "Welke Pixar-film uit 2003 gaat over een clownvis die zijn zoon zoekt?",
+    "answers": [
+      "Finding Nemo",
+      "Op zoek naar Nemo"
+    ]
+  },
+  {
+    "id": "tv-7",
+    "category": "TV & Reality Drama",
+    "difficulty": 1,
+    "question": "Welke animatiefilm uit 2001 gaat over een groene oger?",
+    "answers": [
+      "Shrek"
+    ]
+  },
+  {
+    "id": "tv-8",
+    "category": "TV & Reality Drama",
+    "difficulty": 1,
+    "question": "Welke Disney-film uit 1992 gaat over een geest in een lamp?",
+    "answers": [
+      "Aladdin"
+    ]
+  },
+  {
+    "id": "tv-9",
+    "category": "TV & Reality Drama",
+    "difficulty": 1,
+    "question": "Wie speelt de rol van drugskoning Ferry Bouman in Undercover?",
+    "answers": [
+      "Frank Lammers",
+      "Lammers"
+    ]
+  },
+  {
+    "id": "tv-10",
+    "category": "TV & Reality Drama",
+    "difficulty": 1,
+    "question": "Welke Nederlandse soapserie speelt zich af in het fictieve Gooise Meer?",
+    "answers": [
+      "Goede Tijden, Slechte Tijden",
+      "GTST"
+    ]
+  },
+  {
+    "id": "tv-11",
+    "category": "TV & Reality Drama",
+    "difficulty": 1,
+    "question": "Wie presenteerde jarenlang het misdaadprogramma Opgelicht?",
+    "answers": [
+      "Peter R. de Vries",
+      "De Vries"
+    ]
+  },
+  {
+    "id": "tv-12",
+    "category": "TV & Reality Drama",
+    "difficulty": 1,
+    "question": "Welke Amerikaanse komedieserie speelt zich af op kantoor bij Dunder Mifflin?",
+    "answers": [
+      "The Office"
+    ]
+  },
+  {
+    "id": "tv-13",
+    "category": "TV & Reality Drama",
+    "difficulty": 2,
+    "question": "Wie speelde Iron Man in de Marvel-films?",
+    "answers": [
+      "Robert Downey Jr.",
+      "Downey Jr.",
+      "Robert Downey Junior"
+    ]
+  },
+  {
+    "id": "tv-14",
+    "category": "TV & Reality Drama",
+    "difficulty": 2,
+    "question": "Wie speelde Captain Jack Sparrow in Pirates of the Caribbean?",
+    "answers": [
+      "Johnny Depp",
+      "Depp"
+    ]
+  },
+  {
+    "id": "tv-15",
+    "category": "TV & Reality Drama",
+    "difficulty": 2,
+    "question": "Wie speelde Neo in The Matrix?",
+    "answers": [
+      "Keanu Reeves",
+      "Reeves"
+    ]
+  },
+  {
+    "id": "tv-16",
+    "category": "TV & Reality Drama",
+    "difficulty": 2,
+    "question": "Wie speelde Michael Corleone in The Godfather?",
+    "answers": [
+      "Al Pacino",
+      "Pacino"
+    ]
+  },
+  {
+    "id": "tv-17",
+    "category": "TV & Reality Drama",
+    "difficulty": 2,
+    "question": "Welke film van Christopher Nolan draait om dromen binnen dromen?",
+    "answers": [
+      "Inception"
+    ]
+  },
+  {
+    "id": "tv-18",
+    "category": "TV & Reality Drama",
+    "difficulty": 2,
+    "question": "Welke actrice speelde Hermione in de Harry Potter-films?",
+    "answers": [
+      "Emma Watson",
+      "Watson"
+    ]
+  },
+  {
+    "id": "tv-19",
+    "category": "TV & Reality Drama",
+    "difficulty": 2,
+    "question": "Wie speelde Gandalf in The Lord of the Rings?",
+    "answers": [
+      "Ian McKellen",
+      "McKellen"
+    ]
+  },
+  {
+    "id": "tv-20",
+    "category": "TV & Reality Drama",
+    "difficulty": 2,
+    "question": "Wie regisseerde The Lord of the Rings?",
+    "answers": [
+      "Peter Jackson",
+      "Jackson"
+    ]
+  },
+  {
+    "id": "tv-21",
+    "category": "TV & Reality Drama",
+    "difficulty": 2,
+    "question": "Welke film uit 1999 draait om een jongen die dode mensen ziet?",
+    "answers": [
+      "The Sixth Sense"
+    ]
+  },
+  {
+    "id": "tv-22",
+    "category": "TV & Reality Drama",
+    "difficulty": 2,
+    "question": "Welke film uit 1993 draait om een man die steeds dezelfde dag beleeft?",
+    "answers": [
+      "Groundhog Day"
+    ]
+  },
+  {
+    "id": "tv-23",
+    "category": "TV & Reality Drama",
+    "difficulty": 2,
+    "question": "Wie speelde de hoofdrol in Groundhog Day?",
+    "answers": [
+      "Bill Murray",
+      "Murray"
+    ]
+  },
+  {
+    "id": "tv-24",
+    "category": "TV & Reality Drama",
+    "difficulty": 2,
+    "question": "Welke film uit 1980 van Stanley Kubrick speelt in een afgelegen hotel?",
+    "answers": [
+      "The Shining"
+    ]
+  },
+  {
+    "id": "tv-25",
+    "category": "TV & Reality Drama",
+    "difficulty": 2,
+    "question": "Wie speelde Jack Torrance in The Shining?",
+    "answers": [
+      "Jack Nicholson",
+      "Nicholson"
+    ]
+  },
+  {
+    "id": "tv-26",
+    "category": "TV & Reality Drama",
+    "difficulty": 2,
+    "question": "Wie speelde Marty McFly in Back to the Future?",
+    "answers": [
+      "Michael J. Fox",
+      "Fox"
+    ]
+  },
+  {
+    "id": "tv-27",
+    "category": "TV & Reality Drama",
+    "difficulty": 2,
+    "question": "Welke film uit 1994 vertelt het verhaal van Andy Dufresne in de gevangenis?",
+    "answers": [
+      "The Shawshank Redemption",
+      "Shawshank"
+    ]
+  },
+  {
+    "id": "tv-28",
+    "category": "TV & Reality Drama",
+    "difficulty": 2,
+    "question": "Wie speelde Walter White in Breaking Bad?",
+    "answers": [
+      "Bryan Cranston",
+      "Cranston"
+    ]
+  },
+  {
+    "id": "tv-29",
+    "category": "TV & Reality Drama",
+    "difficulty": 2,
+    "question": "Wie speelde Michael Scott in The Office?",
+    "answers": [
+      "Steve Carell",
+      "Carell"
+    ]
+  },
+  {
+    "id": "tv-30",
+    "category": "TV & Reality Drama",
+    "difficulty": 2,
+    "question": "Welke Nederlandse film uit 1977 van Paul Verhoeven speelt in de Tweede Wereldoorlog?",
+    "answers": [
+      "Soldaat van Oranje"
+    ]
+  },
+  {
+    "id": "tv-31",
+    "category": "TV & Reality Drama",
+    "difficulty": 3,
+    "question": "Wie regisseerde The Sixth Sense?",
+    "answers": [
+      "M. Night Shyamalan",
+      "Shyamalan"
+    ]
+  },
+  {
+    "id": "tv-32",
+    "category": "TV & Reality Drama",
+    "difficulty": 3,
+    "question": "Wie regisseerde The Shining?",
+    "answers": [
+      "Stanley Kubrick",
+      "Kubrick"
+    ]
+  },
+  {
+    "id": "tv-33",
+    "category": "TV & Reality Drama",
+    "difficulty": 3,
+    "question": "Wie speelde Andy Dufresne in The Shawshank Redemption?",
+    "answers": [
+      "Tim Robbins",
+      "Robbins"
+    ]
+  },
+  {
+    "id": "tv-34",
+    "category": "TV & Reality Drama",
+    "difficulty": 3,
+    "question": "Welke Britse komedieserie draait om drie mannen in een flat in Peckham?",
+    "answers": [
+      "Only Fools and Horses"
+    ]
+  },
+  {
+    "id": "tv-35",
+    "category": "TV & Reality Drama",
+    "difficulty": 3,
+    "question": "Welke film van Quentin Tarantino uit 2019 speelt in Hollywood?",
+    "answers": [
+      "Once Upon a Time in Hollywood"
+    ]
+  },
+  {
+    "id": "tv-36",
+    "category": "TV & Reality Drama",
+    "difficulty": 3,
+    "question": "Welke musicalfilm uit 2016 met Ryan Gosling en Emma Stone speelt in Los Angeles?",
+    "answers": [
+      "La La Land"
+    ]
+  },
+  {
+    "id": "tv-37",
+    "category": "TV & Reality Drama",
+    "difficulty": 3,
+    "question": "Welke absurdistische multiversumfilm won in 2023 de Oscar voor Beste Film?",
+    "answers": [
+      "Everything Everywhere All at Once"
+    ]
+  },
+  {
+    "id": "tv-38",
+    "category": "TV & Reality Drama",
+    "difficulty": 3,
+    "question": "Welke film over een horend kind van dove ouders won in 2022 de Oscar voor Beste Film?",
+    "answers": [
+      "CODA"
+    ]
+  },
+  {
+    "id": "tv-39",
+    "category": "TV & Reality Drama",
+    "difficulty": 3,
+    "question": "Wie speelde de titelrol in de televisieserie Floris?",
+    "answers": [
+      "Rutger Hauer",
+      "Hauer"
+    ]
+  },
+  {
+    "id": "tv-40",
+    "category": "TV & Reality Drama",
+    "difficulty": 3,
+    "question": "Welke Nederlandse zender zendt het NOS Journaal uit?",
+    "answers": [
+      "NPO 1",
+      "Nederland 1"
+    ]
+  },
+  {
+    "id": "pop-1",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 1,
+    "question": "Wie zong Blinding Lights?",
+    "answers": [
+      "The Weeknd",
+      "Weeknd"
+    ]
+  },
+  {
+    "id": "pop-2",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 1,
+    "question": "Wie zong Shape of You?",
+    "answers": [
+      "Ed Sheeran",
+      "Sheeran"
+    ]
+  },
+  {
+    "id": "pop-3",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 1,
+    "question": "Wie zong Rolling in the Deep?",
+    "answers": [
+      "Adele"
+    ]
+  },
+  {
+    "id": "pop-4",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 1,
+    "question": "Wie zong Bad Guy?",
+    "answers": [
+      "Billie Eilish",
+      "Eilish"
+    ]
+  },
+  {
+    "id": "pop-5",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 1,
+    "question": "Wie zong Poker Face?",
+    "answers": [
+      "Lady Gaga",
+      "Lady GaGa"
+    ]
+  },
+  {
+    "id": "pop-6",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 1,
+    "question": "Wie zong Shake It Off?",
+    "answers": [
+      "Taylor Swift",
+      "Swift"
+    ]
+  },
+  {
+    "id": "pop-7",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 1,
+    "question": "Welke band zong Bohemian Rhapsody?",
+    "answers": [
+      "Queen"
+    ]
+  },
+  {
+    "id": "pop-8",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 1,
+    "question": "Welke band zong Yellow?",
+    "answers": [
+      "Coldplay"
+    ]
+  },
+  {
+    "id": "pop-9",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 1,
+    "question": "Wie zong Like a Prayer?",
+    "answers": [
+      "Madonna"
+    ]
+  },
+  {
+    "id": "pop-10",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 1,
+    "question": "Wie zong Sweet Caroline?",
+    "answers": [
+      "Neil Diamond",
+      "Diamond"
+    ]
+  },
+  {
+    "id": "pop-11",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 1,
+    "question": "Wie zong Livin' on a Prayer?",
+    "answers": [
+      "Bon Jovi"
+    ]
+  },
+  {
+    "id": "pop-12",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 1,
+    "question": "Wie zong I Will Survive?",
+    "answers": [
+      "Gloria Gaynor",
+      "Gaynor"
+    ]
+  },
+  {
+    "id": "pop-13",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 2,
+    "question": "Welke band zong Wonderwall?",
+    "answers": [
+      "Oasis"
+    ]
+  },
+  {
+    "id": "pop-14",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 2,
+    "question": "Welke band bracht Smells Like Teen Spirit uit?",
+    "answers": [
+      "Nirvana"
+    ]
+  },
+  {
+    "id": "pop-15",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 2,
+    "question": "Welke band bracht Mr. Brightside uit?",
+    "answers": [
+      "The Killers",
+      "Killers"
+    ]
+  },
+  {
+    "id": "pop-16",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 2,
+    "question": "Wie zong Believe?",
+    "answers": [
+      "Cher"
+    ]
+  },
+  {
+    "id": "pop-17",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 2,
+    "question": "Wie zong Sweet Dreams (Are Made of This)?",
+    "answers": [
+      "Eurythmics"
+    ]
+  },
+  {
+    "id": "pop-18",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 2,
+    "question": "Welke band zong Take On Me?",
+    "answers": [
+      "a-ha",
+      "Aha"
+    ]
+  },
+  {
+    "id": "pop-19",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 2,
+    "question": "Welke band zong Don't Stop Believin'?",
+    "answers": [
+      "Journey"
+    ]
+  },
+  {
+    "id": "pop-20",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 2,
+    "question": "Welke band zong Africa?",
+    "answers": [
+      "Toto"
+    ]
+  },
+  {
+    "id": "pop-21",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 2,
+    "question": "Wie zong Careless Whisper?",
+    "answers": [
+      "George Michael",
+      "Michael"
+    ]
+  },
+  {
+    "id": "pop-22",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 2,
+    "question": "Wie zong Girls Just Want to Have Fun?",
+    "answers": [
+      "Cyndi Lauper",
+      "Lauper"
+    ]
+  },
+  {
+    "id": "pop-23",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 2,
+    "question": "Wie zong Eye of the Tiger?",
+    "answers": [
+      "Survivor"
+    ]
+  },
+  {
+    "id": "pop-24",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 2,
+    "question": "Welke band zong Every Breath You Take?",
+    "answers": [
+      "The Police",
+      "Police"
+    ]
+  },
+  {
+    "id": "pop-25",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 2,
+    "question": "Welke band zong The Sound of Silence?",
+    "answers": [
+      "Simon & Garfunkel",
+      "Simon and Garfunkel"
+    ]
+  },
+  {
+    "id": "pop-26",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 2,
+    "question": "Wie zong Like a Rolling Stone?",
+    "answers": [
+      "Bob Dylan",
+      "Dylan"
+    ]
+  },
+  {
+    "id": "pop-27",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 2,
+    "question": "Wie zong Born to Run?",
+    "answers": [
+      "Bruce Springsteen",
+      "Springsteen"
+    ]
+  },
+  {
+    "id": "pop-28",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 2,
+    "question": "Wie zong Stand by Me?",
+    "answers": [
+      "Ben E. King",
+      "King"
+    ]
+  },
+  {
+    "id": "pop-29",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 2,
+    "question": "Wie zong The Twist?",
+    "answers": [
+      "Chubby Checker",
+      "Checker"
+    ]
+  },
+  {
+    "id": "pop-30",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 2,
+    "question": "Welke Nederlandse band zong Radar Love?",
+    "answers": [
+      "Golden Earring"
+    ]
+  },
+  {
+    "id": "pop-31",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 3,
+    "question": "Welke hit van Kate Bush werd in 2022 viral door Stranger Things?",
+    "answers": [
+      "Running Up That Hill"
+    ]
+  },
+  {
+    "id": "pop-32",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 3,
+    "question": "Welke hit van Fleetwood Mac werd in 2020 opnieuw viral op TikTok?",
+    "answers": [
+      "Dreams"
+    ]
+  },
+  {
+    "id": "pop-33",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 3,
+    "question": "Wie zong Total Eclipse of the Heart?",
+    "answers": [
+      "Bonnie Tyler",
+      "Tyler"
+    ]
+  },
+  {
+    "id": "pop-34",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 3,
+    "question": "Welke Nederlandse band zong Op Fietse?",
+    "answers": [
+      "Skik"
+    ]
+  },
+  {
+    "id": "pop-35",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 3,
+    "question": "Welke Nederlandse band zong Stil in mij?",
+    "answers": [
+      "Van Dik Hout"
+    ]
+  },
+  {
+    "id": "pop-36",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 3,
+    "question": "Welke Nederlandse band zong Mag het licht uit?",
+    "answers": [
+      "De Dijk"
+    ]
+  },
+  {
+    "id": "pop-37",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 3,
+    "question": "Wie zong Zing, vecht, huil, bid, lach, werk en bewonder?",
+    "answers": [
+      "Ramses Shaffy",
+      "Shaffy"
+    ]
+  },
+  {
+    "id": "pop-38",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 3,
+    "question": "Welke Nederlandse dj scoorde de hit Traffic?",
+    "answers": [
+      "Tiësto",
+      "Tiesto"
+    ]
+  },
+  {
+    "id": "pop-39",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 3,
+    "question": "Welke Nederlandse dj scoorde de hit Animals?",
+    "answers": [
+      "Martin Garrix",
+      "Garrix"
+    ]
+  },
+  {
+    "id": "pop-40",
+    "category": "Popmuziek & Viral Memes",
+    "difficulty": 3,
+    "question": "Wie zong samen met Ronnie Flex de hit Drank & Drugs?",
+    "answers": [
+      "Lil Kleine",
+      "Lil' Kleine"
+    ]
+  },
+  {
+    "id": "int-1",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 1,
+    "question": "Welke app van ByteDance werd in 2018 wereldwijd gelanceerd?",
+    "answers": [
+      "TikTok"
+    ]
+  },
+  {
+    "id": "int-2",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 1,
+    "question": "Welke website is de grootste online encyclopedie?",
+    "answers": [
+      "Wikipedia"
+    ]
+  },
+  {
+    "id": "int-3",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 1,
+    "question": "Welke streamingdienst produceerde Squid Game?",
+    "answers": [
+      "Netflix"
+    ]
+  },
+  {
+    "id": "int-4",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 1,
+    "question": "Welke app van Google wordt gebruikt voor navigatie?",
+    "answers": [
+      "Google Maps",
+      "Maps"
+    ]
+  },
+  {
+    "id": "int-5",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 1,
+    "question": "Welke app van Google vertaalt teksten?",
+    "answers": [
+      "Google Translate",
+      "Google Vertalen"
+    ]
+  },
+  {
+    "id": "int-6",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 1,
+    "question": "Welk sociaal medium staat bekend om korte berichten van maximaal 280 tekens?",
+    "answers": [
+      "X",
+      "Twitter"
+    ]
+  },
+  {
+    "id": "int-7",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 1,
+    "question": "Welke professionele netwerksite is gericht op werk en carrière?",
+    "answers": [
+      "LinkedIn",
+      "Linkedin"
+    ]
+  },
+  {
+    "id": "int-8",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 1,
+    "question": "Welke ondernemer richtte SpaceX en leidde Tesla?",
+    "answers": [
+      "Elon Musk",
+      "Musk"
+    ]
+  },
+  {
+    "id": "int-9",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 1,
+    "question": "Welke zoekmachine wordt beheerd door Microsoft?",
+    "answers": [
+      "Bing"
+    ]
+  },
+  {
+    "id": "int-10",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 1,
+    "question": "Welke webbrowser wordt gemaakt door Mozilla?",
+    "answers": [
+      "Firefox"
+    ]
+  },
+  {
+    "id": "int-11",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 1,
+    "question": "Welke browser van Microsoft is de opvolger van Internet Explorer?",
+    "answers": [
+      "Edge",
+      "Microsoft Edge"
+    ]
+  },
+  {
+    "id": "int-12",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 1,
+    "question": "Welke berichtenapp is eigendom van Meta?",
+    "answers": [
+      "WhatsApp"
+    ]
+  },
+  {
+    "id": "int-13",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 2,
+    "question": "In welk jaar werd YouTube opgericht?",
+    "answers": [
+      "2005"
+    ]
+  },
+  {
+    "id": "int-14",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 2,
+    "question": "Welk bedrijf is eigenaar van YouTube?",
+    "answers": [
+      "Google"
+    ]
+  },
+  {
+    "id": "int-15",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 2,
+    "question": "In welk jaar werd WhatsApp opgericht?",
+    "answers": [
+      "2009"
+    ]
+  },
+  {
+    "id": "int-16",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 2,
+    "question": "In welk jaar werd Wikipedia gelanceerd?",
+    "answers": [
+      "2001",
+      "15 januari 2001"
+    ]
+  },
+  {
+    "id": "int-17",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 2,
+    "question": "Wie richtte Wikipedia op?",
+    "answers": [
+      "Jimmy Wales en Larry Sanger",
+      "Jimmy Wales",
+      "Wales"
+    ]
+  },
+  {
+    "id": "int-18",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 2,
+    "question": "Welke programmeertaal wordt veel gebruikt voor websites en draait in elke browser?",
+    "answers": [
+      "JavaScript"
+    ]
+  },
+  {
+    "id": "int-19",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 2,
+    "question": "Welke programmeertaal ontwikkelde Guido van Rossum?",
+    "answers": [
+      "Python"
+    ]
+  },
+  {
+    "id": "int-20",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 2,
+    "question": "Welke taal wordt gebruikt voor de styling van webpagina's?",
+    "answers": [
+      "CSS"
+    ]
+  },
+  {
+    "id": "int-21",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 2,
+    "question": "Wat betekent HTML?",
+    "answers": [
+      "HyperText Markup Language",
+      "Hypertext Markup Language"
+    ]
+  },
+  {
+    "id": "int-22",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 2,
+    "question": "Wat betekent USB?",
+    "answers": [
+      "Universal Serial Bus"
+    ]
+  },
+  {
+    "id": "int-23",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 2,
+    "question": "Wat betekent VPN?",
+    "answers": [
+      "Virtual Private Network"
+    ]
+  },
+  {
+    "id": "int-24",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 2,
+    "question": "Wat betekent PDF?",
+    "answers": [
+      "Portable Document Format"
+    ]
+  },
+  {
+    "id": "int-25",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 2,
+    "question": "Wat betekent RAM?",
+    "answers": [
+      "Random Access Memory"
+    ]
+  },
+  {
+    "id": "int-26",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 2,
+    "question": "Wat betekent CPU?",
+    "answers": [
+      "Central Processing Unit"
+    ]
+  },
+  {
+    "id": "int-27",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 2,
+    "question": "Wat betekent phishing?",
+    "answers": [
+      "Oplichting via nepberichten",
+      "Vissen naar gegevens"
+    ]
+  },
+  {
+    "id": "int-28",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 2,
+    "question": "Welke online betaaldienst gebruikt een e-mailadres om geld over te maken?",
+    "answers": [
+      "PayPal"
+    ]
+  },
+  {
+    "id": "int-29",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 2,
+    "question": "Welke Nederlandse website voor tweedehands spullen werd in 1999 opgericht?",
+    "answers": [
+      "Marktplaats",
+      "Marktplaats.nl"
+    ]
+  },
+  {
+    "id": "int-30",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 2,
+    "question": "Welk platform is vooral populair voor live streams van gamers?",
+    "answers": [
+      "Twitch"
+    ]
+  },
+  {
+    "id": "int-31",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 3,
+    "question": "In welk jaar werd Windows 95 gelanceerd?",
+    "answers": [
+      "1995",
+      "24 augustus 1995"
+    ]
+  },
+  {
+    "id": "int-32",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 3,
+    "question": "Wat betekent API?",
+    "answers": [
+      "Application Programming Interface"
+    ]
+  },
+  {
+    "id": "int-33",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 3,
+    "question": "Wat betekent URL?",
+    "answers": [
+      "Uniform Resource Locator"
+    ]
+  },
+  {
+    "id": "int-34",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 3,
+    "question": "Wat betekent ransomware?",
+    "answers": [
+      "Gijzelsoftware",
+      "Gijzelingssoftware"
+    ]
+  },
+  {
+    "id": "int-35",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 3,
+    "question": "Wat is een cookie op internet?",
+    "answers": [
+      "Bestand dat een website op je apparaat opslaat",
+      "Klein tekstbestand"
+    ]
+  },
+  {
+    "id": "int-36",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 3,
+    "question": "Welk bedrijf maakt de grafische kaarten GeForce?",
+    "answers": [
+      "Nvidia",
+      "NVIDIA"
+    ]
+  },
+  {
+    "id": "int-37",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 3,
+    "question": "Welk bedrijf maakt Ryzen-processors?",
+    "answers": [
+      "AMD"
+    ]
+  },
+  {
+    "id": "int-38",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 3,
+    "question": "Welk bedrijf maakt Snapdragon-processors?",
+    "answers": [
+      "Qualcomm"
+    ]
+  },
+  {
+    "id": "int-39",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 3,
+    "question": "Welke clouddienst is van Amazon?",
+    "answers": [
+      "AWS",
+      "Amazon Web Services"
+    ]
+  },
+  {
+    "id": "int-40",
+    "category": "Internetcultuur & Actualiteit",
+    "difficulty": 3,
+    "question": "Welke videobel-app werd in 2011 gekocht door Microsoft?",
+    "answers": [
+      "Skype"
+    ]
+  },
+  {
+    "id": "bnl-1",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 1,
+    "question": "Wie was minister-president van Nederland van 2010 tot 2024?",
+    "answers": [
+      "Mark Rutte",
+      "Rutte"
+    ]
+  },
+  {
+    "id": "bnl-2",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 1,
+    "question": "Wie is de kroonprinses van Nederland?",
+    "answers": [
+      "Amalia",
+      "Catharina-Amalia",
+      "Prinses Amalia"
+    ]
+  },
+  {
+    "id": "bnl-3",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 1,
+    "question": "Welke Nederlandse clown vormde samen met Adriaan een bekend duo?",
+    "answers": [
+      "Bassie",
+      "Bas van Toor"
+    ]
+  },
+  {
+    "id": "bnl-4",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 1,
+    "question": "Wie schreef de roman De ontdekking van de hemel?",
+    "answers": [
+      "Harry Mulisch",
+      "Mulisch"
+    ]
+  },
+  {
+    "id": "bnl-5",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 1,
+    "question": "Wie schreef het boek De Griezelbus?",
+    "answers": [
+      "Paul van Loon",
+      "Van Loon"
+    ]
+  },
+  {
+    "id": "bnl-6",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 1,
+    "question": "Wie schreef de thrillers over inspecteur De Cock?",
+    "answers": [
+      "A.C. Baantjer",
+      "Baantjer"
+    ]
+  },
+  {
+    "id": "bnl-7",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 1,
+    "question": "Wie tekende de strip Asterix?",
+    "answers": [
+      "Albert Uderzo",
+      "Uderzo"
+    ]
+  },
+  {
+    "id": "bnl-8",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 1,
+    "question": "Welke koningin trad in 1980 af?",
+    "answers": [
+      "Juliana",
+      "Koningin Juliana"
+    ]
+  },
+  {
+    "id": "bnl-9",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 1,
+    "question": "Welke Nederlandse atlete won in 2024 olympisch goud op de 4x400 meter estafette?",
+    "answers": [
+      "Femke Bol",
+      "Bol"
+    ]
+  },
+  {
+    "id": "bnl-10",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 1,
+    "question": "Welke Nederlandse schaatser won in 2018 olympisch goud op de 5000 meter?",
+    "answers": [
+      "Sven Kramer",
+      "Kramer"
+    ]
+  },
+  {
+    "id": "bnl-11",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 1,
+    "question": "Welke Nederlandse topkok werd bekend met zijn restaurant De Librije?",
+    "answers": [
+      "Jonnie Boer"
+    ]
+  },
+  {
+    "id": "bnl-12",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 1,
+    "question": "Welke Nederlandse wielrenner won in 2023 de wereldtitel op de weg?",
+    "answers": [
+      "Mathieu van der Poel",
+      "Van der Poel"
+    ]
+  },
+  {
+    "id": "bnl-13",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 2,
+    "question": "Wie schreef de roman Oeroeg?",
+    "answers": [
+      "Hella Haasse",
+      "Haasse"
+    ]
+  },
+  {
+    "id": "bnl-14",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 2,
+    "question": "Wie schreef de roman Het huis van de moskee?",
+    "answers": [
+      "Kader Abdolah",
+      "Abdolah"
+    ]
+  },
+  {
+    "id": "bnl-15",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 2,
+    "question": "Wie schreef de jeugdboeken over Kruistocht in spijkerbroek?",
+    "answers": [
+      "Thea Beckman",
+      "Beckman"
+    ]
+  },
+  {
+    "id": "bnl-16",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 2,
+    "question": "Wie schreef De eeuw van mijn vader?",
+    "answers": [
+      "Geert Mak",
+      "Mak"
+    ]
+  },
+  {
+    "id": "bnl-17",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 2,
+    "question": "Wie was in 1956 de eerste vrouwelijke minister van Nederland?",
+    "answers": [
+      "Marga Klompé",
+      "Klompé"
+    ]
+  },
+  {
+    "id": "bnl-18",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 2,
+    "question": "Wie was de bondscoach van het Nederlands elftal dat in 1988 Europees kampioen werd?",
+    "answers": [
+      "Rinus Michels",
+      "Michels"
+    ]
+  },
+  {
+    "id": "bnl-19",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 2,
+    "question": "Welke Nederlandse zwemster won in 2012 olympisch goud op de 50 meter vrij?",
+    "answers": [
+      "Ranomi Kromowidjojo",
+      "Kromowidjojo"
+    ]
+  },
+  {
+    "id": "bnl-20",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 2,
+    "question": "Wie regisseerde de Nederlandse film Zwartboek?",
+    "answers": [
+      "Paul Verhoeven",
+      "Verhoeven"
+    ]
+  },
+  {
+    "id": "bnl-21",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 2,
+    "question": "Wie speelde de hoofdrol in de film Zwartboek?",
+    "answers": [
+      "Carice van Houten",
+      "Van Houten"
+    ]
+  },
+  {
+    "id": "bnl-22",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 2,
+    "question": "Wie speelde de mannelijke hoofdrol in de film Turks Fruit?",
+    "answers": [
+      "Rutger Hauer",
+      "Hauer"
+    ]
+  },
+  {
+    "id": "bnl-23",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 2,
+    "question": "Welke actrice speelde naast Rutger Hauer in Turks Fruit?",
+    "answers": [
+      "Monique van de Ven",
+      "Van de Ven"
+    ]
+  },
+  {
+    "id": "bnl-24",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 2,
+    "question": "Welke Nederlandse filosoof schreef de Ethica?",
+    "answers": [
+      "Spinoza",
+      "Baruch Spinoza"
+    ]
+  },
+  {
+    "id": "bnl-25",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 2,
+    "question": "Welke Nederlandse cabaretier schreef het lied Het Dorp?",
+    "answers": [
+      "Wim Sonneveld",
+      "Sonneveld"
+    ]
+  },
+  {
+    "id": "bnl-26",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 2,
+    "question": "Wie schreef de roman Rituelen?",
+    "answers": [
+      "Cees Nooteboom",
+      "Nooteboom"
+    ]
+  },
+  {
+    "id": "bnl-27",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 2,
+    "question": "Wie schreef de roman De zwarte met het witte hart?",
+    "answers": [
+      "Arthur Japin",
+      "Japin"
+    ]
+  },
+  {
+    "id": "bnl-28",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 2,
+    "question": "Wie tekende de strip Dirkjan?",
+    "answers": [
+      "Mark Retera",
+      "Retera"
+    ]
+  },
+  {
+    "id": "bnl-29",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 2,
+    "question": "Wie tekende de strip De Kiekeboe?",
+    "answers": [
+      "Merho",
+      "Robert Merhottein"
+    ]
+  },
+  {
+    "id": "bnl-30",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 2,
+    "question": "Wie was de eerste Nederlandse eurocommissaris?",
+    "answers": [
+      "Sicco Mansholt",
+      "Mansholt"
+    ]
+  },
+  {
+    "id": "bnl-31",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 3,
+    "question": "Welke Nederlandse rechtsgeleerde schreef Mare Liberum?",
+    "answers": [
+      "Hugo de Groot",
+      "Grotius"
+    ]
+  },
+  {
+    "id": "bnl-32",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 3,
+    "question": "Wie schreef de roman Bonita Avenue?",
+    "answers": [
+      "Peter Buwalda",
+      "Buwalda"
+    ]
+  },
+  {
+    "id": "bnl-33",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 3,
+    "question": "Wie schreef de roman De tolk van Java?",
+    "answers": [
+      "Alfred Birney",
+      "Birney"
+    ]
+  },
+  {
+    "id": "bnl-34",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 3,
+    "question": "Wie tekende de strip Nero?",
+    "answers": [
+      "Marc Sleen",
+      "Sleen"
+    ]
+  },
+  {
+    "id": "bnl-35",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 3,
+    "question": "Wie tekende de strip Lucky Luke?",
+    "answers": [
+      "Morris",
+      "Maurice de Bevere"
+    ]
+  },
+  {
+    "id": "bnl-36",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 3,
+    "question": "Wie speelde de hoofdrol in de Nederlandse comedy New Kids Turbo?",
+    "answers": [
+      "Tim Haars",
+      "Haars"
+    ]
+  },
+  {
+    "id": "bnl-37",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 3,
+    "question": "Wie speelde de hoofdrol in de Nederlandse film Karakter?",
+    "answers": [
+      "Fedja van Huêt",
+      "Van Huêt"
+    ]
+  },
+  {
+    "id": "bnl-38",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 3,
+    "question": "Wie schreef de roman Het jaar van de kreeft?",
+    "answers": [
+      "Hugo Claus",
+      "Claus"
+    ]
+  },
+  {
+    "id": "bnl-39",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 3,
+    "question": "Wie schreef de roman De Kapellekensbaan?",
+    "answers": [
+      "Louis Paul Boon",
+      "Boon"
+    ]
+  },
+  {
+    "id": "bnl-40",
+    "category": "Bekende Nederlanders & Culthelden",
+    "difficulty": 3,
+    "question": "Aan wie werd in 2016 de Nobelprijs voor de Scheikunde toegekend?",
+    "answers": [
+      "Ben Feringa",
+      "Feringa"
+    ]
+  },
+  {
+    "id": "mem-1",
+    "category": "Memes",
+    "difficulty": 1,
+    "question": "Wat betekent vibe in het Nederlands?",
+    "answers": [
+      "Sfeer",
+      "Gevoel"
+    ]
+  },
+  {
+    "id": "mem-2",
+    "category": "Memes",
+    "difficulty": 1,
+    "question": "Welke gele egel is de mascotte van Sega?",
+    "answers": [
+      "Sonic",
+      "Sonic the Hedgehog"
+    ]
+  },
+  {
+    "id": "mem-3",
+    "category": "Memes",
+    "difficulty": 1,
+    "question": "Wat is het hoofdingrediënt van guacamole?",
+    "answers": [
+      "Avocado"
+    ]
+  },
+  {
+    "id": "mem-4",
+    "category": "Memes",
+    "difficulty": 1,
+    "question": "Welke Nederlandse lekkernij is een wafel met stroop?",
+    "answers": [
+      "Stroopwafel"
+    ]
+  },
+  {
+    "id": "mem-5",
+    "category": "Memes",
+    "difficulty": 1,
+    "question": "Welke groente is oranje en rijk aan bètacaroteen?",
+    "answers": [
+      "Wortel",
+      "Peen"
+    ]
+  },
+  {
+    "id": "mem-6",
+    "category": "Memes",
+    "difficulty": 1,
+    "question": "Van welke plant wordt chocolade gemaakt?",
+    "answers": [
+      "Cacaoboon",
+      "Cacao"
+    ]
+  },
+  {
+    "id": "mem-7",
+    "category": "Memes",
+    "difficulty": 1,
+    "question": "Uit welk land komt sushi?",
+    "answers": [
+      "Japan"
+    ]
+  },
+  {
+    "id": "mem-8",
+    "category": "Memes",
+    "difficulty": 1,
+    "question": "Welk insect maakt honing?",
+    "answers": [
+      "Bij",
+      "Honingbij"
+    ]
+  },
+  {
+    "id": "mem-9",
+    "category": "Memes",
+    "difficulty": 1,
+    "question": "Welk dier wordt het schip van de woestijn genoemd?",
+    "answers": [
+      "Kameel"
+    ]
+  },
+  {
+    "id": "mem-10",
+    "category": "Memes",
+    "difficulty": 1,
+    "question": "Welke vogel is bekend om het nadoen van menselijke spraak?",
+    "answers": [
+      "Papegaai"
+    ]
+  },
+  {
+    "id": "mem-11",
+    "category": "Memes",
+    "difficulty": 1,
+    "question": "Welk dier heeft een lange nek en een gevlekt patroon?",
+    "answers": [
+      "Giraffe"
+    ]
+  },
+  {
+    "id": "mem-12",
+    "category": "Memes",
+    "difficulty": 1,
+    "question": "Welk dier bouwt dammen van takken?",
+    "answers": [
+      "Bever",
+      "Beaver"
+    ]
+  },
+  {
+    "id": "mem-13",
+    "category": "Memes",
+    "difficulty": 1,
+    "question": "Wat betekent de afkorting idk?",
+    "answers": [
+      "I don't know",
+      "Ik weet het niet"
+    ]
+  },
+  {
+    "id": "mem-14",
+    "category": "Memes",
+    "difficulty": 1,
+    "question": "Wat betekent de afkorting brb?",
+    "answers": [
+      "Be right back",
+      "Zo terug"
+    ]
+  },
+  {
+    "id": "mem-15",
+    "category": "Memes",
+    "difficulty": 2,
+    "question": "Welke groene kikker is een bekende internetmeme?",
+    "answers": [
+      "Pepe",
+      "Pepe the Frog"
+    ]
+  },
+  {
+    "id": "mem-16",
+    "category": "Memes",
+    "difficulty": 2,
+    "question": "Welke tekenfilmfiguur hoort bij de meme 'Not sure if...'?",
+    "answers": [
+      "Philip J. Fry",
+      "Fry"
+    ]
+  },
+  {
+    "id": "mem-17",
+    "category": "Memes",
+    "difficulty": 2,
+    "question": "Hoe heet de virale video van mannen die dansend een kist dragen?",
+    "answers": [
+      "Coffin Dance",
+      "Dancing Pallbearers"
+    ]
+  },
+  {
+    "id": "mem-18",
+    "category": "Memes",
+    "difficulty": 2,
+    "question": "Wat betekent de afkorting tbh?",
+    "answers": [
+      "To be honest",
+      "Om eerlijk te zijn"
+    ]
+  },
+  {
+    "id": "mem-19",
+    "category": "Memes",
+    "difficulty": 2,
+    "question": "Wat betekent ghosten in de omgang met mensen?",
+    "answers": [
+      "Iemand plotseling negeren",
+      "Contact verbreken zonder uitleg"
+    ]
+  },
+  {
+    "id": "mem-20",
+    "category": "Memes",
+    "difficulty": 2,
+    "question": "Wat betekent spoiler?",
+    "answers": [
+      "Verklappen van het einde",
+      "Informatie die het verhaal verraadt"
+    ]
+  },
+  {
+    "id": "mem-21",
+    "category": "Memes",
+    "difficulty": 2,
+    "question": "Wat betekent binge-watchen?",
+    "answers": [
+      "Meerdere afleveringen achter elkaar kijken"
+    ]
+  },
+  {
+    "id": "mem-22",
+    "category": "Memes",
+    "difficulty": 2,
+    "question": "Wat is een influencer?",
+    "answers": [
+      "Iemand die online producten aanprijst",
+      "Online beroemdheid"
+    ]
+  },
+  {
+    "id": "mem-23",
+    "category": "Memes",
+    "difficulty": 2,
+    "question": "Welk spel draait om een roze bol die vijanden opslurpt?",
+    "answers": [
+      "Kirby"
+    ]
+  },
+  {
+    "id": "mem-24",
+    "category": "Memes",
+    "difficulty": 2,
+    "question": "Welke Nintendo-serie draait om een groene held en de Triforce?",
+    "answers": [
+      "The Legend of Zelda",
+      "Zelda"
+    ]
+  },
+  {
+    "id": "mem-25",
+    "category": "Memes",
+    "difficulty": 2,
+    "question": "Welk spel van Riot Games draait om teams in een arena?",
+    "answers": [
+      "League of Legends"
+    ]
+  },
+  {
+    "id": "mem-26",
+    "category": "Memes",
+    "difficulty": 2,
+    "question": "Welk spel van Nintendo draait om dieren die naar een eiland verhuizen?",
+    "answers": [
+      "Animal Crossing"
+    ]
+  },
+  {
+    "id": "mem-27",
+    "category": "Memes",
+    "difficulty": 2,
+    "question": "Welk spel draait om archeologe Lara Croft?",
+    "answers": [
+      "Tomb Raider"
+    ]
+  },
+  {
+    "id": "mem-28",
+    "category": "Memes",
+    "difficulty": 2,
+    "question": "Uit welk land komt dim sum?",
+    "answers": [
+      "China"
+    ]
+  },
+  {
+    "id": "mem-29",
+    "category": "Memes",
+    "difficulty": 2,
+    "question": "Welk land is de grootste koffieproducent ter wereld?",
+    "answers": [
+      "Brazilië",
+      "Brazil"
+    ]
+  },
+  {
+    "id": "mem-30",
+    "category": "Memes",
+    "difficulty": 2,
+    "question": "Van welk gewas wordt de meeste bier gebrouwen?",
+    "answers": [
+      "Gerst",
+      "Barley"
+    ]
+  },
+  {
+    "id": "mem-31",
+    "category": "Memes",
+    "difficulty": 2,
+    "question": "Welke Italiaanse kaas rijpt lang en wordt vaak over pasta geraspt?",
+    "answers": [
+      "Parmezaanse kaas",
+      "Parmigiano Reggiano"
+    ]
+  },
+  {
+    "id": "mem-32",
+    "category": "Memes",
+    "difficulty": 2,
+    "question": "Wat is het hoofdingrediënt van tzatziki?",
+    "answers": [
+      "Griekse yoghurt",
+      "Yoghurt"
+    ]
+  },
+  {
+    "id": "mem-33",
+    "category": "Memes",
+    "difficulty": 2,
+    "question": "Wat is het hoofdingrediënt van miso?",
+    "answers": [
+      "Sojabonen",
+      "Soja"
+    ]
+  },
+  {
+    "id": "mem-34",
+    "category": "Memes",
+    "difficulty": 2,
+    "question": "Welke drank wordt gemaakt van gefermenteerde appels?",
+    "answers": [
+      "Cider",
+      "Appelcider"
+    ]
+  },
+  {
+    "id": "mem-35",
+    "category": "Memes",
+    "difficulty": 2,
+    "question": "Welke specerij wordt gemaakt van de binnenbast van een boom?",
+    "answers": [
+      "Kaneel",
+      "Cinnamon"
+    ]
+  },
+  {
     "id": "mem-36",
     "category": "Memes",
     "difficulty": 2,
-    "question": "Welk zoogdier kan niet springen?",
+    "question": "Welk zoogdier slaapt staand?",
     "answers": [
-      "Olifant",
-      "Elephant"
+      "Paard",
+      "Horse"
     ]
   },
   {
     "id": "mem-37",
     "category": "Memes",
-    "difficulty": 1,
-    "question": "Hoeveel magen heeft een koe?",
+    "difficulty": 2,
+    "question": "Hoeveel harten heeft een octopus?",
     "answers": [
-      "4",
-      "vier"
+      "3",
+      "drie"
     ]
   },
   {
     "id": "mem-38",
     "category": "Memes",
-    "difficulty": 1,
-    "question": "Wat is de grootste vogel ter wereld?",
+    "difficulty": 2,
+    "question": "Welk dier is het snelste dier in de lucht?",
     "answers": [
-      "Struisvogel",
-      "Ostrich"
+      "Slechtvalk",
+      "Valk"
     ]
   },
   {
     "id": "mem-39",
     "category": "Memes",
-    "difficulty": 1,
-    "question": "Welke vogel kan niet vliegen en leeft op de Zuidpool?",
+    "difficulty": 2,
+    "question": "Welk dier kan zijn staart kwijtraken om te ontsnappen?",
     "answers": [
-      "Pinguïn",
-      "Penguin"
+      "Hagedis"
     ]
   },
   {
     "id": "mem-40",
     "category": "Memes",
-    "difficulty": 1,
-    "question": "Hoe heet de larve van een kikker?",
+    "difficulty": 2,
+    "question": "Welk dier kan elektrische schokken geven?",
     "answers": [
-      "Kikkervisje",
-      "Dikkopje"
+      "Sidderaal",
+      "Elektrische paling"
     ]
   },
   {
     "id": "mem-41",
     "category": "Memes",
     "difficulty": 3,
-    "question": "Welk dier staat bekend als het langst slapende dier?",
+    "question": "Hoe heet de meme van een zweetende superheld die tussen twee knoppen moet kiezen?",
     "answers": [
-      "Koala"
+      "Two Buttons",
+      "Two Buttons Man"
     ]
   },
   {
     "id": "mem-42",
     "category": "Memes",
     "difficulty": 3,
-    "question": "Hoe heet de grootste vis ter wereld?",
+    "question": "Hoe heet de meme van een meisje dat met een sceptische blik opzij kijkt?",
     "answers": [
-      "Walvishaai",
-      "Whale shark"
+      "Side Eyeing Chloe",
+      "Chloe"
     ]
   },
   {
     "id": "mem-43",
     "category": "Memes",
-    "difficulty": 2,
-    "question": "Hoeveel bulten heeft een dromedaris?",
+    "difficulty": 3,
+    "question": "Wat betekent flex in internetjargon?",
     "answers": [
-      "1",
-      "één",
-      "een"
+      "Opscheppen",
+      "Pronken"
     ]
   },
   {
     "id": "mem-44",
     "category": "Memes",
-    "difficulty": 2,
-    "question": "Hoe heet de Nederlandse poppenserie die zich afspeelt in het Grote Dierenbos?",
+    "difficulty": 3,
+    "question": "Wat betekent unboxing?",
     "answers": [
-      "De Fabeltjeskrant",
-      "Fabeltjeskrant"
+      "Filmpje waarin iemand iets uit de verpakking haalt",
+      "Uitpakvideo"
     ]
   },
   {
     "id": "mem-45",
     "category": "Memes",
-    "difficulty": 2,
-    "question": "Hoe heet de hoofdpersoon uit de Fabeltjeskrant?",
+    "difficulty": 3,
+    "question": "Welk spel draait om een huurling in het Wilde Westen?",
     "answers": [
-      "Meneer de Uil",
-      "De Uil"
+      "Red Dead Redemption"
     ]
   },
   {
     "id": "mem-46",
     "category": "Memes",
-    "difficulty": 2,
-    "question": "Welke legendarische sketch van Jiskefet speelt zich af op een kantoor?",
+    "difficulty": 3,
+    "question": "Welk spel draait om een boerderij en dorpsbewoners?",
     "answers": [
-      "Debiteuren Crediteuren"
+      "Stardew Valley"
     ]
   },
   {
     "id": "mem-47",
     "category": "Memes",
-    "difficulty": 2,
-    "question": "Hoe heet de bekende Nederlandse televisieclown uit de jaren zestig?",
+    "difficulty": 3,
+    "question": "Welk spel van Valve draait om teams met terroristen en counter-terroristen?",
     "answers": [
-      "Pipo de Clown",
-      "Pipo"
+      "Counter-Strike"
     ]
   },
   {
     "id": "mem-48",
     "category": "Memes",
-    "difficulty": 2,
-    "question": "Welke Nederlandse komediefilm uit 1986 draait om een asociaal gezin dat in een chique villawijk komt wonen?",
+    "difficulty": 3,
+    "question": "Welke honingdrank is een oud recept uit de Vikingtijd?",
     "answers": [
-      "Flodder"
+      "Mede",
+      "Mead"
     ]
   },
   {
     "id": "mem-49",
     "category": "Memes",
-    "difficulty": 2,
-    "question": "Wie zei de beroemde woorden 'Elk nadeel heb z'n voordeel'?",
+    "difficulty": 3,
+    "question": "Welk gerecht bestaat uit rauwe vis in blokjes met limoen?",
     "answers": [
-      "Johan Cruijff",
-      "Cruijff",
-      "Cruyff"
+      "Ceviche"
     ]
   },
   {
     "id": "mem-50",
     "category": "Memes",
-    "difficulty": 2,
-    "question": "Wat betekent de uitdrukking 'de kat uit de boom kijken'?",
+    "difficulty": 3,
+    "question": "Welk dier heeft de sterkste beet?",
     "answers": [
-      "Afwachten",
-      "Eerst afwachten"
+      "Krokodil",
+      "Zoutwaterkrokodil"
     ]
   },
   {
     "id": "mem-51",
     "category": "Memes",
-    "difficulty": 2,
-    "question": "Wat betekent de uitdrukking 'de spijker op z'n kop slaan'?",
+    "difficulty": 3,
+    "question": "Welk dier kan overleven in de ruimte?",
     "answers": [
-      "Precies het juiste zeggen",
-      "Het bij het rechte eind hebben"
+      "Beerdiertje",
+      "Tardigrade"
     ]
   },
   {
     "id": "mem-52",
     "category": "Memes",
-    "difficulty": 2,
-    "question": "Uit welke film komt de zin 'May the Force be with you'?",
+    "difficulty": 3,
+    "question": "Uit welke film komt de zin 'You talking to me?'?",
     "answers": [
-      "Star Wars"
+      "Taxi Driver"
     ]
   },
   {
     "id": "mem-53",
     "category": "Memes",
-    "difficulty": 2,
-    "question": "Uit welke film komt de zin 'I'll be back'?",
+    "difficulty": 3,
+    "question": "Uit welke film komt de zin 'Show me the money'?",
     "answers": [
-      "The Terminator",
-      "Terminator"
+      "Jerry Maguire"
     ]
   },
   {
     "id": "mem-54",
     "category": "Memes",
     "difficulty": 3,
-    "question": "Uit welke film komt de zin 'Here's looking at you, kid'?",
+    "question": "Uit welke film komt de zin 'Nobody puts Baby in a corner'?",
     "answers": [
-      "Casablanca"
+      "Dirty Dancing"
     ]
   },
   {
     "id": "mem-55",
     "category": "Memes",
-    "difficulty": 1,
-    "question": "Wat is een 'selfie'?",
+    "difficulty": 3,
+    "question": "Uit welke film komt de zin 'There's no place like home'?",
     "answers": [
-      "Foto van jezelf",
-      "Zelfportret"
+      "The Wizard of Oz"
     ]
   },
   {
     "id": "mem-56",
     "category": "Memes",
-    "difficulty": 2,
-    "question": "Wat betekent 'chillen'?",
+    "difficulty": 3,
+    "question": "Uit welke film komt de zin 'Say hello to my little friend'?",
     "answers": [
-      "Ontspannen",
-      "Relaxen"
+      "Scarface"
     ]
   },
   {
     "id": "mem-57",
     "category": "Memes",
-    "difficulty": 2,
-    "question": "Wat betekent het Engelse woord 'awkward'?",
+    "difficulty": 3,
+    "question": "Welke Nederlandse televisieserie uit de jaren vijftig draait om een vriendelijke zwerver?",
     "answers": [
-      "Onhandig",
-      "Gênant"
+      "Swiebertje"
     ]
   },
   {
     "id": "mem-58",
     "category": "Memes",
     "difficulty": 3,
-    "question": "Wat betekent de afkorting 'FOMO'?",
+    "question": "In welke Nederlandse kinderserie spelen Moffel en Piertje?",
     "answers": [
-      "Fear of missing out",
-      "Angst om iets te missen"
+      "Koekeloere"
     ]
   },
   {
     "id": "mem-59",
     "category": "Memes",
-    "difficulty": 2,
-    "question": "Wat betekent de afkorting 'YOLO'?",
+    "difficulty": 3,
+    "question": "Wat betekent de uitdrukking 'de appel valt niet ver van de boom'?",
     "answers": [
-      "You only live once",
-      "Je leeft maar één keer"
+      "Het kind lijkt op de ouders",
+      "Lijkt op de ouders"
     ]
   },
   {
     "id": "mem-60",
     "category": "Memes",
     "difficulty": 3,
-    "question": "Wat betekent de afkorting 'ROFL'?",
+    "question": "Wat betekent 'een kat in de zak kopen'?",
     "answers": [
-      "Rolling on the floor laughing"
+      "Iets kopen zonder het te zien",
+      "Een miskoop doen"
     ]
   }
 ]
